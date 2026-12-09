@@ -812,6 +812,13 @@
     .foto-capitulo { width:100%; align-self:center; display:block; object-fit:cover; }
     .contenido-capitulo .cita { grid-column:1 / -1; max-width:100%; margin:38px 0 0; text-align:left; }
     .galeria { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; margin-top:40px; }
+    .pepe-columna { min-width:0; }
+    .pepe-columna > img { display:block; width:100%; height:auto; }
+    .pepe-texto { display:flow-root; margin-top:clamp(24px,3vw,46px); }
+    .pepe-texto h3 { margin:0 0 16px; color:#2f5d3a; font-size:1.3rem; font-weight:500; }
+    .pepe-texto p { margin-bottom:16px; font-size:.94rem; line-height:1.75; }
+    .pepe-texto img.pepe-logo { float:right; width:clamp(84px,12vw,148px); height:auto; margin:0 0 8px 16px; }
+
     .imagen-placeholder {
       width:100%; min-height:300px; display:flex; align-items:center; justify-content:center;
       background:#f4f4f2; border:1px dashed #c8c8c8; color:#999; font-size:.82rem;
@@ -3248,10 +3255,21 @@
             alt="Robles centenarios de la Reserva Natural El Robledal"
           >
 
-          <img
-            src="imagenes/roble-guardian-pepe.jpg"
-            alt="Roble guardián Pepe, visto desde su tronco hacia la copa"
-          >
+          <div class="pepe-columna">
+            <img
+              src="imagenes/roble-guardian-pepe.jpg"
+              alt="Roble guardián Pepe, visto desde su tronco hacia la copa"
+            >
+
+            <section class="pepe-texto" aria-labelledby="pepe-titulo">
+              <h3 id="pepe-titulo">Pepe y los robles</h3>
+              <p>El <i>Quercus humboldtii</i>, roble blanco o andino, es un árbol emblemático y la única especie nativa del género <i>Quercus</i> en Suramérica, presente de forma natural en las montañas de Colombia y el Darién panameño.</p>
+              <p>Este género se originó en el hemisferio norte y llegó a los Andes colombianos hace unos 300.000 años. Crece en bosques andinos y de niebla, generalmente entre los 750 y 3.600 metros sobre el nivel del mar. Forma robledales densos y longevos que superan fácilmente los 60 años, muy característicos desde los 1.500 a 2.000 m s. n. m., en regiones como Antioquia (el Oriente antioqueño y el Valle de Aburrá), Boyacá, Santander, Cundinamarca y el Huila.</p>
+              <img class="pepe-logo" src="imagenes/Logoreservarobledal%20%2B%20texto.png" alt="Logotipo de Reserva Robledal, con hojas y bellotas a color" loading="lazy">
+              <p>Sus bellotas, presentes en nuestro logotipo, alimentan a guaguas, venados y aves. Su copa alberga epífitas, insectos y aves como pájaros carpinteros y trepatroncos. Los robledales ayudan a regular el agua en las cuencas, estabilizar las laderas y frenar la erosión en zonas montañosas.</p>
+              <p>Durante décadas, su madera dura se aprovechó para construcción, carpintería, ebanistería y herramientas. La tala selectiva y la transformación de los bosques andinos llevaron a que figure como especie Vulnerable <strong>(VU)</strong> y cuente con medidas de protección y veda en Colombia.</p>
+            </section>
+          </div>
 
         </div>
 
