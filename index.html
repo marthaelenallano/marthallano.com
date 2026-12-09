@@ -812,12 +812,12 @@
     .foto-capitulo { width:100%; align-self:center; display:block; object-fit:cover; }
     .contenido-capitulo .cita { grid-column:1 / -1; max-width:100%; margin:38px 0 0; text-align:left; }
     .galeria { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; margin-top:40px; }
-    .pepe-columna { min-width:0; }
-    .pepe-columna > img { display:block; width:100%; height:auto; }
-    .pepe-texto { display:flow-root; margin-top:clamp(24px,3vw,46px); }
-    .pepe-texto h3 { margin:0 0 16px; color:#2f5d3a; font-size:1.3rem; font-weight:500; }
-    .pepe-texto p { margin-bottom:16px; font-size:.94rem; line-height:1.75; }
-    .pepe-texto img.pepe-logo { float:right; width:clamp(84px,12vw,148px); height:auto; margin:0 0 8px 16px; }
+    .galeria-columna { min-width:0; }
+    .galeria-columna > img { display:block; width:100%; height:auto; }
+    .galeria-texto { display:flow-root; margin-top:clamp(24px,3vw,46px); }
+    .galeria-texto h3 { margin:0 0 16px; color:#2f5d3a; font-size:1.3rem; font-weight:500; }
+    .galeria-texto p { margin-bottom:16px; font-size:.94rem; line-height:1.75; }
+    .galeria-texto img.pepe-logo { float:right; width:clamp(84px,12vw,148px); height:auto; margin:0 0 8px 16px; }
 
     .imagen-placeholder {
       width:100%; min-height:300px; display:flex; align-items:center; justify-content:center;
@@ -3255,13 +3255,13 @@
             alt="Robles centenarios de la Reserva Natural El Robledal"
           >
 
-          <div class="pepe-columna">
+          <div class="galeria-columna">
             <img
               src="imagenes/roble-guardian-pepe.jpg"
               alt="Roble guardián Pepe, visto desde su tronco hacia la copa"
             >
 
-            <section class="pepe-texto" aria-labelledby="pepe-titulo">
+            <section class="galeria-texto" aria-labelledby="pepe-titulo">
               <h3 id="pepe-titulo">Pepe y los robles</h3>
               <p>El <i>Quercus humboldtii</i>, roble blanco o andino, es un árbol emblemático y la única especie nativa del género <i>Quercus</i> en Suramérica, presente de forma natural en las montañas de Colombia y el Darién panameño.</p>
               <p>Este género se originó en el hemisferio norte y llegó a los Andes colombianos hace unos 300.000 años. Crece en bosques andinos y de niebla, generalmente entre los 750 y 3.600 metros sobre el nivel del mar. Forma robledales densos y longevos que superan fácilmente los 60 años, muy característicos desde los 1.500 a 2.000 m s. n. m., en regiones como Antioquia (el Oriente antioqueño y el Valle de Aburrá), Boyacá, Santander, Cundinamarca y el Huila.</p>
@@ -3309,7 +3309,14 @@
 
           <img src="imagenes/phragmipedium-schlimii.jpeg" alt="Phragmipedium schlimii">
 
-          <img src="imagenes/quebradas.jpeg" alt="Quebradas">
+          <div class="galeria-columna">
+            <img src="imagenes/quebradas.jpeg" alt="Quebradas">
+            <div class="galeria-texto" id="vida-en-la-quebrada">
+              <p>Hoy vivo felizmente con gallinas y perros y montaña y quebrada y cascadas y piedras y cuarzos rosa y lechosos y miles de piedras que me hablan de otros tiempos.</p>
+              <p>Angelita y otras cuantas viven aquí sus mejores tiempos. Toño hoy ciego por una pelea que no cazó, ha aprendido a disfrutar del mundo de otras formas. Lo sé, porque antes vivo y altivo, hoy recuerda montado en su columpio que no era necesario pelear.</p>
+              <p>Ursula, María Dolores, Ginegra con Doña Tremebunda y Allegra, Pirata, Sobreviviente, Una, Carboncito, Amarela, Yin, Chanel y muchas otras, hacen mi vida bastante ocupada pero muy feliz. No solo es poder comer huevitos frescos, sino disfrutar reconociendo a un animal altamente inteligente que juega y me reconoce y me hace gozar mi existencia con un Moscorrofio que de chiquitico, solo tiene su cuerpo.</p>
+            </div>
+          </div>
 
           <img src="imagenes/gallinas.jpeg" alt="Gallinas">
 
