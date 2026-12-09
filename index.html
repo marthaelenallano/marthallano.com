@@ -3126,8 +3126,43 @@
     <div class="portada-movil-contenido">
       <h2>Apasionada por capturar los instantes con mi mirada y<br> transmitirlos con mi propia voz</h2>
       <a class="boton-mis-escritos" href="/2026/10/22/coherencia.html">MIS RELATOS</a>
+      <a class="contacto-portada" id="abrir-contacto-portada" href="https://reservarobledal.marthallano.com/contacto/martha/">
+        Escríbeme
+      </a>
     </div>
 </div>
+
+    <dialog class="contacto-portada-dialogo" id="contacto-portada-dialogo" aria-labelledby="contacto-portada-titulo">
+      <header>
+        <h2 id="contacto-portada-titulo">Escríbeme</h2>
+        <form method="dialog"><button type="submit" aria-label="Cerrar formulario">×</button></form>
+      </header>
+      <iframe title="Formulario de contacto de Martha Llano"></iframe>
+    </dialog>
+    <style>
+      .home-cover .contacto-portada { color: white; font-size: .9rem; text-decoration: none; text-shadow: 0 1px 8px #000; }
+      .home-cover .contacto-portada:hover { text-decoration: underline; }
+      .contacto-portada-dialogo { width: min(420px, calc(100vw - 32px)); max-height: calc(100dvh - 24px); border: 0; border-radius: 8px; padding: 16px; color: #303f2a; background: #f9f8f4; }
+      .contacto-portada-dialogo::backdrop { background: #17231499; }
+      .contacto-portada-dialogo header { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
+      .contacto-portada-dialogo h2 { margin: 0; font-size: 1.3rem; }
+      .contacto-portada-dialogo button { background: transparent; border: 0; color: inherit; cursor: pointer; font-size: 1.55rem; padding: 4px 10px; }
+      .contacto-portada-dialogo iframe { display: block; border: 0; width: 100%; height: min(470px, 72dvh); }
+    </style>
+    <script>
+      (() => {
+        const enlace = document.getElementById('abrir-contacto-portada');
+        const dialogo = document.getElementById('contacto-portada-dialogo');
+        if (typeof dialogo.showModal !== 'function') return;
+        enlace.addEventListener('click', (evento) => {
+          if (evento.metaKey || evento.ctrlKey || evento.shiftKey || evento.altKey) return;
+          evento.preventDefault();
+          const marco = dialogo.querySelector('iframe');
+          if (!marco.hasAttribute('src')) marco.src = enlace.href;
+          dialogo.showModal();
+        });
+      })();
+    </script>
 
     <!-- =====================================================
          1. LO QUE SIENTO
