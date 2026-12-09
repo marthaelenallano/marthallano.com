@@ -3126,22 +3126,24 @@
     <div class="portada-movil-contenido">
       <h2>Apasionada por capturar los instantes con mi mirada y<br> transmitirlos con mi propia voz</h2>
       <a class="boton-mis-escritos" href="/2026/10/22/coherencia.html">MIS RELATOS</a>
-      <a class="contacto-portada" id="abrir-contacto-portada" href="https://reservarobledal.marthallano.com/contacto/martha/">
-        Escríbeme
+      <a class="contacto-portada" id="abrir-contacto-portada" href="https://reservarobledal.marthallano.com/contacto/martha/" aria-label="Contacto de Martha Llano por WhatsApp">
+        <svg viewBox="0 0 32 32" width="23" height="23" aria-hidden="true">
+          <path d="M16 4a12 12 0 0 0-10.4 18L4 28l6.1-1.6A12 12 0 1 0 16 4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          <path fill="currentColor" d="M12.5 10c.4 0 .6.1.8.5l1 2.3c.1.3 0 .5-.2.8l-.8 1c.9 1.7 2.3 3 4 3.7l.9-1.1c.2-.3.5-.4.8-.2l2.2 1c.3.2.5.3.5.6v.6c0 1.2-1.7 2.1-2.6 2.1-3.9 0-8.7-4.7-8.7-8.5 0-1.5.8-2.8 2.1-2.8Z"/>
+        </svg>
       </a>
     </div>
 </div>
 
     <dialog class="contacto-portada-dialogo" id="contacto-portada-dialogo" aria-labelledby="contacto-portada-titulo">
       <header>
-        <h2 id="contacto-portada-titulo">Escríbeme</h2>
+        <h2 id="contacto-portada-titulo">Contacto</h2>
         <form method="dialog"><button type="submit" aria-label="Cerrar formulario">×</button></form>
       </header>
       <iframe title="Formulario de contacto de Martha Llano"></iframe>
     </dialog>
     <style>
-      .home-cover .contacto-portada { color: white; font-size: .9rem; text-decoration: none; text-shadow: 0 1px 8px #000; }
-      .home-cover .contacto-portada:hover { text-decoration: underline; }
+      .home-cover .contacto-portada { display: inline-grid; place-items: center; width: 36px; height: 36px; color: white; filter: drop-shadow(0 1px 4px #0008); }
       .contacto-portada-dialogo { width: min(420px, calc(100vw - 32px)); max-height: calc(100dvh - 24px); border: 0; border-radius: 8px; padding: 16px; color: #303f2a; background: #f9f8f4; }
       .contacto-portada-dialogo::backdrop { background: #17231499; }
       .contacto-portada-dialogo header { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
