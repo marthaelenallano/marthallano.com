@@ -4428,6 +4428,23 @@ body:has(.seccion:target) .seccion:target .bloque p:not(.cita) {
  body:has(.seccion:target) .seccion:target .contenido p:not(.cita),
  body:has(.seccion:target) .seccion:target .bloque p:not(.cita) { font-size:.98rem !important; line-height:1.65 !important; }
 }
+/* Conserva la altura del menú de portada y centra los iconos en su misma línea. */
+@media (min-width: 901px) {
+  body:not(:has(.seccion:target)) .home-cover .topbar .navegacion-sociales {
+    position: relative;
+    grid-template-areas: "instagram linkedin world-pulse bolsa";
+    padding-block: calc((46px + clamp(4px, .3vw, 7px)) / 2);
+  }
+  body:not(:has(.seccion:target)) .home-cover .topbar .navegacion-sociales .isotipo-reserva {
+    position: absolute;
+    grid-area: auto;
+    bottom: calc(50% + 15px);
+    left: 50%;
+    translate: -50% 0;
+    width: 50px !important;
+    height: 50px !important;
+  }
+}
 </style>
 <script>
 (function(){
