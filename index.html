@@ -4145,7 +4145,6 @@ body:has(.seccion:target) .home-cover .home-carousel { display:none !important; 
   .home-cover .topbar .navegacion,
   body:has(.seccion:target) .home-cover .topbar .navegacion {
     justify-content: space-between !important;
-    align-items: center !important;
     position: relative !important;
     left: clamp(-68px, -5vw, -24px) !important;
     width: calc(100% + clamp(24px, 5vw, 68px)) !important;
@@ -4172,14 +4171,14 @@ body:has(.seccion:target) .home-cover .home-carousel { display:none !important; 
   body:has(.seccion:target) .home-cover .topbar .navegacion-sociales {
     display: grid !important;
     grid-template-columns: auto auto 46px auto;
-    grid-template-areas: "instagram linkedin world-pulse bolsa";
-    position: relative;
+    grid-template-areas: "reserva reserva reserva reserva" "instagram linkedin world-pulse bolsa";
     justify-items: center;
     flex: 0 0 auto !important;
     align-items: center !important;
     gap: clamp(4px, .3vw, 7px) !important;
     margin-left: clamp(10px, .9vw, 16px) !important;
   }
+  .navegacion-sociales .isotipo-reserva { grid-area: reserva; }
   .navegacion-sociales [aria-label="Instagram"] { grid-area: instagram; }
   .navegacion-sociales [aria-label="LinkedIn"] { grid-area: linkedin; }
   .navegacion-sociales .bolsa-compras { grid-area: bolsa; }
@@ -4190,12 +4189,9 @@ body:has(.seccion:target) .home-cover .home-carousel { display:none !important; 
   .home-cover .topbar .isotipo-reserva,
   body:has(.seccion:target) .home-cover .topbar .isotipo-reserva {
     display: inline-flex !important;
-    position: absolute;
-    bottom: calc(100% + 4px);
-    left: 50%;
-    translate: -50% 0;
-    width: 54px !important;
-    height: 54px !important;
+    width: 46px !important;
+    height: 46px !important;
+    flex: 0 0 46px !important;
     align-items: center !important;
     justify-content: center !important;
     margin: 0 !important;
@@ -4300,6 +4296,16 @@ body:has(.seccion:target) .home-cover .home-carousel { display:none !important; 
     margin-left:clamp(10px, .9vw, 16px) !important;
   }
   body:has(.seccion:target) .home-cover .topbar .navegacion-sociales .social { margin:0 !important; }
+  body:has(.seccion:target) .home-cover .topbar .isotipo-reserva {
+    display:inline-flex !important;
+    width:46px !important;
+    height:46px !important;
+    flex:0 0 46px !important;
+    align-items:center !important;
+    justify-content:center !important;
+    margin:0 !important;
+    padding:0 !important;
+  }
   body:has(.seccion:target) .home-cover .topbar .isotipo-reserva img {
     display:block !important;
     width:100% !important;
