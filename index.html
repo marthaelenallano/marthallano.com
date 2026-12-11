@@ -4460,6 +4460,8 @@ body:has(.seccion:target) .seccion:target .bloque p:not(.cita) {
   body:not(:has(.seccion:target)) .home-cover .topbar .navegacion-sociales {
     position: relative;
     grid-template-areas: "instagram linkedin world-pulse bolsa";
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: calc(103px + clamp(12px, .9vw, 21px));
     height: 46px;
   }
   body:not(:has(.seccion:target)) .home-cover .topbar .navegacion-sociales .isotipo-reserva {
@@ -4467,7 +4469,7 @@ body:has(.seccion:target) .seccion:target .bloque p:not(.cita) {
     grid-area: auto;
     bottom: calc(50% + 15px);
     left: 50%;
-    translate: -50% 0;
+    translate: calc(-50% + 2px) 0;
     width: 50px !important;
     height: 50px !important;
   }
