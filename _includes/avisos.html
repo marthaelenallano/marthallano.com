@@ -1,0 +1,47 @@
+<div id="avisos-ml" hidden style="margin:24px auto;text-align:center;color:#555e53;max-width:900px">
+  <span>¿Querés que te avise cuando publique un relato o un libro?</span>
+  <button type="button" style="color:#2f5d3a;background:transparent;border:0;font:inherit;font-weight:600;cursor:pointer;padding:10px">Activar avisos</button>
+  <div role="status"></div>
+</div>
+<script>
+(async()=>{
+ if(!('serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window))return;
+ const server='https://avisos-martha.martha-llano.workers.dev/';
+ const box=document.querySelector('#avisos-ml'),btn=box.querySelector('button'),status=box.querySelector('[role=status]');
+ try{
+  const r=await fetch(server);
+  if(!r.ok)return;
+  const {key,publicaciones}=await r.json();
+  if(!key||!publicaciones)return;
+  const bytes=Uint8Array.from(atob(key.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-key.length%4)%4)),c=>c.charCodeAt(0));
+  const reg=await navigator.serviceWorker.register('/avisos/sw.js',{scope:'/avisos/'});
+  let sub=await reg.pushManager.getSubscription();
+  async function sync(sub,remove){
+    const res=await fetch(server,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sub,remove})});
+    if(!res.ok)throw Error();
+  }
+  function show(){
+   btn.textContent=sub?'Desactivar avisos':'Activar avisos';
+   box.querySelector('span').textContent=sub?'Recibís mis avisos en este dispositivo.':'¿Querés que te avise cuando publique un relato o un libro?';
+   box.hidden=false;
+  }
+  if(sub && Notification.permission!=='granted')return;
+  show();
+  btn.onclick=async()=>{
+   btn.disabled=true;status.textContent='';
+   try{
+    if(sub){
+     await sync(sub,true);await sub.unsubscribe();sub=null;
+    }else{
+     if(Notification.permission==='denied'){status.textContent='Los avisos están desactivados en tu navegador.';return}
+     const fresh=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:bytes});
+     try{await sync(fresh,false)}catch(e){await fresh.unsubscribe();throw e}
+     sub=fresh;
+    }
+    show();
+   }catch{status.textContent='No pude confirmar el cambio. Probá de nuevo.'}
+   finally{btn.disabled=false}
+  };
+ }catch{}
+})();
+</script>

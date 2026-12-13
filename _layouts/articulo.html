@@ -59,6 +59,7 @@ layout: null
     }
   </style>
 <link rel="alternate" type="application/atom+xml" href="/relatos.xml" title="Mis relatos y libros">
+<link rel="manifest" href="/avisos/manifest.webmanifest">
 </head>
 <body class="relatos-web">
   <a class="salto" href="#contenido">Saltar al contenido</a>
@@ -72,6 +73,7 @@ layout: null
     <p class="fecha">{% assign mes = page.date | date: "%m" %}{% assign dia = page.date | date: "%-d" %}{% assign anio = page.date | date: "%Y" %}{{ dia }} de {% case mes %}{% when "01" %}enero{% when "02" %}febrero{% when "03" %}marzo{% when "04" %}abril{% when "05" %}mayo{% when "06" %}junio{% when "07" %}julio{% when "08" %}agosto{% when "09" %}septiembre{% when "10" %}octubre{% when "11" %}noviembre{% when "12" %}diciembre{% endcase %} de {{ anio }}</p>
     {% include lectores.html %}
     {% include cartas.html %}
+{% include avisos.html %}
     <nav class="pie-articulo" aria-label="Navegación entre relatos">
       {% if page.previous %}<a class="anterior" href="{{ page.previous.url | relative_url }}">← {{ page.previous.title | escape }}</a>{% endif %}
       <a class="todos" href="/relatos/">Todos mis relatos</a>

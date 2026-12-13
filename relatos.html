@@ -29,11 +29,13 @@ permalink: /relatos/
 {% include cartas.css %}
 </style>
 <link rel="alternate" type="application/atom+xml" href="/relatos.xml" title="Mis relatos y libros">
+<link rel="manifest" href="/avisos/manifest.webmanifest">
 </head><body class="relatos-web">
 <a class="salto" href="#contenido">Saltar al contenido</a>
 <div class="home-cover" id="inicio">{% include barra.html raiz="/" %}</div>
 <main id="contenido"><h1>Mis relatos</h1><p class="intro">Cada día trae una historia, sentida o vivida. Cada día algo despierta en mí una emoción que solo puedo plasmar pintándola con mis palabras.</p>
 {% include cartas.html %}
+{% include avisos.html %}
 <div class="relatos">{% for relato in site.posts %}<a class="tarjeta" href="{{ relato.url | relative_url }}">{% if relato.image %}<img src="{{ relato.image }}" alt="Imagen de {{ relato.title | escape }}" loading="lazy">{% endif %}<div class="cuerpo"><p class="fecha">{{ relato.date | date: "%d/%m/%Y" }}</p><h2>{{ relato.title | escape }}</h2><p class="extracto">{{ relato.excerpt | strip_html | strip_newlines | truncate: 180 }}</p><span class="leer">Leer relato →</span></div></a>{% else %}<p class="vacio">Pronto habrá relatos para leer.</p>{% endfor %}</div>
 {% include firma.html %}
 </main></body></html>
