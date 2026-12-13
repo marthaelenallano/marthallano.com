@@ -1,5 +1,5 @@
+{% if site.cartas_correo %}
 <details class="cartas">
-  {% if site.cartas_correo %}
   <summary>Si querés que te avise por correo cuando publique un relato o un libro, <span>suscríbete aquí</span>.</summary>
   <form id="cartas-form">
     <label for="cartas-email">Tu correo electrónico</label>
@@ -10,12 +10,8 @@
     <p id="cartas-nota">Te enviaré un enlace para confirmar tu correo. Solo vas a recibir avisos de mis publicaciones. Podés darte de baja en cualquier momento.</p>
     <p id="cartas-estado" role="status"></p>
   </form>
-  {% else %}
-  <summary>Para recibir mis nuevos relatos y libros en tu lector de noticias, <span>suscríbete aquí</span>.</summary>
-  <p id="cartas-ayuda">Copiá este enlace en tu lector de noticias (RSS o Atom). Los avisos por correo todavía no están disponibles.</p>
-  <input aria-label="Enlace de suscripción" readonly value="https://marthallano.com/relatos.xml" onclick="this.select()">
-  {% endif %}
 </details>
+{% endif %}
 <script>
 (()=>{
  const $=id=>document.getElementById(id), prueba=location.protocol==='file:'||location.href==='about:srcdoc';
@@ -41,10 +37,20 @@
  const url=prueba?'https://marthallano.com{{ page.url | relative_url }}':location.origin+publicacion,title=document.title;
  $('whatsapp').href='https://wa.me/?text='+encodeURIComponent(title+' '+url);
  $('correo').href='mailto:?subject='+encodeURIComponent(title)+'&body='+encodeURIComponent(url);
- $('compartir').onclick=async()=>{
-   if(navigator.share){try{await navigator.share({title,url});return}catch(e){if(e.name==='AbortError')return}}
-   $('opciones').hidden=!$('opciones').hidden;
+ $('compartir').onclick=()=>{
+   const panel=$('opciones');
+   panel.hidden=!panel.hidden;
+   $('compartir').setAttribute('aria-expanded',String(!panel.hidden));
+   $('aviso').textContent='';
+   $('enlace').hidden=true;
  };
+ if(navigator.share){
+   $('mas-compartir').hidden=false;
+   $('mas-compartir').onclick=async()=>{
+     try{await navigator.share({title,url})}
+     catch(e){if(e.name!=='AbortError')$('aviso').textContent='Podés usar WhatsApp, copiar el enlace o enviarlo por correo.'}
+   };
+ }
  $('copiar').onclick=async()=>{try{await navigator.clipboard.writeText(url);$('aviso').textContent='Enlace copiado.'}catch{const x=$('enlace');x.hidden=false;x.value=url;x.select()}};
  if(!$('comentar'))return;
  $('comentar').onclick=()=>{let x=$('conversacion');x.hidden=!x.hidden;$('comentar').setAttribute('aria-expanded',String(!x.hidden))};
