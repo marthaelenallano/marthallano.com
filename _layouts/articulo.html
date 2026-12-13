@@ -11,14 +11,15 @@ layout: null
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  {% include estilos.html %}
   <style>
     {% include barra.css %}
-    main { width: min(100% - 40px, 1168px); margin: 0 auto; padding: 54px 0 0; }
-    .cabecera { max-width: 900px; margin: 0 auto 34px; padding-left: 0; text-align: center; }
+    main { width: min(100% - 40px, 1168px); margin: 0 auto; padding: 24px 0 0; }
+    .cabecera { max-width: 900px; margin: 0 auto 24px; padding-left: 0; text-align: center; }
     h1 { margin: 0; color: #2f5d3a; font-family: "DM Sans", sans-serif; font-size: clamp(1.45rem, 1.9vw, 1.8rem); font-weight: 500; line-height: 1.25; letter-spacing: .015em; text-transform: uppercase; }
     .fecha { margin: 24px auto 0; max-width: 900px; color: #85877f; font-size: .72rem; font-weight: 400; letter-spacing: .025em; text-transform: none; text-align: right; }
-    figure { max-width: 1000px; margin: 0 auto 42px; }
-    figure img { display: block; width: 100%; max-height: 600px; object-fit: contain; background: #f0f0eb; }
+    figure { max-width: 640px; margin: 0 auto 30px; }
+    figure img { display: block; width: auto; height: auto; max-width: 100%; max-height: min(45vh, 340px); margin: auto; }
     .contenido-relato { max-width: 900px; margin: 0 auto; font-size: 14pt; line-height: 1.8; }
     .contenido-relato, .contenido-relato * { font-size: 14pt !important; }
     @media (min-width: 921px) {
@@ -58,8 +59,9 @@ layout: null
     }
   </style>
 </head>
-<body>
-  {% include barra.html volver="/relatos/" %}
+<body class="relatos-web">
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+<div class="home-cover" id="inicio">{% include barra.html raiz="/" %}</div>
   <main id="contenido">
     <header class="cabecera">
       <h1>{{ page.title | escape }}</h1>
