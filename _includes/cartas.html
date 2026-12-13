@@ -1,0 +1,71 @@
+<details class="cartas">
+  {% if site.cartas_correo %}
+  <summary>Si querés que te avise por correo cuando publique un relato o un libro, <span>suscríbete aquí</span>.</summary>
+  <form id="cartas-form">
+    <label for="cartas-email">Tu correo electrónico</label>
+    <div class="cartas-fila">
+      <input id="cartas-email" name="correo" type="email" autocomplete="email" placeholder="nombre@ejemplo.com" maxlength="254" required aria-describedby="cartas-nota">
+      <button type="submit">Suscribirme</button>
+    </div>
+    <p id="cartas-nota">Te enviaré un enlace para confirmar tu correo. Solo vas a recibir avisos de mis publicaciones. Podés darte de baja en cualquier momento.</p>
+    <p id="cartas-estado" role="status"></p>
+  </form>
+  {% else %}
+  <summary>Para recibir mis nuevos relatos y libros en tu lector de noticias, <span>suscríbete aquí</span>.</summary>
+  <p id="cartas-ayuda">Copiá este enlace en tu lector de noticias (RSS o Atom). Los avisos por correo todavía no están disponibles.</p>
+  <input aria-label="Enlace de suscripción" readonly value="https://marthallano.com/relatos.xml" onclick="this.select()">
+  {% endif %}
+</details>
+<script>
+(()=>{
+ const $=id=>document.getElementById(id), prueba=location.protocol==='file:'||location.href==='about:srcdoc';
+ let lector='';
+ const publicacion=location.pathname;
+ async function api(accion,data={}){
+  if(prueba)throw new Error('Vista previa. No se guardaron datos ni se envió ningún correo.');
+  const r=await fetch('https://reservarobledal.marthallano.com/cartas/api/',{method:'POST',credentials:'omit',headers:{'Content-Type':'application/json'},body:JSON.stringify({accion,publicacion,lector,...data})});
+  if(!r.ok)throw new Error('No se pudo completar la solicitud. Intentá de nuevo más tarde.');
+  return r.json();
+ }
+ function enviar(form,accion,estado,exito){
+  form.addEventListener('submit',async e=>{
+   e.preventDefault();
+   const b=form.querySelector('button');b.disabled=true;estado.textContent='Enviando…';
+   try{const r=await api(accion,Object.fromEntries(new FormData(form)));form.reset();estado.textContent=exito;if(accion==='comentar')pintar(r)}
+   catch(err){estado.textContent=prueba?err.message:'No se pudo enviar. Intentá de nuevo más tarde.'}
+   finally{b.disabled=false}
+  });
+ }
+ if($('cartas-form'))enviar($('cartas-form'),'alta',$('cartas-estado'),'Si tu dirección aún no está confirmada, revisá tu correo para completar la suscripción.');
+ if(!$('compartir'))return;
+ const url=prueba?'https://marthallano.com{{ page.url | relative_url }}':location.origin+publicacion,title=document.title;
+ $('whatsapp').href='https://wa.me/?text='+encodeURIComponent(title+' '+url);
+ $('correo').href='mailto:?subject='+encodeURIComponent(title)+'&body='+encodeURIComponent(url);
+ $('compartir').onclick=async()=>{
+   if(navigator.share){try{await navigator.share({title,url});return}catch(e){if(e.name==='AbortError')return}}
+   $('opciones').hidden=!$('opciones').hidden;
+ };
+ $('copiar').onclick=async()=>{try{await navigator.clipboard.writeText(url);$('aviso').textContent='Enlace copiado.'}catch{const x=$('enlace');x.hidden=false;x.value=url;x.select()}};
+ if(!$('comentar'))return;
+ $('comentar').onclick=()=>{let x=$('conversacion');x.hidden=!x.hidden;$('comentar').setAttribute('aria-expanded',String(!x.hidden))};
+ function pintar(r){
+  $('gusto').setAttribute('aria-pressed',String(r.gusta));
+  $('cantidad').textContent=r.total?' · '+r.total:'';
+  $('numero').textContent=r.comentarios.length?' · '+r.comentarios.length:'';
+  $('comentarios').replaceChildren();
+  for(const c of r.comentarios){
+   let q=document.createElement('blockquote'),n=document.createElement('strong'),p=document.createElement('p');
+   n.textContent=c.nombre;p.textContent=c.mensaje;q.append(n,p);$('comentarios').append(q);
+  }
+ }
+ enviar($('opinion'),'comentar',$('resultado'),'Gracias por escribir. Tu comentario quedó en revisión.');
+ lector=crypto.randomUUID();
+ try{lector=localStorage.getItem('ml-lector')||lector;localStorage.setItem('ml-lector',lector)}catch{}
+ $('gusto').onclick=async()=>{
+   let b=$('gusto');b.disabled=true;
+   try{pintar(await api(b.getAttribute('aria-pressed')==='true'?'quitar':'gustar'));$('aviso').textContent=''}
+   catch(e){$('aviso').textContent=prueba?e.message:'No se pudo guardar tu respuesta.'}finally{b.disabled=false}
+ };
+ if(!prueba)api('leer').then(pintar).catch(()=>{$('aviso').textContent='Los comentarios y los «Me gusta» no están disponibles ahora.'});
+})();
+</script>

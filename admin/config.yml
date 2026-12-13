@@ -20,6 +20,7 @@ collections:
     format: "frontmatter"
     fields:
       - { name: "layout", widget: "hidden", default: "articulo" }
+      - { label: "Publicación", name: "tipo", widget: "select", options: ["Relato", "Libro"], default: "Relato" }
       - { label: "Título", name: "title", widget: "string" }
       - { label: "Fecha", name: "date", widget: "datetime" }
       - { label: "Imagen principal", name: "image", widget: "image", required: false }

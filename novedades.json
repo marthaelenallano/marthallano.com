@@ -1,0 +1,8 @@
+---
+layout: null
+---
+[
+{% for escrito in site.posts %}
+  {"url":{{ escrito.url | relative_url | jsonify }},"titulo":{{ escrito.title | jsonify }},"tipo":{{ escrito.tipo | default: "Relato" | jsonify }},"fecha":{{ escrito.date | date_to_xmlschema | jsonify }},"imagen":{{ escrito.image | default: "" | jsonify }}}{% unless forloop.last %},{% endunless %}
+{% endfor %}
+]
