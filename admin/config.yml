@@ -25,3 +25,4 @@ collections:
       - { label: "Fecha", name: "date", widget: "datetime" }
       - { label: "Imagen principal", name: "image", widget: "image", required: false }
       - { label: "Contenido", name: "body", widget: "markdown" }
+      - { label: "Listo", name: "listo", widget: "boolean", default: false, required: false, hint: "Marcá Listo y guardá para publicar. Sin marcarlo, guardás un borrador." }
