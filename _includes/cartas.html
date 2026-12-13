@@ -44,13 +44,6 @@
    $('aviso').textContent='';
    $('enlace').hidden=true;
  };
- if(navigator.share){
-   $('mas-compartir').hidden=false;
-   $('mas-compartir').onclick=async()=>{
-     try{await navigator.share({title,url})}
-     catch(e){if(e.name!=='AbortError')$('aviso').textContent='Podés usar WhatsApp, copiar el enlace o enviarlo por correo.'}
-   };
- }
  $('copiar').onclick=async()=>{try{await navigator.clipboard.writeText(url);$('aviso').textContent='Enlace copiado.'}catch{const x=$('enlace');x.hidden=false;x.value=url;x.select()}};
  if(!$('comentar'))return;
  $('comentar').onclick=()=>{let x=$('conversacion');x.hidden=!x.hidden;$('comentar').setAttribute('aria-expanded',String(!x.hidden))};
