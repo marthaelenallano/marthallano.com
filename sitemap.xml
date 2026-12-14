@@ -7,7 +7,7 @@ layout: null
     <loc>https://marthallano.com/</loc>
   </url>
   <url>
-    <loc>https://marthallano.com/relatos.html</loc>
+    <loc>https://marthallano.com/relatos/</loc>
   </url>
   {% for post in site.posts %}
   <url>
