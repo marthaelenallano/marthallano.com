@@ -1,0 +1,103 @@
+<button id="piano-portada" type="button" aria-pressed="false" aria-label="Piano suave" title="Activar piano">
+  <span aria-hidden="true">♫</span> Piano
+</button>
+<style>
+#piano-portada {
+  position:fixed; bottom:calc(16px + env(safe-area-inset-bottom)); left:16px;
+  z-index:90; display:flex; align-items:center; gap:7px; min-height:44px;
+  padding:0 15px; border:1px solid #36594155; border-radius:30px;
+  background:#fffdf7ed; color:#315339; cursor:pointer;
+  font:500 14px "DM Sans",sans-serif; box-shadow:0 2px 12px #20352414;
+}
+#piano-portada span {font-size:19px}
+#piano-portada[aria-pressed="true"] {background:#315339;color:white}
+#piano-portada:focus-visible {outline:3px solid #c89144;outline-offset:3px}
+@media print {#piano-portada {display:none}}
+</style>
+<script>
+(() => {
+  const button = document.getElementById('piano-portada');
+  const Audio = window.AudioContext || window.webkitAudioContext;
+  if (!Audio) { button.remove(); return; }
+  const key = 'martha-piano';
+  let enabled = true;
+  try { enabled = localStorage.getItem(key) !== 'off'; } catch {}
+  let ctx, master, timer, next, step = 0;
+  // Ocho compases en 6/8. Los ceros dejan respirar la melodía.
+  const score = [
+    [50,57,64,66,69,0], [45,57,61,64,0,61],
+    [47,54,62,66,64,0], [43,50,59,62,0,0],
+    [50,57,66,69,73,0], [42,54,64,69,66,0],
+    [43,50,59,62,64,0], [45,52,62,61,0,0]
+  ];
+  function note(midi, time, velocity) {
+    const hz = 440 * 2 ** ((midi - 69) / 12);
+    // Ataque corto y caída más rápida en los armónicos superiores.
+    [1,.32,.13,.055,.022].forEach((level,i) => {
+      const osc = ctx.createOscillator(), envelope = ctx.createGain();
+      const end = time + 5 / (1 + .52*i);
+      osc.frequency.value = hz * (i+1) * Math.sqrt(1 + .00014*i*i);
+      envelope.gain.setValueAtTime(0,time);
+      envelope.gain.linearRampToValueAtTime(level*velocity,time+.009);
+      envelope.gain.exponentialRampToValueAtTime(.00005,end);
+      osc.connect(envelope).connect(master);
+      osc.start(time);
+      osc.stop(end);
+    });
+  }
+  function schedule() {
+    if (next < ctx.currentTime) next = ctx.currentTime+.02;
+    while (next < ctx.currentTime+.25) {
+      const beat = step%6, bar = score[Math.floor(step/6)];
+      if (bar[beat]) note(bar[beat], next, [.54,.34,.6,.47,.5,.32][beat]);
+      next += [.47,.45,.49,.46,.47,.54][beat];
+      step = (step+1)%48;
+    }
+  }
+  function show(on) {
+    button.setAttribute('aria-pressed',String(on));
+    button.title = on ? 'Silenciar piano' : 'Activar piano';
+  }
+  function stop() {
+    clearInterval(timer);
+    timer = null;
+    show(false);
+    if (!ctx) return;
+    const old = ctx;
+    master.gain.setTargetAtTime(0,old.currentTime,.025);
+    ctx = null;
+    setTimeout(() => old.close().catch(()=>{}),160);
+  }
+  async function start() {
+    if (!enabled || timer || document.hidden) return;
+    try {
+      if (!ctx) {
+        ctx = new Audio();
+        master = ctx.createGain();
+        master.gain.value = 0;
+        master.connect(ctx.destination);
+      }
+      const active = ctx;
+      await active.resume();
+      if (ctx !== active || timer || !enabled || document.hidden) return;
+      master.gain.setTargetAtTime(.11,ctx.currentTime,.45);
+      next = ctx.currentTime+.04;
+      schedule();
+      timer = setInterval(schedule,100);
+      show(true);
+    } catch { stop(); }
+  }
+  button.addEventListener('click', () => {
+    enabled = !timer;
+    try { localStorage.setItem(key,enabled?'on':'off'); } catch {}
+    if (enabled) start(); else stop();
+  });
+  document.addEventListener('click', event => {
+    if (!event.target.closest('#piano-portada,a,button,input,textarea,select,video,audio')) start();
+  });
+  window.addEventListener('pagehide',stop);
+  // Si el navegador permite el audio de entrada, empezar sin esperar el primer clic.
+  if (navigator.getAutoplayPolicy?.('audiocontext') === 'allowed') start();
+  document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); });
+})();
+</script>
