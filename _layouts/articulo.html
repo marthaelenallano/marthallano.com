@@ -44,14 +44,20 @@ layout: null
     .utilidades:has(#opciones:not([hidden])) {flex-direction:column;gap:6px}
     .utilidades .acciones,.utilidades #opciones {justify-content:center}
     .utilidades #aviso,.utilidades [role=status] {text-align:center;font-size:13px}
+    .base-relato {display:flex;align-items:center;gap:clamp(24px,4vw,58px);padding:14px 0 24px;border-top:1px solid #dfe4dc}
     .pie-articulo,.remate {justify-content:space-between;gap:18px}
-    .pie-articulo {border-block:1px solid #dfe4dc;font-size:15px;font-weight:500;line-height:1.45;padding:17px 0;overflow-wrap:anywhere}
+    .pie-articulo {flex:1;min-width:0}
+    .pie-articulo {font-size:15px;font-weight:500;line-height:1.45;overflow-wrap:anywhere}
     .pie-articulo a {padding:5px 0}
     .pie-articulo .todos {flex:none;text-align:center}
     .pie-articulo .siguiente {text-align:right}
     .pie-articulo:has(a:only-child) {justify-content:center}
     .pie-articulo:has(a:nth-child(3)) {display:grid;grid-template-columns:1fr auto 1fr}
-    .remate {padding:10px 0 24px}
+    .remate {flex:none;gap:clamp(18px,3vw,42px)}
+    @media(max-width:810px){
+      .base-relato {display:block}
+      .remate {margin-top:12px}
+    }
     .remate .firma-autora {padding:0;margin:0;text-align:left}
     .remate .ml-idiomas {position:static;text-shadow:none;z-index:auto;margin-right:-10px}
     .remate .ml-idiomas a {font-size:13px;width:38px}
@@ -98,6 +104,7 @@ layout: null
     {% include cartas.html %}
         {% include avisos.html %}
       </div>
+      <div class="base-relato">
     <nav class="pie-articulo" aria-label="Navegación entre relatos">
       {% if page.previous %}<a class="anterior" href="{{ page.previous.url | relative_url }}">← {{ page.previous.title | escape }}</a>{% endif %}
       <a class="todos" href="/relatos/">Todos mis relatos</a>
@@ -106,6 +113,7 @@ layout: null
       <div class="remate">
         {% include firma.html %}
         {% include idiomas.html %}
+      </div>
       </div>
     </div>
   </main>
