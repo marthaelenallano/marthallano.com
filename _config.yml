@@ -4,3 +4,6 @@ defaults:
       type: posts
     values:
       layout: articulo
+
+plugins:
+  - jekyll-redirect-from
