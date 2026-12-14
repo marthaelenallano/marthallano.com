@@ -1,27 +1,24 @@
-<button id="piano-portada" type="button" aria-pressed="false" aria-label="Piano suave" title="Activar piano">
-  <span aria-hidden="true">♫</span> Piano
+<button id="piano-portada" type="button" aria-pressed="false" aria-label="Piano suave" title="Reproducir piano">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+    <path class="ml-play" d="M5 3 L21 12 5 21Z"/>
+    <path class="ml-pause" d="M5 4h5v16H5zM14 4h5v16h-5z"/>
+  </svg>
 </button>
 <style>
 #piano-portada {
-  position:fixed; bottom:calc(16px + env(safe-area-inset-bottom)); left:16px;
-  z-index:90; display:flex; align-items:center; gap:7px; min-height:44px;
-  padding:0 15px; border:1px solid #36594155; border-radius:30px;
-  background:#fffdf7ed; color:#315339; cursor:pointer;
-  font:500 14px "DM Sans",sans-serif; box-shadow:0 2px 12px #20352414;
+  justify-self:end; display:grid; place-items:center; width:44px; height:44px;
+  padding:0; margin:0; border:0; background:none; box-shadow:none; color:white;
+  cursor:pointer; filter:drop-shadow(0 1px 4px #0008);
 }
-#piano-portada span {font-size:19px}
-#piano-portada[aria-pressed="true"] {background:#315339;color:white}
-#piano-portada:focus-visible {outline:3px solid #c89144;outline-offset:3px}
-@media print {#piano-portada {display:none}}
+#piano-portada[aria-pressed="false"] .ml-pause,
+#piano-portada[aria-pressed="true"] .ml-play {display:none}
 </style>
 <script>
 (() => {
   const button = document.getElementById('piano-portada');
   const Audio = window.AudioContext || window.webkitAudioContext;
   if (!Audio) { button.remove(); return; }
-  const key = 'martha-piano';
-  let enabled = true;
-  try { enabled = localStorage.getItem(key) !== 'off'; } catch {}
+  let enabled = false;
   let ctx, master, timer, next, step = 0;
   // Ocho compases en 6/8. Los ceros dejan respirar la melodía.
   const score = [
@@ -89,15 +86,9 @@
   }
   button.addEventListener('click', () => {
     enabled = !timer;
-    try { localStorage.setItem(key,enabled?'on':'off'); } catch {}
     if (enabled) start(); else stop();
   });
-  document.addEventListener('click', event => {
-    if (!event.target.closest('#piano-portada,a,button,input,textarea,select,video,audio')) start();
-  });
   window.addEventListener('pagehide',stop);
-  // Si el navegador permite el audio de entrada, empezar sin esperar el primer clic.
-  if (navigator.getAutoplayPolicy?.('audiocontext') === 'allowed') start();
   document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); });
 })();
 </script>
