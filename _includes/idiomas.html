@@ -1,0 +1,21 @@
+<nav class="ml-idiomas notranslate" translate="no" aria-label="Idiomas">
+  {% assign original = page.url | replace: '/index.html', '/' | prepend: 'https://marthallano.com' %}
+  {% assign destino = original | cgi_escape %}
+  <a href="{{ original }}" lang="es" aria-label="Español" title="Español">ES</a>
+  <a href="https://translate.google.com/translate?sl=es&amp;tl=en&amp;u={{ destino }}" lang="en" rel="noreferrer" aria-label="English · Google Translate" title="English · Google Translate">EN</a>
+  <a href="https://translate.google.com/translate?sl=es&amp;tl=pt-PT&amp;u={{ destino }}" lang="pt-PT" rel="noreferrer" aria-label="Português de Portugal · Google Tradutor" title="Português de Portugal · Google Tradutor">PT</a>
+</nav>
+<style>
+nav.ml-idiomas {
+  position:fixed; bottom:calc(16px + env(safe-area-inset-bottom)); right:16px;
+  display:flex; gap:0; width:auto; padding:0; margin:0; z-index:90;
+  border:1px solid #36594155; border-radius:30px; background:#fffdf7f5;
+  box-shadow:0 2px 12px #20352414;
+}
+nav.ml-idiomas a {
+  display:grid; place-items:center; width:44px; height:44px; border-radius:50%;
+  font:500 13px/1 "DM Sans",sans-serif; text-decoration:none; color:#315339;
+}
+nav.ml-idiomas a:hover,nav.ml-idiomas a:focus-visible {background:#315339;color:white}
+@media print {nav.ml-idiomas {display:none}}
+</style>
