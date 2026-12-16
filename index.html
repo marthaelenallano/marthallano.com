@@ -4056,4 +4056,11 @@ body:is(.relatos-web,:has(.seccion:target)) #inicio .menu-hamburguesa span {back
 <svg width="0" height="0" style="position:absolute;pointer-events:none" xmlns="http://www.w3.org/2000/svg"><filter id="ml-color" color-interpolation-filters="sRGB"><feColorMatrix in="SourceGraphic" values="1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 1 0" result="c0"/><feColorMatrix in="SourceGraphic" values="0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 1 0" result="c1"/><feColorMatrix in="SourceGraphic" values="0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 1 0" result="c2"/><feBlend in="c0" in2="c1" mode="darken"/><feBlend in2="c2" mode="darken" result="darken"/><feBlend in="c0" in2="c1" mode="lighten"/><feBlend in2="c2" mode="lighten" result="lighten"/><feComponentTransfer in="darken"><feFuncR type="gamma" amplitude="1" exponent="3" offset="0"/><feFuncG type="gamma" amplitude="1" exponent="3" offset="0"/><feFuncB type="gamma" amplitude="1" exponent="3" offset="0"/></feComponentTransfer><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0 0 0 1" result="mask"/><feComposite in="SourceGraphic" in2="mask" operator="in" result="rgb"/><feColorMatrix in="lighten" values="-2 0 0 0 1.25 0 -2 0 0 1.25 0 0 -2 0 1.25 0 0 0 1 0"/><feBlend in2="rgb" mode="screen"/></filter></svg>
 
 <style>.navegacion-sociales .social-pijiba{grid-area:pijiba;color:#fff!important}@media(max-width:600px){body:has(#mundo:target) #inicio .topbar .isotipo-reserva-movil{transform:translateY(-18px)!important;justify-self:end!important}body:has(#mundo:target) #inicio .topbar .isotipo-reserva-movil img{width:48px!important;flex-basis:48px!important;transform:none!important}body:has(#mundo:target) #inicio .topbar .menu-hamburguesa{translate:0 8px}}</style>
-</body></html>
+<style>
+@media(min-width:901px){
+.home-cover .topbar .navegacion{gap:12px!important;left:0!important;width:100%!important;max-width:100%!important;}
+.home-cover .topbar .navegacion-enlaces{transform:none!important;margin-right:0!important;gap:clamp(5px,.65vw,12px)!important;flex:1 1 0!important;min-width:0!important;}
+.home-cover .topbar .navegacion-enlaces>a{flex:0 1 auto!important;white-space:normal!important;text-align:center!important;min-width:0!important;}
+.home-cover .topbar .navegacion-sociales{flex:0 0 auto!important;margin-left:0!important;min-width:145px!important;}
+}
+</style></body></html>
