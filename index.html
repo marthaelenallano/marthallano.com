@@ -2578,7 +2578,7 @@ layout: null
     /* Tarjetas de los cinco espacios: estilos limitados a esta sección */
     #sostenibilidad .espacios-grid {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(5, minmax(0, 1fr));
       gap: 34px 22px;
       align-items: start;
     }
@@ -2718,19 +2718,27 @@ layout: null
 
         <span class="separador">◆</span>
 
-        <a href="#sostenibilidad">La sostenibilidad empieza con casas</a>
+        <a href="#sostenibilidad">
+          La sostenibilidad empieza con casas
+        </a>
 
         <span class="separador">◆</span>
 
-        <a href="#emociones">Gestionando mis emociones</a>
+        <a href="#emociones">
+          Gestionando mis emociones
+        </a>
 
         <span class="separador">◆</span>
 
-        <a href="#disenar">Diseñar para interpretar</a>
+        <a href="#disenar">
+          Diseñar para interpretar
+        </a>
 
         <span class="separador">◆</span>
 
-        <a href="#luz">Captando la luz que veo</a>
+        <a href="#luz">
+          Captando la luz que veo
+        </a>
 
 
         </div>
@@ -2821,7 +2829,7 @@ layout: null
           </span>
         </a>
 
-        <a class="social social-pijiba" href="/pijibalodge/" aria-label="Pijibá Lodge" title="Pijibá Lodge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 21V3h6a5 5 0 0 1 0 10H7"/></svg></a>
+        <a class="social social-pijiba" href="/pijibalodge/" aria-label="Pijibá Lodge" title="Pijibá Lodge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21V3h6a5 5 0 0 1 0 10H7"/></svg></a>
         <!-- BOLSA DE COMPRAS: icono visual, listo para activar más adelante -->
         <a class="social bolsa-compras" href="#tienda" aria-label="Tienda">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
@@ -3995,8 +4003,8 @@ body:has(.seccion:target) .seccion:target .bloque p:not(.cita) {
   body:not(.sin-franja) .home-cover .topbar .navegacion-sociales {
     position: relative;
     grid-template-areas: "instagram linkedin world-pulse pijiba bolsa";
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    width: calc(125px + clamp(12px, .9vw, 21px));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    width: calc(103px + clamp(12px, .9vw, 21px));
     height: 46px;
   }
   body:not(.sin-franja) .home-cover .topbar .navegacion-sociales .isotipo-reserva {
@@ -4057,24 +4065,4 @@ body:is(.relatos-web,:has(.seccion:target)) #inicio .menu-hamburguesa span {back
 </style>
 <svg width="0" height="0" style="position:absolute;pointer-events:none" xmlns="http://www.w3.org/2000/svg"><filter id="ml-color" color-interpolation-filters="sRGB"><feColorMatrix in="SourceGraphic" values="1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 0 1 0" result="c0"/><feColorMatrix in="SourceGraphic" values="0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 0 1 0" result="c1"/><feColorMatrix in="SourceGraphic" values="0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 0 1 0" result="c2"/><feBlend in="c0" in2="c1" mode="darken"/><feBlend in2="c2" mode="darken" result="darken"/><feBlend in="c0" in2="c1" mode="lighten"/><feBlend in2="c2" mode="lighten" result="lighten"/><feComponentTransfer in="darken"><feFuncR type="gamma" amplitude="1" exponent="3" offset="0"/><feFuncG type="gamma" amplitude="1" exponent="3" offset="0"/><feFuncB type="gamma" amplitude="1" exponent="3" offset="0"/></feComponentTransfer><feColorMatrix values="1 0 0 0 0 0 1 0 0 0 0 0 1 0 0 -1 0 0 0 1" result="mask"/><feComposite in="SourceGraphic" in2="mask" operator="in" result="rgb"/><feColorMatrix in="lighten" values="-2 0 0 0 1.25 0 -2 0 0 1.25 0 0 -2 0 1.25 0 0 0 1 0"/><feBlend in2="rgb" mode="screen"/></filter></svg>
 
-<style>.navegacion-sociales .social-pijiba{grid-area:pijiba;color:#fff!important}@media(max-width:600px){body:has(#mundo:target) #inicio .topbar .isotipo-reserva-movil{transform:translateY(-18px)!important;justify-self:end!important}body:has(#mundo:target) #inicio .topbar .isotipo-reserva-movil img{width:48px!important;flex-basis:48px!important;transform:none!important}body:has(#mundo:target) #inicio .topbar .menu-hamburguesa{translate:0 8px}}</style>
-<style>
-@media(min-width:901px){
-.home-cover .topbar .navegacion{gap:12px!important;left:0!important;width:100%!important;max-width:100%!important;}
-.home-cover .topbar .navegacion-enlaces{transform:none!important;margin-right:0!important;gap:clamp(5px,.65vw,12px)!important;flex:1 1 0!important;min-width:0!important;}
-.home-cover .topbar .navegacion-enlaces>a{flex:0 1 auto!important;white-space:normal!important;text-align:center!important;min-width:0!important;}
-.home-cover .topbar .navegacion-sociales{flex:0 0 auto!important;margin-left:0!important;min-width:145px!important;}
-}
-</style><style>#sostenibilidad .ensayo-sostenibilidad{display:block!important;max-width:900px!important;margin-inline:auto!important}#sostenibilidad .ensayo-sostenibilidad p{font-size:clamp(.98rem,1.25vw,1.1rem)!important;line-height:1.8!important;margin-bottom:1.25em!important}#sostenibilidad .ensayo-foto{margin:2rem 0!important}#sostenibilidad .ensayo-foto img{display:block;width:100%;height:auto;max-height:580px;object-fit:contain}</style><style>.navegacion-enlaces .menu-linea{display:block;white-space:nowrap;line-height:1.2}.home-cover .topbar .navegacion-enlaces>a:has(.menu-linea){display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:0!important;text-align:center!important}@media(min-width:901px){.home-cover .topbar .navegacion-enlaces>a:not(:has(.menu-linea)){white-space:nowrap!important}.home-cover .topbar .navegacion-enlaces{font-size:clamp(.58rem,.69vw,.82rem)!important}}</style><style>
-@media(min-width:901px){
-#inicio.home-cover .topbar{align-items:flex-end!important;flex-wrap:nowrap!important}
-#inicio.home-cover .topbar .identidad{transform:none!important;align-self:flex-end!important;margin-bottom:0!important}
-#inicio.home-cover .topbar .navegacion{align-self:flex-end!important;align-items:flex-end!important;margin-bottom:0!important;padding-bottom:0!important;flex-wrap:nowrap!important}
-#inicio.home-cover .topbar .navegacion-enlaces{align-items:flex-end!important;align-self:flex-end!important;padding-bottom:0!important}
-#inicio.home-cover .topbar .navegacion-enlaces>a{align-self:flex-end!important;justify-content:flex-end!important;line-height:1.2!important;margin-bottom:0!important;padding-bottom:0!important}
-#inicio.home-cover .topbar .navegacion-enlaces .separador{align-self:flex-end!important;margin-bottom:.35em!important}
-#inicio.home-cover .topbar .navegacion-sociales{align-self:flex-end!important;align-items:end!important;height:20px!important;margin-bottom:0!important;padding-bottom:0!important}
-#inicio.home-cover .topbar .navegacion-sociales .social{align-self:end!important;margin-bottom:0!important}
-body:not(.sin-franja) #inicio.home-cover .topbar .navegacion-sociales .isotipo-reserva{bottom:32px!important}
-}
-</style><style>@media(min-width:901px){#inicio.home-cover .topbar{gap:clamp(8px,1vw,20px)!important}#inicio.home-cover .topbar .identidad{flex:0 0 clamp(90px,10vw,176px)!important;width:clamp(90px,10vw,176px)!important;min-width:0!important;max-width:176px!important}#inicio.home-cover .topbar .identidad .logo-martha{width:100%!important;min-width:0!important;max-width:100%!important}#inicio.home-cover .topbar .navegacion{flex:1 1 0!important;width:auto!important;gap:clamp(6px,.8vw,15px)!important}#inicio.home-cover .topbar .navegacion-enlaces{font-size:clamp(8px,.76vw,13px)!important;gap:clamp(3px,.45vw,9px)!important;justify-content:space-between!important}#inicio.home-cover .topbar .navegacion-enlaces>a{white-space:nowrap!important;flex:0 0 auto!important;letter-spacing:-.025em!important}#inicio.home-cover .topbar .navegacion-sociales{min-width:0!important;width:clamp(100px,10vw,155px)!important;gap:3px!important}#inicio.home-cover .topbar .navegacion-sociales .social{width:clamp(13px,1.2vw,18px)!important;min-width:0!important}#inicio.home-cover .topbar .navegacion-sociales .social svg{width:100%!important}}</style><style>@media(min-width:901px){#inicio.home-cover .topbar .identidad{flex:0 0 clamp(115px,11vw,209px)!important;width:clamp(115px,11vw,209px)!important;max-width:209px!important;margin:0!important;align-self:end!important}body:not(:has(.seccion:target)) #inicio.home-cover .topbar .identidad .logo-martha{height:auto!important;max-height:none!important;object-fit:contain!important;object-position:center bottom!important;margin:0!important}#inicio.home-cover .topbar{display:grid!important;grid-template-columns:auto minmax(0,1fr)!important;align-items:end!important;column-gap:clamp(8px,1vw,18px)!important}#inicio.home-cover .topbar .navegacion{position:relative!important;inset:auto!important;transform:none!important;translate:none!important;align-self:end!important;margin:0!important;width:100%!important;max-width:none!important;min-width:0!important}#inicio.home-cover .topbar .navegacion-enlaces{font-size:clamp(7px,.70vw,13px)!important;justify-content:space-between!important;gap:clamp(2px,.35vw,7px)!important}#inicio.home-cover .topbar .navegacion-sociales{position:relative!important;align-self:end!important;transform:none!important;translate:none!important}#inicio.home-cover .topbar .navegacion-enlaces>a{transform:none!important;translate:none!important}}</style><style>@media(min-width:901px){#inicio.home-cover .topbar{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:flex-end!important;justify-content:space-between!important;box-sizing:border-box!important;height:auto!important;min-height:0!important;padding:24px 3vw 0!important;gap:1.5vw!important}#inicio.home-cover .topbar .identidad{position:static!important;inset:auto!important;transform:none!important;translate:none!important;flex:0 0 12vw!important;width:12vw!important;max-width:190px!important;min-width:0!important;height:auto!important;min-height:0!important;max-height:none!important;margin:0!important;padding:0!important;display:block!important}#inicio.home-cover .topbar .identidad img.logo-martha{display:block!important;width:100%!important;height:auto!important;max-height:none!important;margin:0!important;padding:0!important;transform:none!important;translate:none!important}#inicio.home-cover .topbar .navegacion{position:static!important;inset:auto!important;transform:none!important;translate:none!important;display:flex!important;flex:1 1 0!important;width:auto!important;height:auto!important;min-height:0!important;max-height:none!important;align-self:flex-end!important;align-items:flex-end!important;margin:0!important;padding:0 0 2px!important;gap:1vw!important}#inicio.home-cover .topbar .navegacion-enlaces{display:flex!important;flex:1 1 0!important;align-items:center!important;justify-content:space-between!important;gap:.35vw!important;margin:0!important;padding:0!important;font-size:clamp(7px,.73vw,14px)!important;transform:none!important}#inicio.home-cover .topbar .navegacion-enlaces>a{white-space:nowrap!important;align-self:center!important;line-height:20px!important;margin:0!important;padding:0!important}#inicio.home-cover .topbar .navegacion-sociales{display:flex!important;position:relative!important;flex:0 0 auto!important;width:auto!important;height:20px!important;gap:.65vw!important;align-items:center!important;margin:0!important;padding:0!important}#inicio.home-cover .topbar .navegacion-sociales .isotipo-reserva{position:absolute!important;left:50%!important;bottom:30px!important;translate:-50% 0!important}#inicio.home-cover .topbar .navegacion-sociales .social{margin:0!important;align-self:center!important}#inicio.home-cover .topbar .menu-hamburguesa,#inicio.home-cover .topbar .isotipo-reserva-movil{display:none!important}}</style></body></html>
+<style>.navegacion-sociales .social-pijiba{grid-area:pijiba;color:#fff!important}@media(min-width:901px){body:not(.sin-franja) .home-cover .topbar .navegacion-sociales{width:calc(125px + clamp(12px,.9vw,21px))}.home-cover .topbar .navegacion-enlaces{margin-right:clamp(8px,1vw,16px)!important;gap:clamp(3px,.4vw,7px)!important;transform:none!important;font-size:clamp(.62rem,.70vw,.82rem)!important}}@media(max-width:600px){body:has(#mundo:target) #inicio .topbar .isotipo-reserva-movil{transform:translateY(-18px)!important}body:has(#mundo:target) #inicio .topbar .isotipo-reserva-movil img{width:48px!important;flex-basis:48px!important;transform:none!important}body:has(#mundo:target) #inicio .topbar .menu-hamburguesa{translate:0 8px}}#sostenibilidad .ensayo-sostenibilidad{display:block!important;max-width:900px!important;margin-inline:auto!important}#sostenibilidad .ensayo-sostenibilidad p{font-size:clamp(.98rem,1.25vw,1.1rem)!important;line-height:1.8!important;margin-bottom:1.25em!important}#sostenibilidad .ensayo-foto{margin:2rem 0!important}#sostenibilidad .ensayo-foto img{display:block;width:100%;height:auto;max-height:580px;object-fit:contain}</style></body></html>
