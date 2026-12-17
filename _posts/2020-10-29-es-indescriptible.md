@@ -2,7 +2,7 @@
 layout: articulo
 tipo: Relato
 title: "Es indescriptible"
-date: 2020-10-29T21:38:00.000-05:00
+date: 2020-10-29T21:38:00
 permalink: /2020/10/29/es-indescriptible.html
 listo: true
 ---
