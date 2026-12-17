@@ -5,8 +5,6 @@ title: "Sobreviviente"
 date: 2026-10-28T18:36:00.000-05:00
 listo: true
 ---
-<small>Hora de creación del archivo · 6:36 p. m.</small>
-
 <p>Todos lo somos. En alguna medida, a diario sobrevivimos diferentes batallas. Internas o externas. Hoy recordé que soy una sobreviviente de varias batallas personales, pero sobre todo de una en la que me suicidé. No me morí. No soy sobreviviente de esa muerte. Pero sí soy sobreviviente de un intento de suicidio y de solo acordarme se me hiela la sangre. Qué coraje quienes no se han quedado en el intento, sino que lo han hecho y, pues, se han matado o muerto en ese acto desesperado en que consiste matarnos. </p>
 
 <p>Muchos grandes de nuestra historia lo han logrado y me conmueve demasiado saber que sus vidas y las de sus amados cambiaron para siempre. No se muere uno solo. Uno se lleva un pedacito de cada uno de quienes lo amaban o lo amaron. Uno, al morir, debe irse con un pedacito de polvo de estrellas que hay de uno en todos. Quedan algunos fragmentos, recuerdos, memorias del tiempo compartido, de los instantes disfrutados, de los tiempos difíciles también, pero pensaría que al partir en ese viaje interestelar uno se lleva todo de uno y los otros intentan aferrarse a lo que les queda. Yo ese día y parte de esa noche no me morí. Pero sé que mi espíritu se suicidó una y otra vez en ese lugar tan alto que hoy, cuando regreso a él, lo veo y le agradezco a aquel niño que subió las escaleras por error y me recordó que yo era madre.</p>

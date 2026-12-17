@@ -5,8 +5,6 @@ title: "Crustafarianismo"
 date: 2026-03-09T08:28:00.000-05:00
 listo: true
 ---
-<small>Hora de creación del archivo · 8:28 a. m.</small>
-
 <p>Antes de empezar a leer quisiera que pusieras ésta bella pieza de una de mis pelis favoritas <a href="https://youtu.be/UDVtMYqUAyw?si=LmuzM7ACKoaaCZnO">https://youtu.be/UDVtMYqUAyw?si=LmuzM7ACKoaaCZnO</a></p>
 
 <p>Mientras unos aún están en las cavernas, en la Edad de Piedra, en la industrialización o apenas están aprendiendo a usar WhatsApp, X, e inclusive hasta su propio celular, el mundo ya llegó a esa era que jamás pensamos llegar. El asunto es que ese mundo ya está aquí y va a una velocidad inimaginable. El que no se suba a este tren, si es mejor que apague la luz, porque este tren ya los dejó.</p>

@@ -5,8 +5,6 @@ title: "Desde la diferencia"
 date: 2026-06-13T09:20:00.000-05:00
 listo: true
 ---
-<small>Hora de creación del archivo · 9:20 a. m.</small>
-
 <p>Desde ahí se supone que es desde donde podemos construir, construirnos, ser más grandes. Pero curiosamente, en nuestro caso no es verdad. Es como si a nosotros nada nos aplicara. Siempre somos la excepción a las reglas y llega un punto en el que verdaderamente cansa. Yo por lo menos, lo estoy. No hay forma de lograr que la diversidad nos una y sea nuestra fortaleza. Al menos no para nosotros. Por el contrario, es nuestra debilidad. Sea de izquierda, de derecha o del centro, no hay el respeto que exige la diferencia. Tenemos verdaderas y profundas diferencias marcadas por un país violento y en guerra constantemente. Nosotros somos la guerra. La empezamos en casa, seguimos con nuestros vecinos, a quienes atacamos ferozmente como si fueran nuestros mayores enemigos, y así se replica eso hacia nuestro lugar de vivienda y, por supuesto, a nuestro país y, al final, al mundo.</p>
 
 <p>Desde la diferencia podríamos aprender del otro, observar qué es lo que propone y hace diferente de nuestra teoría sobre la verdad que nosotros creemos única. El tema es que hay verdades que son muy dolorosas porque afectan a otros, y somos nosotros los que decidimos. Un páramo, un bosque, un ecosistema no son cosas. Son vida. Entonces toca ahí sentarse a tener una conversadita un poco más profunda porque no es que un administrador de un país de buenas a primeras quiera decidir sobre los bienes comunes. Y no solo comunes a nosotros. Hay bienes que son universales, planetarios. Creo que 50% de los páramos del mundo están aquí y nos salen con esa noticia de que hay que buscar recursos sin importar dónde estén. A ver, a ver. </p>

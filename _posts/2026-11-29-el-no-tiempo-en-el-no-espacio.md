@@ -6,8 +6,6 @@ date: 2026-11-29T04:45:00.000-05:00
 listo: true
 image: /imagenes/blog/relato-2026-11-29-el-no-tiempo-en-el-no-espacio.jpg
 ---
-<small>Hora de creación del archivo · 4:45 a. m.</small>
-
 <p><a href="https://music.youtube.com/watch?v=UgkvcWx8oXw">♫ Escuchar en YouTube Music</a></p>
 
 <p>Cuando habitamos de esta forma nuestra vida, entonces lo inesperado sucede, la magia ocurre, esos hilos invisibles desde los que nos veíamos aparecen enfrente de nosotros y todo empieza a suceder de una forma increíble y maravillosa, una, de la que no hay escapatoria. </p>

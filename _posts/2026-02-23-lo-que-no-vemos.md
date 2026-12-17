@@ -6,8 +6,6 @@ date: 2026-02-23T08:01:00.000-05:00
 listo: true
 image: /imagenes/blog/relato-2026-02-23-lo-que-no-vemos.jpg
 ---
-<small>Hora de creación del archivo · 8:01 a. m.</small>
-
 <p>Es eso que está por detrás de nosotros. Lo que intuimos cuando el cuerpo nos habla, pero que nuestra alma calla para poder continuar. La traición nació en alguna parte de nuestro mundo para lograr que uno u otro sobreviviera. Hay mil historias, cuentos, mitos, y leyendas, y seguro que alguno de ellos fue el nacimiento de esa capacidad de los seres de hacerles a los otros daño. Porque, al fin y al cabo, eso es lo que hace. Para mí, pudo haber sido cuando aún estábamos en las cuevas y protegíamos a los nuestros. Una noche cualquiera, cuando no fuimos capaces de entendernos como comunidad y pensamos que el fuego podía ser para unos pocos, o que cuando cazábamos no debíamos compartir nuestros alimentos, a pesar de que el trabajo fuera colectivo.</p>
 
 <p>Hay un fondo lejano en muchas de las cosas que hoy hacen o tal vez hacemos. Lo que yo sí tengo claro es que, sin compasión, generosidad y bondad, no vale mucho la pena vivir. La oscuridad no es algo que me rodee permanentemente, pero la he sentido cercana a mi vida. Sin embargo, lo que dicen de mí y de lo construido durante más de treinta años de sacrificios dice más de ellos que de mí. Solo la naturaleza sabe y puede reconocer las intenciones tan claramente. No podemos ir por la vida haciéndole daño a los seres humanos sin pensar que algún día nuestras palabras y nuestras acciones no tengan consecuencias sobre nosotros.</p>

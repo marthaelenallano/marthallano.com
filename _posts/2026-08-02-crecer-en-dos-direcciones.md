@@ -6,8 +6,6 @@ date: 2026-08-02T07:31:00.000-05:00
 listo: true
 image: /imagenes/blog/relato-2026-08-02-crecer-en-dos-direcciones.jpg
 ---
-<small>Hora de creación del archivo · 7:31 a. m.</small>
-
 <p>Qué gran reto. Una, en medio de la oscuridad y en silencio. Sin que te vean, sin ver, solo sentir. Instante tras instante, hacer lo tuyo, con perseverancia, con dedicación, con verdad, con determinación, haciendo justicia a lo que eres y debes hacer. </p>
 
 <p>La otra, inevitable, hacia la luz, buscándola, porque es lo que te da tu sustento, porque la necesitas para mantenerte vivo y en pie, porque es lo que viniste a ser. Instante tras instante, crecer un milímetro cada día y hay veces ni el milímetro, inclusive por años. </p>
