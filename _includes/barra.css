@@ -24,15 +24,15 @@ body.relatos-web #inicio.home-cover .topbar {
   position: relative !important;
   inset: auto !important;
   background: none !important;
-  color: #454545 !important;
+  color: #000 !important;
 }
 body.relatos-web #inicio.home-cover .topbar .navegacion,
 body.relatos-web #inicio.home-cover .topbar .navegacion a,
 body.relatos-web #inicio.home-cover .topbar .social {
-  color: #454545 !important;
+  color: #000 !important;
 }
 body.relatos-web #inicio.home-cover .topbar .separador {
-  color: #bdbdbd !important;
+  color: #777 !important;
 }
 .relatos-web main a { color: inherit; text-decoration: none; }
 .relatos-web main .pie-articulo a { color: #2f5d3a; }
