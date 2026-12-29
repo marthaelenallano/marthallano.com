@@ -65,33 +65,35 @@ body.relatos-web .navegacion-sociales .social-pijiba {
 @media (min-width: 901px) {
   body.relatos-web #inicio.home-cover { height: 238px !important; }
   body.relatos-web #inicio.home-cover .topbar {
-    display: block !important;
+    display: grid !important;
+    grid-template-columns: 158px minmax(0, 1fr) !important;
+    align-items: end !important;
+    column-gap: 24px !important;
+    flex-wrap: nowrap !important;
     height: 238px !important;
     box-sizing: border-box !important;
-    padding: 30px 34px 0 34px !important;
+    padding: 30px 1.2vw 0 34px !important;
   }
   body.relatos-web #inicio.home-cover .topbar .identidad {
-    position: absolute !important;
-    left: 34px !important;
-    bottom: 14px !important;
+    grid-column: 1 !important;
+    align-self: end !important;
     width: 158px !important;
     min-width: 158px !important;
     max-width: 158px !important;
     margin: 0 !important;
-    transform: none !important;
+    transform: translateY(-14px) !important;
   }
   body.relatos-web #inicio.home-cover .topbar .navegacion {
-    position: absolute !important;
-    left: 148px !important;
-    right: 23px !important;
-    top: 99px !important;
-    bottom: auto !important;
+    grid-column: 2 !important;
+    align-self: end !important;
+    position: relative !important;
+    left: clamp(-68px, -5vw, -24px) !important;
+    width: calc(100% + clamp(24px, 5vw, 68px)) !important;
     justify-content: space-between !important;
-    width: auto !important;
     min-width: 0 !important;
     height: 46px !important;
-    margin: 0 !important;
-    transform: none !important;
+    margin: 0 0 4px !important;
+    transform: translateY(-2.35cm) !important;
   }
   body.relatos-web #inicio.home-cover .topbar .navegacion-enlaces {
     align-self: center !important;
