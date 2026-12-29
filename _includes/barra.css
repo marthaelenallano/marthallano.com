@@ -49,3 +49,26 @@ body.relatos-web #inicio .topbar .navegacion-enlaces > a {
   opacity:1!important;
   visibility:visible!important;
 }
+
+
+/* Recupera la navegación de escritorio en las publicaciones individuales. */
+@media (min-width:901px) {
+  body.relatos-web #inicio.home-cover,
+  body.relatos-web #inicio.home-cover .topbar { overflow:visible!important; }
+  body.relatos-web #inicio.home-cover .topbar { position:relative!important; z-index:20!important; }
+  body.relatos-web #inicio.home-cover .topbar .navegacion {
+    display:flex!important; visibility:visible!important; opacity:1!important;
+    position:relative!important; z-index:21!important;
+    grid-column:2!important; align-self:end!important;
+    color:#fff!important; min-height:1.4em!important;
+  }
+  body.relatos-web #inicio.home-cover .topbar .navegacion-enlaces,
+  body.relatos-web #inicio.home-cover .topbar .navegacion-sociales {
+    visibility:visible!important; opacity:1!important;
+  }
+  body.relatos-web #inicio.home-cover .topbar .navegacion-enlaces > a,
+  body.relatos-web #inicio.home-cover .topbar .navegacion-sociales > a {
+    display:inline-flex!important; visibility:visible!important; opacity:1!important;
+    color:#fff!important; -webkit-text-fill-color:#fff!important;
+  }
+}
