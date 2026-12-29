@@ -65,6 +65,9 @@ layout: null
     .base-relato .ml-idiomas {position:static;text-shadow:none;z-index:auto;flex:none}
     .base-relato .ml-idiomas a {font-size:13px;width:38px}
     @media(max-width:720px){
+      .navegacion-superior {grid-template-columns:1fr 1fr;gap:8px 14px}
+      .navegacion-superior .buscador-relatos {grid-column:1 / -1;grid-row:2}
+      .navegacion-superior a {font-size:11px}
       .base-relato {display:grid;grid-template-columns:1fr auto;gap:10px 14px}
       .base-relato .firma-autora {text-align:left;font-size:10px;letter-spacing:.04em}
       .base-relato .ml-idiomas {justify-self:end}
