@@ -10,7 +10,7 @@ body.relatos-web {
   height: auto !important;
 }
 body.relatos-web #inicio.home-cover {
-  background: none !important;
+  background: #000 !important;
   height: auto !important;
   min-height: 0 !important;
   overflow: visible !important;
@@ -19,20 +19,23 @@ body.relatos-web #inicio.home-cover::before,
 body.relatos-web #inicio.home-cover::after {
   display: none !important;
 }
-/* Las páginas de relatos usan el mismo encabezado claro de las secciones interiores. */
+/* Las páginas de relatos conservan la geometría interior con una paleta oscura. */
 body.relatos-web #inicio.home-cover .topbar {
   position: relative !important;
   inset: auto !important;
-  background: none !important;
-  color: #000 !important;
+  background: #000 !important;
+  color: #fff !important;
+}
+body.relatos-web #inicio.home-cover .topbar .logo-martha {
+  content: url("/imagenes/LogoMartha_blanco.png") !important;
 }
 body.relatos-web #inicio.home-cover .topbar .navegacion,
 body.relatos-web #inicio.home-cover .topbar .navegacion a,
 body.relatos-web #inicio.home-cover .topbar .social {
-  color: #000 !important;
+  color: #fff !important;
 }
 body.relatos-web #inicio.home-cover .topbar .separador {
-  color: #777 !important;
+  color: #fff !important;
 }
 .relatos-web main a { color: inherit; text-decoration: none; }
 .relatos-web main .pie-articulo a { color: #2f5d3a; }
