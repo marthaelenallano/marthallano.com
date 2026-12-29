@@ -44,6 +44,18 @@ layout: null
     .utilidades:has(#opciones:not([hidden])) {flex-direction:column;gap:6px}
     .utilidades .acciones,.utilidades #opciones {justify-content:center}
     .utilidades #aviso,.utilidades [role=status] {text-align:center;font-size:13px}
+
+    .navegacion-superior {display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,360px) minmax(0,1fr);align-items:center;gap:18px;max-width:900px;margin:0 auto 26px;padding:14px 0;border-bottom:1px solid #dfe4dc}
+    .navegacion-superior a {color:#2f5d3a;font-size:12px;font-weight:600;letter-spacing:.035em;line-height:1.4;text-decoration:none;text-transform:uppercase}
+    .navegacion-superior .siguiente {text-align:right}
+    .buscador-relatos {position:relative}
+    .buscador-relatos input {box-sizing:border-box;width:100%;min-height:42px;padding:9px 13px;border:1px solid #cbd5c9;border-radius:3px;background:#fff;color:#355b3d;font:inherit;font-size:13px}
+    .buscador-relatos input:focus {outline:2px solid #8ba58d;outline-offset:2px}
+    .resultados-relatos {position:absolute;top:calc(100% + 5px);left:0;right:0;z-index:20;max-height:280px;overflow:auto;background:#fff;border:1px solid #dfe4dc;box-shadow:0 5px 16px #00000012}
+    .resultados-relatos a,.resultados-relatos p {display:block;padding:10px 12px;margin:0;border-bottom:1px solid #edf0eb;font-size:13px;font-weight:400;letter-spacing:0;text-transform:none;text-align:left}
+    .resultados-relatos a:hover {background:#f3f6f1}
+    .resultados-relatos[hidden] {display:none}
+
     .base-relato {display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0 24px;border-top:1px solid #dfe4dc}
     .pie-articulo,.base-relato .todos {font-size:13px;font-weight:600;letter-spacing:.04em;line-height:1.45;text-transform:uppercase}
     .pie-articulo {gap:20px;min-width:0;overflow-wrap:anywhere}
@@ -88,6 +100,51 @@ layout: null
     <header class="cabecera">
       <h1>{{ page.title | escape }}</h1>
     </header>
+    <nav class="navegacion-superior" aria-label="Navegación y búsqueda de relatos">
+      <div>{% if page.previous %}<a class="anterior" href="{{ page.previous.url | relative_url }}">← {{ page.previous.title | escape }}</a>{% endif %}</div>
+      <div class="buscador-relatos">
+        <input id="buscar-relato" type="search" placeholder="Buscar un relato por palabra clave" aria-label="Buscar relatos por palabra clave" autocomplete="off">
+        <div id="resultados-relatos" class="resultados-relatos" role="listbox" hidden></div>
+      </div>
+      <div>{% if page.next %}<a class="siguiente" href="{{ page.next.url | relative_url }}">{{ page.next.title | escape }} →</a>{% endif %}</div>
+    </nav>
+    <script type="application/json" id="indice-relatos">[{% for relato in site.posts %}{"titulo":{{ relato.title | jsonify }},"url":{{ relato.url | relative_url | jsonify }},"texto":{{ relato.content | strip_html | normalize_whitespace | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]</script>
+    <script>
+      (() => {
+        const input = document.getElementById('buscar-relato');
+        const panel = document.getElementById('resultados-relatos');
+        const indice = document.getElementById('indice-relatos');
+        if (!input || !panel || !indice) return;
+        let relatos = [];
+        try { relatos = JSON.parse(indice.textContent); } catch (_) { return; }
+        const normalizar = texto => (texto || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('es');
+        input.addEventListener('input', () => {
+          const termino = normalizar(input.value.trim());
+          panel.replaceChildren();
+          if (termino.length < 2) { panel.hidden = true; return; }
+          const encontrados = relatos.filter(relato => normalizar(relato.titulo + ' ' + relato.texto).includes(termino)).slice(0, 8);
+          if (!encontrados.length) {
+            const aviso = document.createElement('p');
+            aviso.textContent = 'No encontré relatos con esa palabra.';
+            panel.append(aviso);
+          } else {
+            encontrados.forEach(relato => {
+              const enlace = document.createElement('a');
+              enlace.href = relato.url;
+              enlace.textContent = relato.titulo;
+              panel.append(enlace);
+            });
+          }
+          panel.hidden = false;
+        });
+        document.addEventListener('click', evento => {
+          if (!evento.target.closest('.buscador-relatos')) panel.hidden = true;
+        });
+        input.addEventListener('keydown', evento => {
+          if (evento.key === 'Escape') { panel.hidden = true; input.blur(); }
+        });
+      })();
+    </script>
     {% if page.image %}<figure><img src="{{ page.image }}" alt="Imagen principal de {{ page.title | escape }}"></figure>{% endif %}
     <article class="contenido-relato">{{ content }}</article>
     <p class="fecha">{% assign mes = page.date | date: "%m" %}{% assign dia = page.date | date: "%-d" %}{% assign anio = page.date | date: "%Y" %}{{ dia }} de {% case mes %}{% when "01" %}enero{% when "02" %}febrero{% when "03" %}marzo{% when "04" %}abril{% when "05" %}mayo{% when "06" %}junio{% when "07" %}julio{% when "08" %}agosto{% when "09" %}septiembre{% when "10" %}octubre{% when "11" %}noviembre{% when "12" %}diciembre{% endcase %} de {{ anio }}</p>
