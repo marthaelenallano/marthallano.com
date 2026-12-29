@@ -1,74 +1,28 @@
-
-    body.relatos-web { margin:0; background:#fafaf8 !important; color:#3e403d; font-family:"DM Sans",sans-serif; line-height:1.7; overflow-y:auto !important; height:auto !important; }
-    .relatos-web main a {color:inherit;text-decoration:none}
-    .relatos-web main .pie-articulo a {color:#2f5d3a}
-    .relatos-web main a:hover {text-decoration:none}
-    body.relatos-web #inicio.home-cover {background:var(--franja,#000) !important;height:auto !important;min-height:0 !important;overflow:visible !important;}
-    body.relatos-web #inicio.home-cover::before,body.relatos-web #inicio.home-cover::after {display:none !important}
-    body.relatos-web #inicio .topbar {position:relative !important; background:transparent !important}
-    .salto {position:absolute;left:-10000px}
-    .salto:focus {left:1rem;top:1rem;z-index:999;background:white}
-
-    body.relatos-web #inicio .topbar .navegacion a {color:#fff !important}
-
-@media(min-width:901px){body.relatos-web #inicio.home-cover {height:152px!important; min-height:0!important; overflow:visible!important}}
-
-body:is(.relatos-web,:has(.seccion:target)) #inicio.home-cover .topbar .identidad img.logo-martha{filter:url(#ml-color)!important;transform:none!important;mix-blend-mode:normal!important;content:url("/imagenes/LogoMartha.png")!important;width:91px!important;min-width:0!important;max-width:91px!important;height:97px!important;object-fit:contain!important;margin:14px 0 97px 18px!important}@media(max-width:900px){body:is(.relatos-web,:has(.seccion:target)) #inicio.home-cover .topbar .identidad img.logo-martha{margin:0 auto!important}}
-body:is(.relatos-web,:has(.seccion:target)) #inicio .menu-hamburguesa span {background:white!important}
-
-@media(max-width:900px){body:is(.relatos-web,:has(.seccion:target)) #inicio .topbar{min-height:125px!important}}
-
-/* Geometría de la franja de relatos igual a las páginas interiores, como Lo que siento. */
-@media (min-width:901px) {
- body.relatos-web #inicio.home-cover {height:152px!important;min-height:152px!important;overflow:visible!important}
- body.relatos-web #inicio .topbar {display:grid!important;grid-template-columns:158px minmax(0,1fr)!important;align-items:end!important;column-gap:24px!important;flex-wrap:nowrap!important;min-height:152px!important;padding:0 clamp(22px,3.2vw,50px)!important;box-sizing:border-box!important}
- body.relatos-web #inicio .topbar .identidad {grid-column:1!important;align-self:end!important;width:158px!important;min-width:158px!important;max-width:158px!important;flex:0 0 158px!important;margin:0!important;padding:0!important;transform:none!important}
- body.relatos-web #inicio .topbar .logo-martha {width:150px!important;min-width:0!important;max-width:150px!important;height:122px!important;max-height:122px!important;margin:0!important;object-fit:contain!important;object-position:left bottom!important}
- body.relatos-web #inicio .topbar .menu-hamburguesa {display:none!important}
- body.relatos-web #inicio .topbar .navegacion {grid-column:2!important;align-self:end!important;justify-content:space-between!important;margin:0 0 4px!important;padding:0!important;transform:translateY(-.45cm)!important;gap:clamp(6px,.5vw,10px)!important;position:relative!important;left:clamp(-68px,-5vw,-24px)!important;width:calc(100% + clamp(24px,5vw,68px))!important;min-width:0!important;flex:1 1 auto!important}
- body.relatos-web #inicio .topbar .navegacion-enlaces {display:flex!important;flex:1 1 auto!important;min-width:0!important;align-items:center!important;justify-content:space-between!important;font-size:clamp(.64rem,.68vw,.80rem)!important;gap:clamp(6px,.65vw,11px)!important;margin-right:clamp(20px,2.1vw,28px)!important;transform:translateX(clamp(8px,.8vw,12px))!important}
- body.relatos-web #inicio .topbar .navegacion-enlaces>a {flex:0 0 auto!important}
- body.relatos-web #inicio .topbar .navegacion-sociales {display:flex!important;flex:0 0 auto!important;align-items:center!important;gap:clamp(4px,.3vw,7px)!important;margin-left:clamp(10px,.9vw,16px)!important}
- body.relatos-web #inicio .topbar .navegacion-sociales .social {margin:0!important}
- body.relatos-web #inicio .topbar .isotipo-reserva {display:inline-flex!important;width:46px!important;height:46px!important;flex:0 0 46px!important;align-items:center!important;justify-content:center!important;margin:0!important;padding:0!important}
- body.relatos-web #inicio .topbar .isotipo-reserva img {display:block!important;width:100%!important;height:100%!important;object-fit:contain!important;filter:brightness(0) saturate(100%)!important;mix-blend-mode:normal!important}
+/* Las páginas de relatos utilizan exactamente el encabezado compartido
+   y sus estilos generales, igual que las demás páginas del sitio. */
+body.relatos-web {
+  margin: 0;
+  background: #fafaf8 !important;
+  color: #3e403d;
+  font-family: "DM Sans", sans-serif;
+  line-height: 1.7;
+  overflow-y: auto !important;
+  height: auto !important;
 }
-@media (max-width:900px) {
- body.relatos-web #inicio .topbar .isotipo-reserva {display:none!important}
- body.relatos-web #inicio .topbar {min-height:142px!important}
- body.relatos-web #inicio .topbar .identidad {margin:0 auto!important}
- body.relatos-web #inicio .topbar .logo-martha {width:116px!important;min-width:0!important;max-width:116px!important;height:auto!important;max-height:none!important;margin:0 auto!important;object-fit:contain!important;object-position:center!important}
+body.relatos-web #inicio.home-cover {
+  background: var(--franja, #000) !important;
+  height: auto !important;
+  min-height: 0 !important;
 }
-
-
-/* Contraste del texto del menú sobre la franja negra de relatos. */
-body.relatos-web #inicio .topbar .navegacion a,
-body.relatos-web #inicio .topbar .navegacion-enlaces > a {
-  color:#fff!important;
-  -webkit-text-fill-color:#fff!important;
-  opacity:1!important;
-  visibility:visible!important;
+body.relatos-web #inicio.home-cover::before,
+body.relatos-web #inicio.home-cover::after {
+  display: none !important;
 }
-
-
-/* Recupera la navegación de escritorio en las publicaciones individuales. */
-@media (min-width:901px) {
-  body.relatos-web #inicio.home-cover,
-  body.relatos-web #inicio.home-cover .topbar { overflow:visible!important; }
-  body.relatos-web #inicio.home-cover .topbar { position:relative!important; z-index:20!important; }
-  body.relatos-web #inicio.home-cover .topbar .navegacion {
-    display:flex!important; visibility:visible!important; opacity:1!important;
-    position:relative!important; z-index:21!important;
-    grid-column:2!important; align-self:end!important;
-    color:#fff!important; min-height:1.4em!important;
-  }
-  body.relatos-web #inicio.home-cover .topbar .navegacion-enlaces,
-  body.relatos-web #inicio.home-cover .topbar .navegacion-sociales {
-    visibility:visible!important; opacity:1!important;
-  }
-  body.relatos-web #inicio.home-cover .topbar .navegacion-enlaces > a,
-  body.relatos-web #inicio.home-cover .topbar .navegacion-sociales > a {
-    display:inline-flex!important; visibility:visible!important; opacity:1!important;
-    color:#fff!important; -webkit-text-fill-color:#fff!important;
-  }
+body.relatos-web #inicio .topbar {
+  background: transparent !important;
 }
+.relatos-web main a { color: inherit; text-decoration: none; }
+.relatos-web main .pie-articulo a { color: #2f5d3a; }
+.relatos-web main a:hover { text-decoration: none; }
+.salto { position: absolute; left: -10000px; }
+.salto:focus { left: 1rem; top: 1rem; z-index: 999; background: white; }
