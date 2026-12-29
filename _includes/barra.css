@@ -58,10 +58,6 @@ body.relatos-web #inicio.home-cover .topbar .logo-martha {
   object-fit: contain !important;
   margin: 14px 0 97px 18px !important;
 }
-body.relatos-web .navegacion-sociales .social-pijiba {
-  grid-area: pijiba;
-  color: #fff !important;
-}
 @media (min-width: 901px) {
   body.relatos-web #inicio.home-cover { height: 152px !important; }
   body.relatos-web #inicio.home-cover .topbar {
@@ -70,9 +66,9 @@ body.relatos-web .navegacion-sociales .social-pijiba {
     align-items: end !important;
     column-gap: 24px !important;
     flex-wrap: nowrap !important;
-    height: 238px !important;
+    height: auto !important;
     box-sizing: border-box !important;
-    padding: 30px 1.2vw 0 34px !important;
+    padding: clamp(18px, 2.2vw, 30px) 1.2vw 0 clamp(18px, 2.3vw, 34px) !important;
   }
   body.relatos-web #inicio.home-cover .topbar .identidad {
     grid-column: 1 !important;
@@ -96,36 +92,24 @@ body.relatos-web .navegacion-sociales .social-pijiba {
     transform: translateY(-2.35cm) !important;
   }
   body.relatos-web #inicio.home-cover .topbar .navegacion-enlaces {
-    align-self: center !important;
     justify-content: space-between !important;
     flex: 1 1 auto !important;
     width: auto !important;
-    height: 46px !important;
-    margin: 0 16px 0 0 !important;
+    margin-right: clamp(8px, 1vw, 16px) !important;
     gap: clamp(3px, .4vw, 7px) !important;
     transform: none !important;
     font-size: clamp(.62rem, .70vw, .82rem) !important;
-    padding: 0 0 2px !important;
+    padding-left: clamp(14px, 1.5vw, 24px) !important;
     box-sizing: border-box !important;
   }
   body.relatos-web #inicio.home-cover .topbar .navegacion-sociales {
-    display: grid !important;
-    grid-template-columns: auto auto 46px auto auto !important;
-    grid-template-areas: "reserva reserva reserva reserva reserva" "instagram linkedin world-pulse pijiba bolsa" !important;
-    align-self: flex-end !important;
-    justify-self: end !important;
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    grid-template-areas: "instagram linkedin world-pulse pijiba bolsa" !important;
+    grid-template-rows: 46px !important;
     width: calc(125px + clamp(12px, .9vw, 21px)) !important;
     height: 46px !important;
-    margin: 0 !important;
-  }
-  body.relatos-web #inicio.home-cover .topbar .isotipo-reserva {
-    position: absolute !important;
-    grid-area: auto !important;
-    bottom: calc(50% + 15px) !important;
-    left: 50% !important;
-    translate: calc(-50% + 2px) 0 !important;
-    width: 50px !important;
-    height: 50px !important;
+    flex: 0 0 auto !important;
+    margin-left: clamp(10px, .9vw, 16px) !important;
   }
 }
 @media (max-width: 900px) {
