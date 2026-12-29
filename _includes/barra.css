@@ -84,9 +84,15 @@ body.relatos-web .navegacion-sociales .social-pijiba {
     align-self: end !important;
     justify-content: flex-start !important;
     margin: 0 0 4px !important;
-    left: 0 !important;
-    width: auto !important;
     transform: translateY(-2.35cm) !important;
+  }
+  body.relatos-web #inicio.home-cover .topbar .navegacion-enlaces {
+    margin-right: clamp(8px, 1vw, 16px) !important;
+    gap: clamp(3px, .4vw, 7px) !important;
+    transform: none !important;
+    font-size: clamp(.62rem, .70vw, .82rem) !important;
+    padding-left: clamp(14px, 1.5vw, 24px) !important;
+    box-sizing: border-box !important;
   }
   body.relatos-web #inicio.home-cover .topbar .navegacion-sociales {
     display: grid !important;
