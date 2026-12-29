@@ -56,48 +56,50 @@ body.relatos-web #inicio.home-cover .topbar .logo-martha {
   max-width: 91px !important;
   height: 97px !important;
   object-fit: contain !important;
-  margin: 0 0 8px 18px !important;
+  margin: 14px 0 97px 18px !important;
 }
 body.relatos-web .navegacion-sociales .social-pijiba {
   grid-area: pijiba;
   color: #fff !important;
 }
 @media (min-width: 901px) {
-  body.relatos-web #inicio.home-cover { height: 152px !important; }
+  body.relatos-web #inicio.home-cover { height: 238px !important; }
   body.relatos-web #inicio.home-cover .topbar {
-    display: grid !important;
-    grid-template-columns: 118px minmax(0, 1fr) !important;
-    align-items: end !important;
-    column-gap: 24px !important;
-    padding: clamp(18px, 2.2vw, 30px) clamp(18px, 2.3vw, 34px) 0 !important;
+    display: block !important;
+    height: 238px !important;
+    box-sizing: border-box !important;
+    padding: 30px 34px 0 34px !important;
   }
   body.relatos-web #inicio.home-cover .topbar .identidad {
-    grid-column: 1 !important;
-    align-self: end !important;
-    width: 118px !important;
-    min-width: 118px !important;
-    max-width: 118px !important;
+    position: absolute !important;
+    left: 34px !important;
+    bottom: 14px !important;
+    width: 158px !important;
+    min-width: 158px !important;
+    max-width: 158px !important;
     margin: 0 !important;
     transform: none !important;
   }
   body.relatos-web #inicio.home-cover .topbar .navegacion {
-    grid-column: 2 !important;
-    align-self: end !important;
-    position: static !important;
-    left: auto !important;
+    position: absolute !important;
+    left: 148px !important;
+    right: 23px !important;
+    top: 99px !important;
+    bottom: auto !important;
     justify-content: space-between !important;
-    width: 100% !important;
+    width: auto !important;
     min-width: 0 !important;
     height: 46px !important;
     margin: 0 !important;
     transform: none !important;
   }
   body.relatos-web #inicio.home-cover .topbar .navegacion-enlaces {
-    align-self: flex-end !important;
+    align-self: center !important;
     justify-content: space-between !important;
     flex: 1 1 auto !important;
     width: auto !important;
-    margin: 0 clamp(10px, 1vw, 16px) 0 0 !important;
+    height: 46px !important;
+    margin: 0 16px 0 0 !important;
     gap: clamp(3px, .4vw, 7px) !important;
     transform: none !important;
     font-size: clamp(.62rem, .70vw, .82rem) !important;
