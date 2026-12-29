@@ -10,7 +10,7 @@ body.relatos-web {
   height: auto !important;
 }
 body.relatos-web #inicio.home-cover {
-  background: #000 !important;
+  background: none !important;
   height: auto !important;
   min-height: 0 !important;
   overflow: visible !important;
@@ -19,18 +19,20 @@ body.relatos-web #inicio.home-cover::before,
 body.relatos-web #inicio.home-cover::after {
   display: none !important;
 }
-/* La franja de relatos conserva el negro y el contraste del encabezado interior. */
+/* Las páginas de relatos usan el mismo encabezado claro de las secciones interiores. */
 body.relatos-web #inicio.home-cover .topbar {
   position: relative !important;
   inset: auto !important;
-  background: #000 !important;
-  color: #fff !important;
+  background: none !important;
+  color: #454545 !important;
 }
 body.relatos-web #inicio.home-cover .topbar .navegacion,
 body.relatos-web #inicio.home-cover .topbar .navegacion a,
-body.relatos-web #inicio.home-cover .topbar .social,
+body.relatos-web #inicio.home-cover .topbar .social {
+  color: #454545 !important;
+}
 body.relatos-web #inicio.home-cover .topbar .separador {
-  color: #fff !important;
+  color: #bdbdbd !important;
 }
 .relatos-web main a { color: inherit; text-decoration: none; }
 .relatos-web main .pie-articulo a { color: #2f5d3a; }
