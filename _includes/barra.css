@@ -63,7 +63,7 @@ body.relatos-web .navegacion-sociales .social-pijiba {
     grid-template-columns: 118px minmax(0, 1fr) !important;
     align-items: end !important;
     column-gap: 24px !important;
-    padding: 0 clamp(18px, 2.3vw, 34px) !important;
+    padding: clamp(18px, 2.2vw, 30px) clamp(18px, 2.3vw, 34px) 0 !important;
   }
   body.relatos-web #inicio.home-cover .topbar .identidad {
     grid-column: 1 !important;
