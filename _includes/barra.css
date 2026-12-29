@@ -63,7 +63,7 @@ body.relatos-web .navegacion-sociales .social-pijiba {
   color: #fff !important;
 }
 @media (min-width: 901px) {
-  body.relatos-web #inicio.home-cover { height: 238px !important; }
+  body.relatos-web #inicio.home-cover { height: 152px !important; }
   body.relatos-web #inicio.home-cover .topbar {
     display: grid !important;
     grid-template-columns: 158px minmax(0, 1fr) !important;
