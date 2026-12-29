@@ -26,3 +26,204 @@ body.relatos-web #inicio .topbar {
 .relatos-web main a:hover { text-decoration: none; }
 .salto { position: absolute; left: -10000px; }
 .salto:focus { left: 1rem; top: 1rem; z-index: 999; background: white; }
+
+
+/* Encabezado completo para el índice y cada publicación de relatos. */
+body.relatos-web #inicio.home-cover {
+  position:relative !important;
+  display:block !important;
+  width:100% !important;
+  height:152px !important;
+  min-height:152px !important;
+  max-height:none !important;
+  margin:0 !important;
+  padding:0 !important;
+  overflow:visible !important;
+  isolation:isolate !important;
+  background:#000 !important;
+  background-image:none !important;
+}
+body.relatos-web #inicio.home-cover::before,
+body.relatos-web #inicio.home-cover::after { display:none !important; }
+
+body.relatos-web #inicio .topbar {
+  position:relative !important;
+  inset:auto !important;
+  z-index:3 !important;
+  display:grid !important;
+  grid-template-columns:158px minmax(0,1fr) !important;
+  align-items:end !important;
+  width:100% !important;
+  height:152px !important;
+  min-height:0 !important;
+  margin:0 !important;
+  padding:20px 3vw 0 !important;
+  gap:24px !important;
+  overflow:visible !important;
+  background:transparent !important;
+}
+body.relatos-web #inicio .topbar .identidad {
+  grid-column:1 !important;
+  display:flex !important;
+  width:158px !important;
+  min-width:158px !important;
+  max-width:158px !important;
+  margin:0 !important;
+  padding:0 !important;
+  align-self:end !important;
+  justify-self:start !important;
+  transform:none !important;
+}
+body.relatos-web #inicio .topbar .logo-martha {
+  display:block !important;
+  width:158px !important;
+  min-width:158px !important;
+  max-width:158px !important;
+  height:auto !important;
+  max-height:none !important;
+  margin:0 !important;
+  object-fit:contain !important;
+  object-position:left bottom !important;
+  content:url("/imagenes/LogoMartha.png") !important;
+}
+body.relatos-web #inicio .topbar .identidad-pie { display:none !important; }
+body.relatos-web #inicio .topbar .menu-hamburguesa { display:none !important; }
+body.relatos-web #inicio .topbar .navegacion {
+  grid-column:2 !important;
+  display:flex !important;
+  position:relative !important;
+  left:auto !important;
+  align-self:end !important;
+  justify-content:space-between !important;
+  flex-flow:row nowrap !important;
+  width:100% !important;
+  min-width:0 !important;
+  margin:0 0 4px !important;
+  padding:0 !important;
+  transform:none !important;
+  color:#fff !important;
+  font-size:clamp(.62rem,.70vw,.82rem) !important;
+  line-height:1.2 !important;
+  white-space:nowrap !important;
+  text-shadow:0 1px 4px rgba(0,0,0,.65) !important;
+}
+body.relatos-web #inicio .topbar .navegacion a,
+body.relatos-web #inicio .topbar .navegacion .social { color:#fff !important; }
+body.relatos-web #inicio .topbar .navegacion-enlaces {
+  display:flex !important;
+  flex:1 1 auto !important;
+  min-width:0 !important;
+  align-items:center !important;
+  justify-content:space-between !important;
+  gap:clamp(3px,.4vw,7px) !important;
+  margin-right:clamp(8px,1vw,16px) !important;
+  padding-left:clamp(14px,1.5vw,24px) !important;
+}
+body.relatos-web #inicio .topbar .navegacion-sociales {
+  display:flex !important;
+  flex:0 0 auto !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:8px !important;
+  margin:0 !important;
+}
+body.relatos-web #inicio .topbar .navegacion-sociales .isotipo-reserva {
+  display:inline-flex !important;
+  width:46px !important;
+  height:46px !important;
+  margin:0 !important;
+}
+body.relatos-web #inicio .topbar .navegacion-sociales .isotipo-reserva img {
+  display:block !important;
+  width:100% !important;
+  height:100% !important;
+  object-fit:contain !important;
+}
+
+@media (max-width:900px) {
+  body.relatos-web #inicio.home-cover {
+    height:125px !important;
+    min-height:125px !important;
+  }
+  body.relatos-web #inicio .topbar {
+    display:grid !important;
+    grid-template-columns:1fr auto 1fr !important;
+    grid-template-areas:"espacio logo menu" "nav nav nav" !important;
+    align-items:center !important;
+    height:auto !important;
+    min-height:125px !important;
+    padding:14px 16px 0 !important;
+    gap:0 !important;
+  }
+  body.relatos-web #inicio .topbar .identidad {
+    grid-column:auto !important;
+    grid-area:logo !important;
+    justify-self:center !important;
+    align-self:center !important;
+    width:190px !important;
+    min-width:0 !important;
+    max-width:calc(100vw - 100px) !important;
+    margin:0 !important;
+  }
+  body.relatos-web #inicio .topbar .logo-martha {
+    width:190px !important;
+    min-width:0 !important;
+    max-width:100% !important;
+    height:auto !important;
+    margin:0 auto !important;
+    object-position:center !important;
+  }
+  body.relatos-web #inicio .topbar .menu-hamburguesa {
+    grid-area:menu !important;
+    display:flex !important;
+    justify-self:end !important;
+    align-self:center !important;
+    width:36px !important;
+    height:36px !important;
+    padding:8px 6px !important;
+    flex-direction:column !important;
+    justify-content:center !important;
+    gap:5px !important;
+    border:1px solid rgba(255,255,255,.78) !important;
+    border-radius:3px !important;
+    background:rgba(0,0,0,.16) !important;
+    z-index:5 !important;
+  }
+  body.relatos-web #inicio .topbar .menu-hamburguesa span { background:#fff !important; }
+  body.relatos-web #inicio .topbar .navegacion {
+    grid-column:auto !important;
+    grid-area:nav !important;
+    display:none !important;
+    position:absolute !important;
+    top:58px !important;
+    right:16px !important;
+    left:auto !important;
+    z-index:10 !important;
+    width:min(calc(100vw - 32px),340px) !important;
+    max-width:calc(100vw - 32px) !important;
+    min-width:0 !important;
+    margin:0 !important;
+    padding:14px 10px !important;
+    flex-flow:column nowrap !important;
+    justify-content:center !important;
+    align-items:center !important;
+    gap:13px !important;
+    background:rgba(18,28,21,.92) !important;
+    border:1px solid rgba(255,255,255,.3) !important;
+    border-radius:4px !important;
+    white-space:normal !important;
+    font-size:.78rem !important;
+    text-align:center !important;
+  }
+  body.relatos-web #inicio .topbar.menu-abierto .navegacion { display:flex !important; }
+  body.relatos-web #inicio .topbar .navegacion-enlaces {
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:center !important;
+    gap:13px !important;
+    margin:0 !important;
+    padding:0 !important;
+  }
+  body.relatos-web #inicio .topbar .navegacion .separador { display:none !important; }
+  body.relatos-web #inicio .topbar .navegacion-sociales { display:none !important; }
+}
