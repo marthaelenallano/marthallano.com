@@ -56,7 +56,7 @@ body.relatos-web #inicio.home-cover .topbar .logo-martha {
   max-width: 91px !important;
   height: 97px !important;
   object-fit: contain !important;
-  margin: 14px 0 97px 18px !important;
+  margin: 0 0 8px 18px !important;
 }
 body.relatos-web .navegacion-sociales .social-pijiba {
   grid-area: pijiba;
@@ -78,28 +78,41 @@ body.relatos-web .navegacion-sociales .social-pijiba {
     min-width: 118px !important;
     max-width: 118px !important;
     margin: 0 !important;
+    transform: none !important;
   }
   body.relatos-web #inicio.home-cover .topbar .navegacion {
     grid-column: 2 !important;
     align-self: end !important;
-    justify-content: flex-start !important;
-    margin: 0 0 4px !important;
-    transform: translateY(-2.35cm) !important;
+    position: static !important;
+    left: auto !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    height: 46px !important;
+    margin: 0 !important;
+    transform: none !important;
   }
   body.relatos-web #inicio.home-cover .topbar .navegacion-enlaces {
-    margin-right: clamp(8px, 1vw, 16px) !important;
+    align-self: flex-end !important;
+    justify-content: space-between !important;
+    flex: 1 1 auto !important;
+    width: auto !important;
+    margin: 0 clamp(10px, 1vw, 16px) 0 0 !important;
     gap: clamp(3px, .4vw, 7px) !important;
     transform: none !important;
     font-size: clamp(.62rem, .70vw, .82rem) !important;
-    padding-left: clamp(14px, 1.5vw, 24px) !important;
+    padding: 0 0 2px !important;
     box-sizing: border-box !important;
   }
   body.relatos-web #inicio.home-cover .topbar .navegacion-sociales {
     display: grid !important;
     grid-template-columns: auto auto 46px auto auto !important;
     grid-template-areas: "reserva reserva reserva reserva reserva" "instagram linkedin world-pulse pijiba bolsa" !important;
+    align-self: flex-end !important;
+    justify-self: end !important;
     width: calc(125px + clamp(12px, .9vw, 21px)) !important;
     height: 46px !important;
+    margin: 0 !important;
   }
   body.relatos-web #inicio.home-cover .topbar .isotipo-reserva {
     position: absolute !important;
