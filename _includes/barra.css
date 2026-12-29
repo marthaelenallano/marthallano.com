@@ -40,3 +40,12 @@ body:is(.relatos-web,:has(.seccion:target)) #inicio .menu-hamburguesa span {back
  body.relatos-web #inicio .topbar .logo-martha {width:116px!important;min-width:0!important;max-width:116px!important;height:auto!important;max-height:none!important;margin:0 auto!important;object-fit:contain!important;object-position:center!important}
 }
 
+
+/* Contraste del texto del menú sobre la franja negra de relatos. */
+body.relatos-web #inicio .topbar .navegacion a,
+body.relatos-web #inicio .topbar .navegacion-enlaces > a {
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+  opacity:1!important;
+  visibility:visible!important;
+}
