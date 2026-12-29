@@ -10,6 +10,8 @@ body.relatos-web {
   height: auto !important;
 }
 body.relatos-web #inicio.home-cover {
+  width: calc(100% + 2 * var(--relatos-franja-margen, clamp(18px, 2.3vw, 34px))) !important;
+  margin-inline: calc(-1 * var(--relatos-franja-margen, clamp(18px, 2.3vw, 34px))) !important;
   background: #000 !important;
   height: auto !important;
   min-height: 0 !important;
@@ -19,23 +21,85 @@ body.relatos-web #inicio.home-cover::before,
 body.relatos-web #inicio.home-cover::after {
   display: none !important;
 }
-/* Las páginas de relatos conservan la geometría interior con una paleta oscura. */
+/* Igual que la cabecera de "Lo que siento": franja negra y contenido blanco. */
 body.relatos-web #inicio.home-cover .topbar {
   position: relative !important;
   inset: auto !important;
-  background: #000 !important;
+  background: transparent !important;
   color: #fff !important;
 }
-body.relatos-web #inicio.home-cover .topbar .logo-martha {
-  content: url("/imagenes/LogoMartha_blanco.png") !important;
+body.relatos-web #inicio .topbar .navegacion a {
+  color: #fff !important;
 }
 body.relatos-web #inicio.home-cover .topbar .navegacion,
 body.relatos-web #inicio.home-cover .topbar .navegacion a,
 body.relatos-web #inicio.home-cover .topbar .social {
   color: #fff !important;
+  text-shadow: none !important;
 }
 body.relatos-web #inicio.home-cover .topbar .separador {
+  color: rgba(255, 255, 255, .72) !important;
+}
+body.relatos-web #inicio.home-cover .topbar .logo-martha {
+  filter: url(#ml-color) !important;
+  transform: none !important;
+  mix-blend-mode: normal !important;
+  content: url("/imagenes/LogoMartha.png") !important;
+  width: 91px !important;
+  min-width: 0 !important;
+  max-width: 91px !important;
+  height: 97px !important;
+  object-fit: contain !important;
+  margin: 14px 0 97px 18px !important;
+}
+body.relatos-web .navegacion-sociales .social-pijiba {
+  grid-area: pijiba;
   color: #fff !important;
+}
+@media (min-width: 901px) {
+  body.relatos-web #inicio.home-cover { height: 152px !important; }
+  body.relatos-web #inicio.home-cover .topbar {
+    display: grid !important;
+    grid-template-columns: 118px minmax(0, 1fr) !important;
+    align-items: end !important;
+    column-gap: 24px !important;
+  }
+  body.relatos-web #inicio.home-cover .topbar .identidad {
+    grid-column: 1 !important;
+    align-self: end !important;
+    width: 118px !important;
+    min-width: 118px !important;
+    max-width: 118px !important;
+    margin: 0 !important;
+  }
+  body.relatos-web #inicio.home-cover .topbar .navegacion {
+    grid-column: 2 !important;
+    align-self: end !important;
+    justify-content: flex-start !important;
+    margin: 0 0 4px !important;
+    transform: translateY(-0.5cm) !important;
+  }
+  body.relatos-web #inicio.home-cover .topbar .navegacion-sociales {
+    display: grid !important;
+    grid-template-columns: auto auto 46px auto auto !important;
+    grid-template-areas: "reserva reserva reserva reserva reserva" "instagram linkedin world-pulse pijiba bolsa" !important;
+    width: calc(125px + clamp(12px, .9vw, 21px)) !important;
+    height: 46px !important;
+  }
+  body.relatos-web #inicio.home-cover .topbar .isotipo-reserva {
+    position: absolute !important;
+    grid-area: auto !important;
+    bottom: calc(50% + 15px) !important;
+    left: 50% !important;
+    translate: calc(-50% + 2px) 0 !important;
+    width: 50px !important;
+    height: 50px !important;
+  }
+}
+@media (max-width: 900px) {
+  body.relatos-web { --relatos-franja-margen: 14px; }
+  body.relatos-web #inicio.home-cover .topbar { min-height: 125px !important; }
+  body.relatos-web #inicio.home-cover .topbar .logo-martha { margin: 0 auto !important; }
 }
 .relatos-web main a { color: inherit; text-decoration: none; }
 .relatos-web main .pie-articulo a { color: #2f5d3a; }

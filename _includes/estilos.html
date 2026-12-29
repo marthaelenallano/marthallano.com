@@ -5,20 +5,20 @@
 /* Escritorio grande */
 @media (min-width:1181px) {
   .home-cover .identidad,
-  :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad {
+  body:has(.seccion:target) .topbar .identidad {
     flex: 0 0 220px;
     width: 220px;
     min-width: 220px;
   }
   .home-cover .logo-martha,
-  :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha {
+  body:has(.seccion:target) .topbar .logo-martha {
     width: 176px;
     max-width: 176px;
     height: auto;
     max-height: 126px;
   }
   .home-cover .navegacion,
-  :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+  body:has(.seccion:target) .topbar .navegacion {
     gap: clamp(6px, .5vw, 10px);
   }
 }
@@ -26,20 +26,20 @@
 /* Escritorio / laptop (mediano) */
 @media (min-width:921px) and (max-width:1180px) {
   .home-cover .identidad,
-  :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad {
+  body:has(.seccion:target) .topbar .identidad {
     flex-basis: 190px;
     width: 190px;
     min-width: 190px;
   }
   .home-cover .logo-martha,
-  :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha {
+  body:has(.seccion:target) .topbar .logo-martha {
     width: 150px;
     max-width: 150px;
     height: auto;
     max-height: 122px;
   }
   .home-cover .navegacion,
-  :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+  body:has(.seccion:target) .topbar .navegacion {
     gap: 6px;
     font-size: .64rem;
   }
@@ -48,24 +48,24 @@
 /* Tablet (<= 920px) */
 @media (max-width:920px) {
   .home-cover .identidad,
-  :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad {
+  body:has(.seccion:target) .topbar .identidad {
     flex: 0 0 145px;
     width: 145px;
     min-width: 145px;
   }
   .home-cover .logo-martha,
-  :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha {
+  body:has(.seccion:target) .topbar .logo-martha {
     width: 120px;
     max-width: 120px;
     height: auto;
     max-height: 110px;
   }
   .home-cover .topbar,
-  :is(body:has(.seccion:target), body.relatos-web) .topbar {
+  body:has(.seccion:target) .topbar {
     gap: 10px 12px;
   }
   .home-cover .navegacion,
-  :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+  body:has(.seccion:target) .topbar .navegacion {
     gap: 8px 10px;
   }
 }
@@ -73,7 +73,7 @@
 /* Móvil (<= 700px) */
 @media (max-width:700px) {
   .home-cover .logo-martha,
-  :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha {
+  body:has(.seccion:target) .topbar .logo-martha {
     width: 96px;
     max-width: 96px;
     height: auto;
@@ -82,7 +82,7 @@
   }
   .home-cover .topbar { justify-content: center; padding: 18px 12px 0; }
   .home-cover .navegacion,
-  :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion { gap: 10px 12px; }
+  body:has(.seccion:target) .topbar .navegacion { gap: 10px 12px; }
 }
     
 
@@ -807,34 +807,34 @@
     footer { padding-top:30px; color:#888; font-size:.82rem; }
 
     /* Al abrir una sección, el encabezado pasa a flujo normal */
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover {
+    body:has(.seccion:target) .home-cover {
       height:auto; min-height:0; background:none; overflow:visible;
     }
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover::before,
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .logo-robledal-home { display:none; }
-    :is(body:has(.seccion:target), body.relatos-web) .contenedor { padding:12px clamp(18px,3vw,46px) 40px; }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar {
+    body:has(.seccion:target) .home-cover::before,
+    body:has(.seccion:target) .home-cover .logo-robledal-home { display:none; }
+    body:has(.seccion:target) .contenedor { padding:12px clamp(18px,3vw,46px) 40px; }
+    body:has(.seccion:target) .topbar {
       position:relative; inset:auto; padding:8px 0 14px; align-items:flex-end;
     }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .social { color:#454545; }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .separador { color:#bdbdbd; }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .nombre { color:#2f5d3a; }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha { content:url("/imagenes/LogoMartha.png"); }
+    body:has(.seccion:target) .topbar .navegacion,
+    body:has(.seccion:target) .topbar .navegacion a,
+    body:has(.seccion:target) .topbar .social { color:#454545; }
+    body:has(.seccion:target) .topbar .separador { color:#bdbdbd; }
+    body:has(.seccion:target) .topbar .nombre { color:#2f5d3a; }
+    body:has(.seccion:target) .topbar .logo-martha { content:url("/imagenes/LogoMartha.png"); }
 
     @media (max-width:1100px) {
-      .home-cover .topbar, :is(body:has(.seccion:target), body.relatos-web) .topbar {
+      .home-cover .topbar, body:has(.seccion:target) .topbar {
         align-items:flex-start; flex-wrap:wrap; gap:14px;
       }
-      .identidad, :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad {
+      .identidad, body:has(.seccion:target) .topbar .identidad {
         flex:0 0 145px; width:145px; min-width:145px;
       }
-      .logo-martha, :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha {
+      .logo-martha, body:has(.seccion:target) .topbar .logo-martha {
         width:78px; max-width:78px; height:auto; max-height:74px;
       }
-      .nombre, :is(body:has(.seccion:target), body.relatos-web) .topbar .nombre { width:145px; font-size:1rem; }
-      .navegacion, :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+      .nombre, body:has(.seccion:target) .topbar .nombre { width:145px; font-size:1rem; }
+      .navegacion, body:has(.seccion:target) .topbar .navegacion {
         flex:1 1 100%; justify-content:flex-start; align-self:auto;
         flex-wrap:wrap; white-space:normal; overflow:visible; font-size:.78rem;
         gap:10px 12px;
@@ -843,7 +843,7 @@
     @media (max-width:700px) {
       .home-cover { min-height:620px; background-position:center center; }
       .home-cover .topbar { justify-content:center; padding:20px 14px 0; gap:18px; }
-      :is(body:has(.seccion:target), body.relatos-web) .contenedor { padding:14px 14px 40px; }
+      body:has(.seccion:target) .contenedor { padding:14px 14px 40px; }
       .contenido.contenido-capitulo { grid-template-columns:minmax(0,1fr); gap:24px; margin-top:28px; }
       .foto-capitulo { max-height:440px; }
       .titulo-seccion { margin-top:18px; }
@@ -942,7 +942,7 @@
        El nombre y el título activo forman una misma línea visual.
     ========================================================= */
     .home-cover .topbar,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar {
+    body:has(.seccion:target) .topbar {
       display:flex;
       flex-wrap:nowrap;
       align-items:flex-end;
@@ -950,7 +950,7 @@
       gap:clamp(18px,2vw,32px);
     }
     .home-cover .identidad,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad {
+    body:has(.seccion:target) .topbar .identidad {
       display:flex;
       flex:0 0 auto;
       flex-direction:column;
@@ -962,7 +962,7 @@
       gap:5px;
     }
     .home-cover .logo-martha,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha {
+    body:has(.seccion:target) .topbar .logo-martha {
       display:block;
       width:100px;
       max-width:100px;
@@ -980,7 +980,7 @@
       white-space:nowrap;
     }
     .home-cover .nombre,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .nombre {
+    body:has(.seccion:target) .topbar .nombre {
       display:block;
       width:auto;
       max-width:none;
@@ -1004,12 +1004,12 @@
       text-transform:uppercase;
       white-space:nowrap;
     }
-    :is(body:has(.seccion:target), body.relatos-web) .titulo-activo { display:inline; }
+    body:has(.seccion:target) .titulo-activo { display:inline; }
     .home-cover .titulo-activo { color:#fff; }
-    :is(body:has(.seccion:target), body.relatos-web) .titulo-activo { color:#2f5d3a; }
+    body:has(.seccion:target) .titulo-activo { color:#2f5d3a; }
 
     .home-cover .navegacion,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+    body:has(.seccion:target) .topbar .navegacion {
       display:flex;
       flex:1 1 auto;
       min-width:0;
@@ -1031,7 +1031,7 @@
       text-align:right;
     }
     .home-cover .navegacion a,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a {
+    body:has(.seccion:target) .topbar .navegacion a {
       flex:0 0 auto;
       min-width:0;
       white-space:nowrap;
@@ -1043,10 +1043,10 @@
     .home-cover .navegacion a { text-shadow:0 1px 5px rgba(0,0,0,.75); }
     .home-cover .separador { color:rgba(255,255,255,.75); }
     .home-cover .social { margin-left:2px; }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .social { color:#454545; }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .separador { color:#bdbdbd; }
+    body:has(.seccion:target) .topbar .navegacion,
+    body:has(.seccion:target) .topbar .navegacion a,
+    body:has(.seccion:target) .topbar .social { color:#454545; }
+    body:has(.seccion:target) .topbar .separador { color:#bdbdbd; }
 
     /* El título se integra en la identidad; no se repite como titular grande. */
     .seccion:target > .titulo-seccion { display:none; }
@@ -1057,21 +1057,21 @@
 
     @media (max-width:1250px) {
       .home-cover .topbar,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar {
+      body:has(.seccion:target) .topbar {
         gap:14px;
       }
       .home-cover .identidad,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad { flex:0 0 auto; }
+      body:has(.seccion:target) .topbar .identidad { flex:0 0 auto; }
       .home-cover .logo-martha,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha {
+      body:has(.seccion:target) .topbar .logo-martha {
         width:82px; max-width:82px; height:88px; max-height:88px;
       }
       .identidad-pie { gap:9px; }
       .home-cover .nombre,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .nombre { font-size:1rem; }
+      body:has(.seccion:target) .topbar .nombre { font-size:1rem; }
       .titulo-activo { font-size:.86rem; }
       .home-cover .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+      body:has(.seccion:target) .topbar .navegacion {
         font-size:.62rem;
         gap:5px;
       }
@@ -1081,13 +1081,13 @@
     @media (max-width:920px) {
       .home-cover { min-height:640px; }
       .home-cover .topbar,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar {
+      body:has(.seccion:target) .topbar {
         align-items:flex-start;
         flex-wrap:wrap;
         gap:14px 18px;
       }
       .home-cover .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+      body:has(.seccion:target) .topbar .navegacion {
         flex:1 1 100%;
         justify-content:flex-start;
         flex-wrap:wrap;
@@ -1097,25 +1097,25 @@
         padding:0;
       }
       .home-cover .navegacion a,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a { white-space:normal; }
+      body:has(.seccion:target) .topbar .navegacion a { white-space:normal; }
       .identidad-pie { flex-wrap:wrap; row-gap:4px; }
     }
     @media (max-width:600px) {
       .home-cover { min-height:680px; }
       .home-cover .topbar { padding:20px 16px 0; }
-      :is(body:has(.seccion:target), body.relatos-web) .contenedor { padding:14px 16px 36px; }
+      body:has(.seccion:target) .contenedor { padding:14px 16px 36px; }
       .home-cover .identidad,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad { width:100%; }
+      body:has(.seccion:target) .topbar .identidad { width:100%; }
       .home-cover .logo-martha,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha {
+      body:has(.seccion:target) .topbar .logo-martha {
         width:72px; max-width:72px; height:76px; max-height:76px; margin-left:0;
       }
       .identidad-pie { align-items:baseline; gap:8px; flex-wrap:wrap; }
       .home-cover .nombre,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .nombre { font-size:1rem; }
+      body:has(.seccion:target) .topbar .nombre { font-size:1rem; }
       .titulo-activo { font-size:.88rem; white-space:normal; }
       .home-cover .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+      body:has(.seccion:target) .topbar .navegacion {
         flex:1 1 100%; justify-content:flex-start; font-size:.76rem; gap:9px 10px;
       }
       .contenido.contenido-capitulo { grid-template-columns:minmax(0,1fr); gap:24px; }
@@ -1127,7 +1127,7 @@
 
     /* Afinación según la última revisión de Martha */
     .home-cover .topbar,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar {
+    body:has(.seccion:target) .topbar {
       justify-content:flex-start;
       gap:clamp(18px, 1.8vw, 28px);
     }
@@ -1136,7 +1136,7 @@
       gap:clamp(10px, .9vw, 14px);
     }
     .home-cover .nombre,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .nombre {
+    body:has(.seccion:target) .topbar .nombre {
       line-height:1;
     }
     .titulo-activo {
@@ -1146,7 +1146,7 @@
       letter-spacing:.01em;
     }
     .home-cover .navegacion,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+    body:has(.seccion:target) .topbar .navegacion {
       flex:0 1 auto;
       justify-content:flex-start;
       margin-left:0;
@@ -1155,20 +1155,20 @@
       letter-spacing:.025em;
     }
     .home-cover .navegacion a,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a {
+    body:has(.seccion:target) .topbar .navegacion a {
       flex:0 0 auto;
     }
     .home-cover .social,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .social {
+    body:has(.seccion:target) .topbar .social {
       margin-left:clamp(3px, .35vw, 6px);
     }
     .home-cover .navegacion a { text-shadow:0 1px 5px rgba(0,0,0,.8); }
 
     @media (max-width:1250px) and (min-width:921px) {
       .home-cover .topbar,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar { gap:16px; }
+      body:has(.seccion:target) .topbar { gap:16px; }
       .home-cover .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+      body:has(.seccion:target) .topbar .navegacion {
         gap:8px;
         font-size:.62rem;
       }
@@ -1177,9 +1177,9 @@
     }
     @media (max-width:920px) {
       .home-cover .topbar,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar { gap:14px 18px; }
+      body:has(.seccion:target) .topbar { gap:14px 18px; }
       .home-cover .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+      body:has(.seccion:target) .topbar .navegacion {
         flex:1 1 100%;
         justify-content:flex-start;
         gap:10px 14px;
@@ -1192,19 +1192,19 @@
     /* Ajuste solicitado por Martha: proyección del símbolo, línea de marca y menú completo */
     @media (min-width: 921px) {
       .home-cover .topbar,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar {
+      body:has(.seccion:target) .topbar {
         align-items: flex-end;
         gap: clamp(12px, 1.1vw, 18px);
         padding-right: clamp(24px, 2.4vw, 38px);
       }
       .home-cover .identidad,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad {
+      body:has(.seccion:target) .topbar .identidad {
         flex: 0 0 auto;
         align-items: flex-start;
         gap: 5px;
       }
       .home-cover .logo-martha,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha {
+      body:has(.seccion:target) .topbar .logo-martha {
         width: 150px;
         max-width: 150px;
         height: 122px;
@@ -1221,7 +1221,7 @@
         white-space: nowrap;
       }
       .home-cover .nombre,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .nombre {
+      body:has(.seccion:target) .topbar .nombre {
         font-size: clamp(1.02rem, 1.15vw, 1.18rem);
         line-height: 1.05;
         letter-spacing: 0;
@@ -1232,7 +1232,7 @@
         line-height: 1.05;
       }
       .home-cover .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+      body:has(.seccion:target) .topbar .navegacion {
         flex: 1 1 0;
         min-width: 0;
         align-self: flex-end;
@@ -1247,51 +1247,51 @@
         letter-spacing: .005em;
       }
       .home-cover .navegacion a,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a {
+      body:has(.seccion:target) .topbar .navegacion a {
         flex: 0 1 auto;
         min-width: 0;
         white-space: nowrap;
       }
       .home-cover .separador,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .separador {
+      body:has(.seccion:target) .topbar .separador {
         flex: 0 0 auto;
         margin: 0;
         font-size: .36rem;
       }
       .home-cover .social,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .social {
+      body:has(.seccion:target) .topbar .social {
         flex: 0 0 16px;
         width: 16px;
         min-width: 16px;
         margin-left: 2px;
       }
       .home-cover .social svg,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .social svg {
+      body:has(.seccion:target) .topbar .social svg {
         width: 16px;
         height: 16px;
       }
       .home-cover .bolsa-compras,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .bolsa-compras {
+      body:has(.seccion:target) .topbar .bolsa-compras {
         margin-right: 2px;
       }
     }
 
     @media (min-width: 921px) and (max-width: 1180px) {
       .home-cover .logo-martha,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha {
+      body:has(.seccion:target) .topbar .logo-martha {
         width: 128px;
         max-width: 128px;
         height: 108px;
         max-height: 108px;
       }
       .home-cover .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+      body:has(.seccion:target) .topbar .navegacion {
         font-size: .56rem;
         gap: 4px;
       }
       .identidad-pie { gap: 7px; }
       .home-cover .nombre,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .nombre { font-size: 1rem; }
+      body:has(.seccion:target) .topbar .nombre { font-size: 1rem; }
       .titulo-activo { font-size: .78rem; }
     }
 
@@ -1299,19 +1299,19 @@
     /* Ajuste tipográfico solicitado: enlaces algo mayores y espacios más compactos */
     @media (min-width: 1181px) {
       .home-cover .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+      body:has(.seccion:target) .topbar .navegacion {
         font-size: clamp(.72rem, .72vw, .92rem);
         gap: clamp(3px, .24vw, 5px);
         letter-spacing: 0;
       }
       .home-cover .separador,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .separador {
+      body:has(.seccion:target) .topbar .separador {
         font-size: .34rem;
       }
     }
     @media (min-width: 921px) and (max-width: 1180px) {
       .home-cover .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+      body:has(.seccion:target) .topbar .navegacion {
         font-size: .64rem;
         gap: 3px;
       }
@@ -1320,37 +1320,37 @@
   
 
     /* Jerarquía de páginas interiores: menú, título y subtítulos */
-    :is(body:has(.seccion:target), body.relatos-web) .titulo-activo { display: none !important; }
-    :is(body:has(.seccion:target), body.relatos-web) .seccion:target > .titulo-seccion {
+    body:has(.seccion:target) .titulo-activo { display: none !important; }
+    body:has(.seccion:target) .seccion:target > .titulo-seccion {
       display: block !important; width: 100%; margin: 26px 0 0; padding: 0; text-align: left;
     }
-    :is(body:has(.seccion:target), body.relatos-web) .seccion:target > .titulo-seccion h2 {
+    body:has(.seccion:target) .seccion:target > .titulo-seccion h2 {
       margin: 0; padding: 0; color: #2f5d3a; font-family: "DM Sans", sans-serif;
       font-size: clamp(1.35rem, 1.65vw, 1.55rem); font-weight: 500; line-height: 1.2;
       letter-spacing: 0; text-transform: uppercase; text-align: left; text-shadow: none;
     }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .social { text-shadow: none !important; box-shadow: none !important; }
-    :is(body:has(.seccion:target), body.relatos-web) .contenido,
-    :is(body:has(.seccion:target), body.relatos-web) .contenido.contenido-capitulo { margin-top: 28px; }
-    :is(body:has(.seccion:target), body.relatos-web) .bloque h3 {
+    body:has(.seccion:target) .topbar .navegacion a,
+    body:has(.seccion:target) .topbar .navegacion,
+    body:has(.seccion:target) .topbar .social { text-shadow: none !important; box-shadow: none !important; }
+    body:has(.seccion:target) .contenido,
+    body:has(.seccion:target) .contenido.contenido-capitulo { margin-top: 28px; }
+    body:has(.seccion:target) .bloque h3 {
       font-size: clamp(1.12rem, 1.35vw, 1.28rem); font-weight: 500; line-height: 1.35;
       text-transform: uppercase; text-shadow: none;
     }
-    :is(body:has(.seccion:target), body.relatos-web) .contenido p { font-size: 1rem; line-height: 1.8; text-shadow: none; }
+    body:has(.seccion:target) .contenido p { font-size: 1rem; line-height: 1.8; text-shadow: none; }
     @media (max-width: 700px) {
-      :is(body:has(.seccion:target), body.relatos-web) .seccion:target > .titulo-seccion { margin-top: 20px; }
-      :is(body:has(.seccion:target), body.relatos-web) .seccion:target > .titulo-seccion h2 { font-size: 1.3rem; }
-      :is(body:has(.seccion:target), body.relatos-web) .contenido,
-      :is(body:has(.seccion:target), body.relatos-web) .contenido.contenido-capitulo { margin-top: 22px; }
+      body:has(.seccion:target) .seccion:target > .titulo-seccion { margin-top: 20px; }
+      body:has(.seccion:target) .seccion:target > .titulo-seccion h2 { font-size: 1.3rem; }
+      body:has(.seccion:target) .contenido,
+      body:has(.seccion:target) .contenido.contenido-capitulo { margin-top: 22px; }
     }
 
 
 
     /* REGLAS FINALES CONSOLIDADAS PARA LA ENTREGA */
     .home-cover .topbar,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar {
+    body:has(.seccion:target) .topbar {
       display:flex;
       align-items:flex-end;
       justify-content:flex-start;
@@ -1360,7 +1360,7 @@
       min-width:0;
     }
     .home-cover .identidad,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad {
+    body:has(.seccion:target) .topbar .identidad {
       flex:0 0 205px;
       width:205px;
       min-width:205px;
@@ -1369,7 +1369,7 @@
       margin:0;
     }
     .home-cover .logo-martha,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha {
+    body:has(.seccion:target) .topbar .logo-martha {
       display:block;
       width:150px;
       max-width:150px;
@@ -1380,7 +1380,7 @@
       object-position:left bottom;
     }
     .home-cover .nombre,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .nombre {
+    body:has(.seccion:target) .topbar .nombre {
       width:auto;
       max-width:none;
       margin:0;
@@ -1413,9 +1413,9 @@
       white-space:nowrap;
     }
     .home-cover .titulo-activo { color:#fff; }
-    :is(body:has(.seccion:target), body.relatos-web) .titulo-activo { display:none !important; }
+    body:has(.seccion:target) .titulo-activo { display:none !important; }
     .home-cover .navegacion,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+    body:has(.seccion:target) .topbar .navegacion {
       display:flex;
       flex:1 1 0;
       width:auto;
@@ -1439,7 +1439,7 @@
       box-shadow:none;
     }
     .home-cover .navegacion a,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a {
+    body:has(.seccion:target) .topbar .navegacion a {
       display:inline-flex;
       flex:0 1 auto;
       min-width:0;
@@ -1453,18 +1453,18 @@
     .home-cover .navegacion a,
     .home-cover .separador,
     .home-cover .social { color:rgba(255,255,255,.97); }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .social { color:#454545; }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .social,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .separador {
+    body:has(.seccion:target) .topbar .navegacion,
+    body:has(.seccion:target) .topbar .navegacion a,
+    body:has(.seccion:target) .topbar .social { color:#454545; }
+    body:has(.seccion:target) .topbar .navegacion a,
+    body:has(.seccion:target) .topbar .navegacion,
+    body:has(.seccion:target) .topbar .social,
+    body:has(.seccion:target) .topbar .separador {
       text-shadow:none !important;
       box-shadow:none !important;
     }
     .home-cover .social,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .social {
+    body:has(.seccion:target) .topbar .social {
       display:inline-flex;
       flex:0 0 17px;
       width:17px;
@@ -1475,23 +1475,23 @@
       justify-content:center;
     }
     .home-cover .social svg,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .social svg {
+    body:has(.seccion:target) .topbar .social svg {
       display:block;
       width:17px;
       height:17px;
     }
     .home-cover .bolsa-compras,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .bolsa-compras { margin-right:2px; }
+    body:has(.seccion:target) .topbar .bolsa-compras { margin-right:2px; }
 
     /* Títulos interiores: título principal primero, subtítulos después, texto normal. */
-    :is(body:has(.seccion:target), body.relatos-web) .seccion:target > .titulo-seccion {
+    body:has(.seccion:target) .seccion:target > .titulo-seccion {
       display:block !important;
       width:100%;
       margin:26px 0 0;
       padding:0;
       text-align:left;
     }
-    :is(body:has(.seccion:target), body.relatos-web) .seccion:target > .titulo-seccion h2 {
+    body:has(.seccion:target) .seccion:target > .titulo-seccion h2 {
       margin:0;
       padding:0;
       color:#2f5d3a;
@@ -1504,13 +1504,13 @@
       text-align:left;
       text-shadow:none;
     }
-    :is(body:has(.seccion:target), body.relatos-web) .contenido,
-    :is(body:has(.seccion:target), body.relatos-web) .contenido.contenido-capitulo {
+    body:has(.seccion:target) .contenido,
+    body:has(.seccion:target) .contenido.contenido-capitulo {
       width:100%;
       max-width:none;
       margin-top:28px;
     }
-    :is(body:has(.seccion:target), body.relatos-web) .bloque h3 {
+    body:has(.seccion:target) .bloque h3 {
       margin:0 0 18px;
       color:#2f5d3a;
       font-family:"DM Sans",sans-serif;
@@ -1520,32 +1520,32 @@
       text-transform:uppercase;
       text-shadow:none;
     }
-    :is(body:has(.seccion:target), body.relatos-web) .contenido p {
+    body:has(.seccion:target) .contenido p {
       font-size:1rem;
       line-height:1.8;
       text-transform:none;
       text-shadow:none;
     }
-    :is(body:has(.seccion:target), body.relatos-web) .enlace { box-shadow:none; text-shadow:none; }
+    body:has(.seccion:target) .enlace { box-shadow:none; text-shadow:none; }
 
     @media (min-width:921px) and (max-width:1250px) {
       .home-cover .identidad,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad {
+      body:has(.seccion:target) .topbar .identidad {
         flex-basis:165px;
         width:165px;
         min-width:165px;
       }
       .home-cover .logo-martha,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha {
+      body:has(.seccion:target) .topbar .logo-martha {
         width:125px;
         max-width:125px;
         height:105px;
         max-height:105px;
       }
       .home-cover .nombre,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .nombre { font-size:1rem; }
+      body:has(.seccion:target) .topbar .nombre { font-size:1rem; }
       .home-cover .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+      body:has(.seccion:target) .topbar .navegacion {
         font-size:.62rem;
         gap:3px;
       }
@@ -1555,26 +1555,26 @@
     @media (max-width:920px) {
       .home-cover { min-height:640px; }
       .home-cover .topbar,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar {
+      body:has(.seccion:target) .topbar {
         align-items:flex-start;
         flex-wrap:wrap;
         gap:14px 18px;
       }
       .home-cover .identidad,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad {
+      body:has(.seccion:target) .topbar .identidad {
         flex:0 0 145px;
         width:145px;
         min-width:145px;
       }
       .home-cover .logo-martha,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha {
+      body:has(.seccion:target) .topbar .logo-martha {
         width:100px;
         max-width:100px;
         height:86px;
         max-height:86px;
       }
       .home-cover .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+      body:has(.seccion:target) .topbar .navegacion {
         flex:1 1 100%;
         justify-content:flex-start;
         flex-wrap:wrap;
@@ -1584,22 +1584,22 @@
         gap:10px 12px;
       }
       .home-cover .navegacion a,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a { white-space:normal; }
+      body:has(.seccion:target) .topbar .navegacion a { white-space:normal; }
       .identidad-pie { flex-wrap:wrap; row-gap:4px; }
     }
     @media (max-width:700px) {
       .home-cover { min-height:680px; }
       .home-cover .topbar { justify-content:center; padding:20px 16px 0; }
-      :is(body:has(.seccion:target), body.relatos-web) .contenedor { padding:14px 16px 36px; }
+      body:has(.seccion:target) .contenedor { padding:14px 16px 36px; }
       .home-cover .identidad,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad {
+      body:has(.seccion:target) .topbar .identidad {
         flex:0 0 auto;
         width:100%;
         min-width:0;
         align-items:center;
       }
       .home-cover .logo-martha,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha {
+      body:has(.seccion:target) .topbar .logo-martha {
         width:82px;
         max-width:82px;
         height:82px;
@@ -1609,10 +1609,10 @@
       }
       .identidad-pie { justify-content:center; align-items:baseline; gap:8px; flex-wrap:wrap; white-space:normal; }
       .home-cover .nombre,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .nombre { font-size:1.05rem; text-align:center; }
+      body:has(.seccion:target) .topbar .nombre { font-size:1.05rem; text-align:center; }
       .home-cover .titulo-activo { font-size:.88rem; white-space:normal; }
       .home-cover .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+      body:has(.seccion:target) .topbar .navegacion {
         flex:1 1 100%;
         width:100%;
         justify-content:center;
@@ -1623,11 +1623,11 @@
         text-align:center;
       }
       .contenido.contenido-capitulo { grid-template-columns:minmax(0,1fr); gap:24px; }
-      :is(body:has(.seccion:target), body.relatos-web) .seccion:target > .titulo-seccion { margin-top:20px; }
-      :is(body:has(.seccion:target), body.relatos-web) .seccion:target > .titulo-seccion h2 { font-size:1.35rem; }
-      :is(body:has(.seccion:target), body.relatos-web) .contenido,
-      :is(body:has(.seccion:target), body.relatos-web) .contenido.contenido-capitulo { margin-top:22px; }
-      :is(body:has(.seccion:target), body.relatos-web) .contenido p { text-align:left; }
+      body:has(.seccion:target) .seccion:target > .titulo-seccion { margin-top:20px; }
+      body:has(.seccion:target) .seccion:target > .titulo-seccion h2 { font-size:1.35rem; }
+      body:has(.seccion:target) .contenido,
+      body:has(.seccion:target) .contenido.contenido-capitulo { margin-top:22px; }
+      body:has(.seccion:target) .contenido p { text-align:left; }
     }
 
   
@@ -1639,8 +1639,8 @@
       text-shadow: 0 1px 4px rgba(0, 0, 0, .45);
       transition: color .18s ease;
     }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a:hover,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a:focus-visible {
+    body:has(.seccion:target) .topbar .navegacion a:hover,
+    body:has(.seccion:target) .topbar .navegacion a:focus-visible {
       color: #2f8f46 !important;
       text-shadow: none !important;
       transition: color .18s ease;
@@ -1671,21 +1671,21 @@
       background:linear-gradient(180deg,rgba(0,0,0,.28),rgba(0,0,0,.02) 58%,rgba(0,0,0,.08)) !important; }
 
     /* La imagen contiene el símbolo y el nombre completo. No duplicar el nombre con HTML. */
-    .identidad, :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad {
+    .identidad, body:has(.seccion:target) .topbar .identidad {
       display:flex !important; flex:0 0 158px !important; width:158px !important; min-width:158px !important;
       margin:0 22px 0 0 !important; padding:0 !important; align-items:flex-start !important;
       justify-content:flex-end !important; flex-direction:column !important; gap:0 !important;
       text-decoration:none !important; align-self:flex-end !important;
     }
     .identidad-pie { display:none !important; }
-    .logo-martha, :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha {
+    .logo-martha, body:has(.seccion:target) .topbar .logo-martha {
       display:block !important; width:158px !important; max-width:158px !important;
       height:auto !important; max-height:none !important; aspect-ratio:auto !important;
       margin:0 !important; padding:0 !important; object-fit:contain !important; object-position:left bottom !important;
       flex:0 0 auto !important;
     }
 
-    .topbar, .home-cover .topbar, :is(body:has(.seccion:target), body.relatos-web) .topbar {
+    .topbar, .home-cover .topbar, body:has(.seccion:target) .topbar {
       position:absolute; z-index:3; top:0; right:0; left:0;
       display:flex !important; flex-direction:row !important; flex-wrap:nowrap !important;
       align-items:flex-end !important; justify-content:flex-start !important;
@@ -1693,7 +1693,7 @@
       margin:0 !important; padding:28px 3.6vw 0 !important;
       gap:0 !important; border:0 !important; box-shadow:none !important; background:transparent !important;
     }
-    .navegacion, .home-cover .navegacion, :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+    .navegacion, .home-cover .navegacion, body:has(.seccion:target) .topbar .navegacion {
       display:flex !important; flex:1 1 auto !important; min-width:0 !important; width:auto !important;
       flex-direction:row !important; flex-wrap:nowrap !important;
       align-items:baseline !important; align-self:flex-end !important; justify-content:flex-start !important;
@@ -1704,18 +1704,18 @@
       line-height:1.2 !important; letter-spacing:0 !important; text-transform:uppercase !important;
       text-shadow:0 1px 3px rgba(0,0,0,.48) !important;
     }
-    .navegacion a, .home-cover .navegacion a, :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a {
+    .navegacion a, .home-cover .navegacion a, body:has(.seccion:target) .topbar .navegacion a {
       display:inline-flex !important; flex:0 0 auto !important; align-items:center !important;
       min-width:0 !important; margin:0 !important; padding:0 !important;
       color:inherit !important; background:transparent !important; border:0 !important; box-shadow:none !important;
       white-space:nowrap !important; text-decoration:none !important;
       transition:color .18s ease !important;
     }
-    .separador, .home-cover .separador, :is(body:has(.seccion:target), body.relatos-web) .topbar .separador {
+    .separador, .home-cover .separador, body:has(.seccion:target) .topbar .separador {
       display:inline-block !important; flex:0 0 auto !important; margin:0 1px !important;
       color:rgba(255,255,255,.72) !important; font-size:.42rem !important; line-height:1 !important;
     }
-    .social, .home-cover .social, :is(body:has(.seccion:target), body.relatos-web) .topbar .social {
+    .social, .home-cover .social, body:has(.seccion:target) .topbar .social {
       display:inline-flex !important; flex:0 0 19px !important; width:19px !important; min-width:19px !important;
       height:20px !important; align-items:center !important; justify-content:center !important;
       margin:0 0 0 2px !important; padding:0 !important; color:#fff !important;
@@ -1727,26 +1727,26 @@
     /* Hover visible: verde más oscuro, no un cambio casi imperceptible. */
     .navegacion a:hover, .navegacion a:focus-visible,
     .home-cover .navegacion a:hover, .home-cover .navegacion a:focus-visible,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a:hover,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a:focus-visible,
+    body:has(.seccion:target) .topbar .navegacion a:hover,
+    body:has(.seccion:target) .topbar .navegacion a:focus-visible,
     .social:hover, .social:focus-visible {
       color:#3fbd55 !important; text-shadow:0 1px 3px rgba(0,0,0,.35) !important; outline:none !important;
     }
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover {
+    body:has(.seccion:target) .home-cover {
       height:auto !important; min-height:0 !important; background:none !important;
       overflow:visible !important; border:0 !important;
     }
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover::before { display:none !important; }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar { position:relative !important; inset:auto !important; }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha { content:url("/imagenes/LogoMartha.png") !important; }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .social { color:#414141 !important; text-shadow:none !important; }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .separador { color:#bdbdbd !important; }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a:hover,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a:focus-visible,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .social:hover,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .social:focus-visible { color:#237b36 !important; text-shadow:none !important; }
+    body:has(.seccion:target) .home-cover::before { display:none !important; }
+    body:has(.seccion:target) .topbar { position:relative !important; inset:auto !important; }
+    body:has(.seccion:target) .topbar .logo-martha { content:url("/imagenes/LogoMartha.png") !important; }
+    body:has(.seccion:target) .topbar .navegacion,
+    body:has(.seccion:target) .topbar .navegacion a,
+    body:has(.seccion:target) .topbar .social { color:#414141 !important; text-shadow:none !important; }
+    body:has(.seccion:target) .topbar .separador { color:#bdbdbd !important; }
+    body:has(.seccion:target) .topbar .navegacion a:hover,
+    body:has(.seccion:target) .topbar .navegacion a:focus-visible,
+    body:has(.seccion:target) .topbar .social:hover,
+    body:has(.seccion:target) .topbar .social:focus-visible { color:#237b36 !important; text-shadow:none !important; }
 
     /* El hero llena la pantalla sin franjas: la primera sección empieza después. */
     .home-cover + .seccion { margin-top:0 !important; }
@@ -1756,40 +1756,40 @@
     .contenido p, .bloque p { text-transform:none !important; hyphens:none !important; overflow-wrap:normal !important; }
 
     @media (max-width:1320px) and (min-width:901px) {
-      .topbar, .home-cover .topbar, :is(body:has(.seccion:target), body.relatos-web) .topbar { padding-left:2.6vw !important; padding-right:2.6vw !important; }
-      .identidad, :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad { flex-basis:140px !important; width:140px !important; min-width:140px !important; margin-right:16px !important; }
-      .logo-martha, :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha { width:140px !important; max-width:140px !important; }
-      .navegacion, .home-cover .navegacion, :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion { gap:5px !important; font-size:.7rem !important; }
-      .social, :is(body:has(.seccion:target), body.relatos-web) .topbar .social { flex-basis:17px !important; width:17px !important; min-width:17px !important; }
+      .topbar, .home-cover .topbar, body:has(.seccion:target) .topbar { padding-left:2.6vw !important; padding-right:2.6vw !important; }
+      .identidad, body:has(.seccion:target) .topbar .identidad { flex-basis:140px !important; width:140px !important; min-width:140px !important; margin-right:16px !important; }
+      .logo-martha, body:has(.seccion:target) .topbar .logo-martha { width:140px !important; max-width:140px !important; }
+      .navegacion, .home-cover .navegacion, body:has(.seccion:target) .topbar .navegacion { gap:5px !important; font-size:.7rem !important; }
+      .social, body:has(.seccion:target) .topbar .social { flex-basis:17px !important; width:17px !important; min-width:17px !important; }
     }
     @media (max-width:900px) {
       .home-cover { min-height:100svh !important; min-height:100dvh !important; background-position:center center !important; }
-      .topbar, .home-cover .topbar, :is(body:has(.seccion:target), body.relatos-web) .topbar {
+      .topbar, .home-cover .topbar, body:has(.seccion:target) .topbar {
         position:absolute !important; top:0 !important; left:0 !important; right:0 !important;
         padding:20px 20px 0 !important; flex-wrap:wrap !important; align-items:flex-start !important; gap:0 !important;
       }
-      .identidad, :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad {
+      .identidad, body:has(.seccion:target) .topbar .identidad {
         flex:0 0 124px !important; width:124px !important; min-width:124px !important; margin:0 0 14px !important;
       }
-      .logo-martha, :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha { width:124px !important; max-width:124px !important; }
-      .navegacion, .home-cover .navegacion, :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+      .logo-martha, body:has(.seccion:target) .topbar .logo-martha { width:124px !important; max-width:124px !important; }
+      .navegacion, .home-cover .navegacion, body:has(.seccion:target) .topbar .navegacion {
         flex:1 0 100% !important; width:100% !important; min-width:0 !important;
         flex-wrap:wrap !important; justify-content:flex-start !important; align-items:center !important;
         gap:10px 11px !important; padding:0 !important; font-size:.78rem !important; line-height:1.35 !important;
         white-space:normal !important;
       }
-      .navegacion a, .home-cover .navegacion a, :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a { white-space:normal !important; }
-      .social, :is(body:has(.seccion:target), body.relatos-web) .topbar .social { margin-left:0 !important; }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover { min-height:0 !important; }
-      :is(body:has(.seccion:target), body.relatos-web) .topbar { position:relative !important; }
+      .navegacion a, .home-cover .navegacion a, body:has(.seccion:target) .topbar .navegacion a { white-space:normal !important; }
+      .social, body:has(.seccion:target) .topbar .social { margin-left:0 !important; }
+      body:has(.seccion:target) .home-cover { min-height:0 !important; }
+      body:has(.seccion:target) .topbar { position:relative !important; }
       .contenido.contenido-capitulo { grid-template-columns:minmax(0,1fr) !important; gap:24px !important; }
       .foto-capitulo { max-height:460px; }
     }
     @media (max-width:480px) {
-      .topbar, .home-cover .topbar, :is(body:has(.seccion:target), body.relatos-web) .topbar { padding:18px 16px 0 !important; }
-      .identidad, :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad { flex-basis:112px !important; width:112px !important; min-width:112px !important; }
-      .logo-martha, :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha { width:112px !important; max-width:112px !important; }
-      .navegacion, .home-cover .navegacion, :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion { gap:9px 10px !important; font-size:.73rem !important; }
+      .topbar, .home-cover .topbar, body:has(.seccion:target) .topbar { padding:18px 16px 0 !important; }
+      .identidad, body:has(.seccion:target) .topbar .identidad { flex-basis:112px !important; width:112px !important; min-width:112px !important; }
+      .logo-martha, body:has(.seccion:target) .topbar .logo-martha { width:112px !important; max-width:112px !important; }
+      .navegacion, .home-cover .navegacion, body:has(.seccion:target) .topbar .navegacion { gap:9px 10px !important; font-size:.73rem !important; }
       .titulo-seccion { margin-top:20px !important; }
       .contenido, .contenido.contenido-capitulo { margin-top:24px !important; }
     }
@@ -1846,7 +1846,7 @@
 
     /* Identidad: la propia imagen ya contiene M y MARTHA LLANO. */
     .identidad,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad {
+    body:has(.seccion:target) .topbar .identidad {
       display: flex !important;
       flex: 0 0 158px !important;
       width: 158px !important;
@@ -1862,7 +1862,7 @@
     }
     .identidad-pie { display: none !important; }
     .logo-martha,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha {
+    body:has(.seccion:target) .topbar .logo-martha {
       display: block !important;
       flex: 0 0 auto !important;
       width: 158px !important;
@@ -1880,7 +1880,7 @@
        incluido dentro del archivo del logo. */
     .topbar,
     .home-cover .topbar,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar {
+    body:has(.seccion:target) .topbar {
       position: absolute !important;
       z-index: 3 !important;
       top: 0 !important;
@@ -1904,7 +1904,7 @@
     }
     .home-cover .navegacion,
     .navegacion,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+    body:has(.seccion:target) .topbar .navegacion {
       display: flex !important;
       flex: 1 1 auto !important;
       width: auto !important;
@@ -1931,7 +1931,7 @@
     }
     .navegacion a,
     .home-cover .navegacion a,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a {
+    body:has(.seccion:target) .topbar .navegacion a {
       display: inline-flex !important;
       flex: 0 0 auto !important;
       align-items: center !important;
@@ -1949,7 +1949,7 @@
     }
     .separador,
     .home-cover .separador,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .separador {
+    body:has(.seccion:target) .topbar .separador {
       display: inline-block !important;
       flex: 0 0 auto !important;
       margin: 0 !important;
@@ -1959,7 +1959,7 @@
     }
     .social,
     .home-cover .social,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .social {
+    body:has(.seccion:target) .topbar .social {
       display: inline-flex !important;
       flex: 0 0 19px !important;
       width: 19px !important;
@@ -1977,7 +1977,7 @@
     }
     .social svg,
     .home-cover .social svg,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .social svg {
+    body:has(.seccion:target) .topbar .social svg {
       display: block !important;
       width: 18px !important;
       height: 18px !important;
@@ -2006,30 +2006,30 @@
     .home-cover .social:focus-visible { color: #237b36 !important; }
 
     /* Secciones: mismo punto de partida y dimensiones; cambia solo el logo a color. */
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover {
+    body:has(.seccion:target) .home-cover {
       height: auto !important;
       min-height: 0 !important;
       background: none !important;
       overflow: visible !important;
       border: 0 !important;
     }
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover::before { display: none !important; }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar {
+    body:has(.seccion:target) .home-cover::before { display: none !important; }
+    body:has(.seccion:target) .topbar {
       position: relative !important;
       inset: auto !important;
       padding: 20px 3vw 0 !important;
     }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha {
+    body:has(.seccion:target) .topbar .logo-martha {
       content: url("/imagenes/LogoMartha.png") !important;
     }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .social { color: #454545 !important; text-shadow: none !important; }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .separador { color: #bdbdbd !important; }
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a:hover,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a:focus-visible,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .social:hover,
-    :is(body:has(.seccion:target), body.relatos-web) .topbar .social:focus-visible { color: #237b36 !important; text-shadow: none !important; }
+    body:has(.seccion:target) .topbar .navegacion,
+    body:has(.seccion:target) .topbar .navegacion a,
+    body:has(.seccion:target) .topbar .social { color: #454545 !important; text-shadow: none !important; }
+    body:has(.seccion:target) .topbar .separador { color: #bdbdbd !important; }
+    body:has(.seccion:target) .topbar .navegacion a:hover,
+    body:has(.seccion:target) .topbar .navegacion a:focus-visible,
+    body:has(.seccion:target) .topbar .social:hover,
+    body:has(.seccion:target) .topbar .social:focus-visible { color: #237b36 !important; text-shadow: none !important; }
 
     /* Sin rayas decorativas, bordes ni márgenes que creen franjas. */
     .home-cover, .home-cover * { border-top-color: transparent; }
@@ -2041,43 +2041,43 @@
     .contenido p, .bloque p { text-transform: none !important; hyphens: none !important; overflow-wrap: normal !important; }
 
     @media (min-width: 901px) and (max-width: 1320px) {
-      .topbar, .home-cover .topbar, :is(body:has(.seccion:target), body.relatos-web) .topbar { padding-left: 2.2vw !important; padding-right: 2.2vw !important; }
-      .identidad, :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad { flex-basis: 135px !important; width: 135px !important; min-width: 135px !important; margin-right: 15px !important; }
-      .logo-martha, :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha { width: 135px !important; max-width: 135px !important; }
-      .navegacion, .home-cover .navegacion, :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion { gap: 4px !important; font-size: .64rem !important; }
-      .social, :is(body:has(.seccion:target), body.relatos-web) .topbar .social { flex-basis: 17px !important; width: 17px !important; min-width: 17px !important; }
+      .topbar, .home-cover .topbar, body:has(.seccion:target) .topbar { padding-left: 2.2vw !important; padding-right: 2.2vw !important; }
+      .identidad, body:has(.seccion:target) .topbar .identidad { flex-basis: 135px !important; width: 135px !important; min-width: 135px !important; margin-right: 15px !important; }
+      .logo-martha, body:has(.seccion:target) .topbar .logo-martha { width: 135px !important; max-width: 135px !important; }
+      .navegacion, .home-cover .navegacion, body:has(.seccion:target) .topbar .navegacion { gap: 4px !important; font-size: .64rem !important; }
+      .social, body:has(.seccion:target) .topbar .social { flex-basis: 17px !important; width: 17px !important; min-width: 17px !important; }
     }
     @media (max-width: 900px) {
       .home-cover { height: 100vh !important; height: 100svh !important; height: 100dvh !important; min-height: 0 !important; background-size: cover !important; }
-      .topbar, .home-cover .topbar, :is(body:has(.seccion:target), body.relatos-web) .topbar {
+      .topbar, .home-cover .topbar, body:has(.seccion:target) .topbar {
         position: absolute !important; top: 0 !important; left: 0 !important; right: 0 !important;
         padding: 18px 18px 0 !important; flex-wrap: wrap !important; align-items: flex-start !important; gap: 0 !important;
       }
-      .identidad, :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad {
+      .identidad, body:has(.seccion:target) .topbar .identidad {
         flex: 0 0 118px !important; width: 118px !important; min-width: 118px !important; margin: 0 0 15px !important;
       }
-      .logo-martha, :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha { width: 118px !important; max-width: 118px !important; }
-      .navegacion, .home-cover .navegacion, :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion {
+      .logo-martha, body:has(.seccion:target) .topbar .logo-martha { width: 118px !important; max-width: 118px !important; }
+      .navegacion, .home-cover .navegacion, body:has(.seccion:target) .topbar .navegacion {
         flex: 1 0 100% !important; width: 100% !important; min-width: 0 !important;
         flex-wrap: wrap !important; justify-content: flex-start !important; align-items: center !important;
         gap: 10px 12px !important; margin: 0 !important; padding: 0 !important;
         font-size: .78rem !important; line-height: 1.35 !important; white-space: normal !important;
       }
-      .navegacion a, .home-cover .navegacion a, :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion a {
+      .navegacion a, .home-cover .navegacion a, body:has(.seccion:target) .topbar .navegacion a {
         flex: 0 1 auto !important; white-space: normal !important; max-width: 100% !important;
       }
-      .separador, .home-cover .separador, :is(body:has(.seccion:target), body.relatos-web) .topbar .separador { display: none !important; }
-      .social, :is(body:has(.seccion:target), body.relatos-web) .topbar .social { margin: 0 4px 0 0 !important; }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover { min-height: 0 !important; }
-      :is(body:has(.seccion:target), body.relatos-web) .topbar { position: relative !important; }
+      .separador, .home-cover .separador, body:has(.seccion:target) .topbar .separador { display: none !important; }
+      .social, body:has(.seccion:target) .topbar .social { margin: 0 4px 0 0 !important; }
+      body:has(.seccion:target) .home-cover { min-height: 0 !important; }
+      body:has(.seccion:target) .topbar { position: relative !important; }
       .contenido.contenido-capitulo { grid-template-columns: minmax(0,1fr) !important; gap: 24px !important; }
       .foto-capitulo { max-height: 460px; }
     }
     @media (max-width: 480px) {
-      .topbar, .home-cover .topbar, :is(body:has(.seccion:target), body.relatos-web) .topbar { padding: 16px 14px 0 !important; }
-      .identidad, :is(body:has(.seccion:target), body.relatos-web) .topbar .identidad { flex-basis: 108px !important; width: 108px !important; min-width: 108px !important; }
-      .logo-martha, :is(body:has(.seccion:target), body.relatos-web) .topbar .logo-martha { width: 108px !important; max-width: 108px !important; }
-      .navegacion, .home-cover .navegacion, :is(body:has(.seccion:target), body.relatos-web) .topbar .navegacion { gap: 9px 11px !important; font-size: .75rem !important; }
+      .topbar, .home-cover .topbar, body:has(.seccion:target) .topbar { padding: 16px 14px 0 !important; }
+      .identidad, body:has(.seccion:target) .topbar .identidad { flex-basis: 108px !important; width: 108px !important; min-width: 108px !important; }
+      .logo-martha, body:has(.seccion:target) .topbar .logo-martha { width: 108px !important; max-width: 108px !important; }
+      .navegacion, .home-cover .navegacion, body:has(.seccion:target) .topbar .navegacion { gap: 9px 11px !important; font-size: .75rem !important; }
       .titulo-seccion { margin-top: 20px !important; }
       .contenido, .contenido.contenido-capitulo { margin-top: 24px !important; }
     }
@@ -2090,42 +2090,42 @@
     .contenedor { width:100% !important; max-width:none !important; margin:0 !important; padding:0 !important; }
     .home-cover { position:relative !important; left:0 !important; transform:none !important; width:100% !important; max-width:none !important; height:100vh !important; height:100svh !important; height:100dvh !important; min-height:560px !important; margin:0 !important; padding:0 !important; overflow:hidden !important; border:0 !important; background:#1b2a20 url("/imagenes/pepe.jpg") center center / cover no-repeat !important; }
     .home-cover::before { content:""; position:absolute; inset:0; z-index:1; pointer-events:none; background:linear-gradient(180deg,rgba(0,0,0,.34),rgba(0,0,0,.02) 55%,rgba(0,0,0,.12)); }
-    .home-cover .topbar, :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar { display:flex !important; position:absolute !important; z-index:3; top:0; left:0; right:0; width:100%; margin:0 !important; padding:clamp(18px,2.2vw,30px) clamp(18px,2.3vw,34px) 0 !important; flex-flow:row nowrap !important; align-items:flex-end !important; justify-content:flex-start !important; gap:clamp(18px,2vw,28px) !important; }
-    .home-cover .identidad, :is(body:has(.seccion:target), body.relatos-web) .home-cover .identidad { display:flex !important; flex:0 0 176px !important; width:176px !important; min-width:176px !important; max-width:176px !important; height:auto !important; margin:0 !important; padding:0 !important; align-items:flex-start !important; justify-content:flex-end !important; gap:0 !important; }
-    .home-cover .logo-martha, :is(body:has(.seccion:target), body.relatos-web) .home-cover .logo-martha { display:block !important; width:176px !important; max-width:176px !important; height:126px !important; max-height:126px !important; margin:0 !important; padding:0 !important; object-fit:contain !important; object-position:left bottom !important; }
+    .home-cover .topbar, body:has(.seccion:target) .home-cover .topbar { display:flex !important; position:absolute !important; z-index:3; top:0; left:0; right:0; width:100%; margin:0 !important; padding:clamp(18px,2.2vw,30px) clamp(18px,2.3vw,34px) 0 !important; flex-flow:row nowrap !important; align-items:flex-end !important; justify-content:flex-start !important; gap:clamp(18px,2vw,28px) !important; }
+    .home-cover .identidad, body:has(.seccion:target) .home-cover .identidad { display:flex !important; flex:0 0 176px !important; width:176px !important; min-width:176px !important; max-width:176px !important; height:auto !important; margin:0 !important; padding:0 !important; align-items:flex-start !important; justify-content:flex-end !important; gap:0 !important; }
+    .home-cover .logo-martha, body:has(.seccion:target) .home-cover .logo-martha { display:block !important; width:176px !important; max-width:176px !important; height:126px !important; max-height:126px !important; margin:0 !important; padding:0 !important; object-fit:contain !important; object-position:left bottom !important; }
     /* El nombre ya forma parte de los archivos de logo: no duplicarlo en HTML. */
-    .home-cover .identidad-pie, :is(body:has(.seccion:target), body.relatos-web) .home-cover .identidad-pie { display:none !important; }
-    .home-cover .navegacion, :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion { display:flex !important; position:relative !important; flex:1 1 auto !important; width:auto !important; min-width:0 !important; max-width:none !important; margin:0 0 38px 0 !important; padding:0 !important; align-self:auto !important; align-items:center !important; justify-content:flex-start !important; flex-flow:row nowrap !important; gap:clamp(7px,.72vw,12px) !important; overflow:visible !important; white-space:nowrap !important; font-family:"DM Sans",sans-serif !important; font-size:clamp(.69rem,.78vw,.9rem) !important; font-weight:500 !important; line-height:1.2 !important; letter-spacing:0 !important; text-transform:uppercase !important; text-align:left !important; color:#fff !important; }
-    .home-cover .navegacion a, :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion a { display:inline-flex !important; flex:0 1 auto !important; min-width:0 !important; white-space:nowrap !important; color:inherit !important; text-shadow:none !important; transition:color .18s ease !important; }
+    .home-cover .identidad-pie, body:has(.seccion:target) .home-cover .identidad-pie { display:none !important; }
+    .home-cover .navegacion, body:has(.seccion:target) .home-cover .navegacion { display:flex !important; position:relative !important; flex:1 1 auto !important; width:auto !important; min-width:0 !important; max-width:none !important; margin:0 0 38px 0 !important; padding:0 !important; align-self:auto !important; align-items:center !important; justify-content:flex-start !important; flex-flow:row nowrap !important; gap:clamp(7px,.72vw,12px) !important; overflow:visible !important; white-space:nowrap !important; font-family:"DM Sans",sans-serif !important; font-size:clamp(.69rem,.78vw,.9rem) !important; font-weight:500 !important; line-height:1.2 !important; letter-spacing:0 !important; text-transform:uppercase !important; text-align:left !important; color:#fff !important; }
+    .home-cover .navegacion a, body:has(.seccion:target) .home-cover .navegacion a { display:inline-flex !important; flex:0 1 auto !important; min-width:0 !important; white-space:nowrap !important; color:inherit !important; text-shadow:none !important; transition:color .18s ease !important; }
     .home-cover .navegacion a:hover, .home-cover .navegacion a:focus-visible { color:#55a64b !important; text-shadow:none !important; }
-    .home-cover .separador, :is(body:has(.seccion:target), body.relatos-web) .home-cover .separador { display:inline-block !important; flex:0 0 auto !important; margin:0 !important; color:rgba(255,255,255,.68) !important; font-size:.42rem !important; }
-    .home-cover .social, :is(body:has(.seccion:target), body.relatos-web) .home-cover .social { display:inline-flex !important; flex:0 0 18px !important; width:18px !important; min-width:18px !important; height:20px !important; margin:0 0 0 2px !important; padding:0 !important; color:#fff !important; align-items:center !important; justify-content:center !important; }
-    .home-cover .social svg, :is(body:has(.seccion:target), body.relatos-web) .home-cover .social svg { display:block !important; width:18px !important; height:18px !important; }
+    .home-cover .separador, body:has(.seccion:target) .home-cover .separador { display:inline-block !important; flex:0 0 auto !important; margin:0 !important; color:rgba(255,255,255,.68) !important; font-size:.42rem !important; }
+    .home-cover .social, body:has(.seccion:target) .home-cover .social { display:inline-flex !important; flex:0 0 18px !important; width:18px !important; min-width:18px !important; height:20px !important; margin:0 0 0 2px !important; padding:0 !important; color:#fff !important; align-items:center !important; justify-content:center !important; }
+    .home-cover .social svg, body:has(.seccion:target) .home-cover .social svg { display:block !important; width:18px !important; height:18px !important; }
     .home-cover .social:hover, .home-cover .social:focus-visible { color:#55a64b !important; }
     /* Las secciones usan la misma geometría, solo cambia el logo a color. */
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover { height:auto !important; min-height:0 !important; overflow:visible !important; background:none !important; }
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover::before { display:none !important; }
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar { position:relative !important; padding-bottom:0 !important; }
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .logo-martha { content:url("/imagenes/LogoMartha.png") !important; }
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion, :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion a, :is(body:has(.seccion:target), body.relatos-web) .home-cover .social { color:#454545 !important; }
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .separador { color:#bdbdbd !important; }
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion a:hover, :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion a:focus-visible, :is(body:has(.seccion:target), body.relatos-web) .home-cover .social:hover { color:#267a2d !important; text-shadow:none !important; }
-    :is(body:has(.seccion:target), body.relatos-web) .contenedor { padding:0 clamp(18px,2.3vw,34px) 40px !important; }
-    :is(body:has(.seccion:target), body.relatos-web) .seccion:target > .titulo-seccion { margin-top:24px !important; }
+    body:has(.seccion:target) .home-cover { height:auto !important; min-height:0 !important; overflow:visible !important; background:none !important; }
+    body:has(.seccion:target) .home-cover::before { display:none !important; }
+    body:has(.seccion:target) .home-cover .topbar { position:relative !important; padding-bottom:0 !important; }
+    body:has(.seccion:target) .home-cover .logo-martha { content:url("/imagenes/LogoMartha.png") !important; }
+    body:has(.seccion:target) .home-cover .navegacion, body:has(.seccion:target) .home-cover .navegacion a, body:has(.seccion:target) .home-cover .social { color:#454545 !important; }
+    body:has(.seccion:target) .home-cover .separador { color:#bdbdbd !important; }
+    body:has(.seccion:target) .home-cover .navegacion a:hover, body:has(.seccion:target) .home-cover .navegacion a:focus-visible, body:has(.seccion:target) .home-cover .social:hover { color:#267a2d !important; text-shadow:none !important; }
+    body:has(.seccion:target) .contenedor { padding:0 clamp(18px,2.3vw,34px) 40px !important; }
+    body:has(.seccion:target) .seccion:target > .titulo-seccion { margin-top:24px !important; }
     @media (max-width:1100px) {
-      .home-cover .topbar, :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar { flex-wrap:wrap !important; align-items:flex-start !important; gap:12px 18px !important; }
-      .home-cover .identidad, :is(body:has(.seccion:target), body.relatos-web) .home-cover .identidad { flex:0 0 150px !important; width:150px !important; min-width:150px !important; max-width:150px !important; }
-      .home-cover .logo-martha, :is(body:has(.seccion:target), body.relatos-web) .home-cover .logo-martha { width:150px !important; max-width:150px !important; height:108px !important; max-height:108px !important; }
-      .home-cover .navegacion, :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion { flex:1 1 calc(100% - 168px) !important; flex-wrap:wrap !important; white-space:normal !important; justify-content:flex-start !important; margin:0 !important; padding:0 0 8px !important; font-size:.82rem !important; gap:10px 12px !important; }
-      .home-cover .navegacion a, :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion a { white-space:normal !important; }
+      .home-cover .topbar, body:has(.seccion:target) .home-cover .topbar { flex-wrap:wrap !important; align-items:flex-start !important; gap:12px 18px !important; }
+      .home-cover .identidad, body:has(.seccion:target) .home-cover .identidad { flex:0 0 150px !important; width:150px !important; min-width:150px !important; max-width:150px !important; }
+      .home-cover .logo-martha, body:has(.seccion:target) .home-cover .logo-martha { width:150px !important; max-width:150px !important; height:108px !important; max-height:108px !important; }
+      .home-cover .navegacion, body:has(.seccion:target) .home-cover .navegacion { flex:1 1 calc(100% - 168px) !important; flex-wrap:wrap !important; white-space:normal !important; justify-content:flex-start !important; margin:0 !important; padding:0 0 8px !important; font-size:.82rem !important; gap:10px 12px !important; }
+      .home-cover .navegacion a, body:has(.seccion:target) .home-cover .navegacion a { white-space:normal !important; }
     }
     @media (max-width:600px) {
       .home-cover { min-height:100svh !important; }
       .home-cover .topbar { padding:18px 14px 0 !important; }
-      .home-cover .identidad, :is(body:has(.seccion:target), body.relatos-web) .home-cover .identidad { flex:0 0 124px !important; width:124px !important; min-width:124px !important; max-width:124px !important; }
-      .home-cover .logo-martha, :is(body:has(.seccion:target), body.relatos-web) .home-cover .logo-martha { width:124px !important; max-width:124px !important; height:90px !important; max-height:90px !important; }
-      .home-cover .navegacion, :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion { flex:1 1 100% !important; width:100% !important; font-size:.8rem !important; gap:10px 12px !important; }
-      :is(body:has(.seccion:target), body.relatos-web) .contenedor { padding:0 14px 34px !important; }
+      .home-cover .identidad, body:has(.seccion:target) .home-cover .identidad { flex:0 0 124px !important; width:124px !important; min-width:124px !important; max-width:124px !important; }
+      .home-cover .logo-martha, body:has(.seccion:target) .home-cover .logo-martha { width:124px !important; max-width:124px !important; height:90px !important; max-height:90px !important; }
+      .home-cover .navegacion, body:has(.seccion:target) .home-cover .navegacion { flex:1 1 100% !important; width:100% !important; font-size:.8rem !important; gap:10px 12px !important; }
+      body:has(.seccion:target) .contenedor { padding:0 14px 34px !important; }
     }
 
   
@@ -2134,7 +2134,7 @@
        Se aplica al home y a las páginas interiores sin alterar su contenido. */
     @media (min-width: 1101px) {
       .home-cover .identidad,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .identidad {
+      body:has(.seccion:target) .home-cover .identidad {
         flex: 0 0 246px !important;
         width: 246px !important;
         min-width: 246px !important;
@@ -2142,14 +2142,14 @@
         margin-right: 12px !important;
       }
       .home-cover .logo-martha,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .logo-martha {
+      body:has(.seccion:target) .home-cover .logo-martha {
         width: 246px !important;
         max-width: 246px !important;
         height: auto !important;
         max-height: none !important;
       }
       .home-cover .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion {
+      body:has(.seccion:target) .home-cover .navegacion {
         flex: 1 1 0 !important;
         min-width: 0 !important;
         flex-wrap: wrap !important;
@@ -2163,7 +2163,7 @@
         white-space: normal !important;
       }
       .home-cover .navegacion a,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion a {
+      body:has(.seccion:target) .home-cover .navegacion a {
         white-space: nowrap !important;
       }
     }
@@ -2171,7 +2171,7 @@
     /* En anchos medianos, el mismo tamaño relativo para home e interiores. */
     @media (min-width: 601px) and (max-width: 1100px) {
       .home-cover .identidad,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .identidad {
+      body:has(.seccion:target) .home-cover .identidad {
         flex: 0 0 210px !important;
         width: 210px !important;
         min-width: 210px !important;
@@ -2179,14 +2179,14 @@
         margin: 0 0 12px 0 !important;
       }
       .home-cover .logo-martha,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .logo-martha {
+      body:has(.seccion:target) .home-cover .logo-martha {
         width: 210px !important;
         max-width: 210px !important;
         height: auto !important;
         max-height: none !important;
       }
       .home-cover .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion {
+      body:has(.seccion:target) .home-cover .navegacion {
         flex: 1 1 calc(100% - 222px) !important;
         width: auto !important;
         flex-wrap: wrap !important;
@@ -2198,7 +2198,7 @@
         white-space: normal !important;
       }
       .home-cover .navegacion a,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion a {
+      body:has(.seccion:target) .home-cover .navegacion a {
         white-space: normal !important;
       }
     }
@@ -2206,7 +2206,7 @@
     /* En móvil se mantiene una cabecera apilada y proporcionada. */
     @media (max-width: 600px) {
       .home-cover .identidad,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .identidad {
+      body:has(.seccion:target) .home-cover .identidad {
         flex: 0 0 174px !important;
         width: 174px !important;
         min-width: 174px !important;
@@ -2214,14 +2214,14 @@
         margin: 0 0 12px 0 !important;
       }
       .home-cover .logo-martha,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .logo-martha {
+      body:has(.seccion:target) .home-cover .logo-martha {
         width: 174px !important;
         max-width: 174px !important;
         height: auto !important;
         max-height: none !important;
       }
       .home-cover .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion {
+      body:has(.seccion:target) .home-cover .navegacion {
         flex: 1 1 100% !important;
         width: 100% !important;
         flex-wrap: wrap !important;
@@ -2233,7 +2233,7 @@
         white-space: normal !important;
       }
       .home-cover .navegacion a,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion a {
+      body:has(.seccion:target) .home-cover .navegacion a {
         white-space: normal !important;
       }
     }
@@ -2241,16 +2241,16 @@
     /* Ajuste solicitado por Martha: menú a la altura del logo y carrito en la misma línea. */
     @media (min-width: 1101px) {
       .home-cover .topbar,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar {
+      body:has(.seccion:target) .home-cover .topbar {
         align-items: center !important;
         gap: 0 !important;
       }
       .home-cover .identidad,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .identidad {
+      body:has(.seccion:target) .home-cover .identidad {
         margin-right: 18px !important;
       }
       .home-cover .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion {
+      body:has(.seccion:target) .home-cover .navegacion {
         flex: 1 1 auto !important;
         flex-wrap: nowrap !important;
         align-items: center !important;
@@ -2264,12 +2264,12 @@
         white-space: nowrap !important;
       }
       .home-cover .navegacion a,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion a {
+      body:has(.seccion:target) .home-cover .navegacion a {
         flex: 0 1 auto !important;
         white-space: nowrap !important;
       }
       .home-cover .social,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .social {
+      body:has(.seccion:target) .home-cover .social {
         flex: 0 0 18px !important;
         width: 18px !important;
         min-width: 18px !important;
@@ -2278,19 +2278,19 @@
     }
 
     /* En páginas interiores solo cambia el color: misma cabecera y tamaño. */
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion,
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion a,
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .social {
+    body:has(.seccion:target) .home-cover .navegacion,
+    body:has(.seccion:target) .home-cover .navegacion a,
+    body:has(.seccion:target) .home-cover .social {
       color: #111 !important;
       text-shadow: none !important;
     }
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .separador {
+    body:has(.seccion:target) .home-cover .separador {
       color: #bdbdbd !important;
     }
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion a:hover,
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion a:focus-visible,
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .social:hover,
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .social:focus-visible {
+    body:has(.seccion:target) .home-cover .navegacion a:hover,
+    body:has(.seccion:target) .home-cover .navegacion a:focus-visible,
+    body:has(.seccion:target) .home-cover .social:hover,
+    body:has(.seccion:target) .home-cover .social:focus-visible {
       color: #237b36 !important;
     }
 
@@ -2298,7 +2298,7 @@
     /* CORRECCIÓN FINAL: mismo logo y cabecera en home e interiores. */
     @media (min-width: 1101px) {
       .home-cover .topbar,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar {
+      body:has(.seccion:target) .home-cover .topbar {
         display: flex !important;
         flex-flow: row nowrap !important;
         align-items: center !important;
@@ -2306,7 +2306,7 @@
         gap: 0 !important;
       }
       .home-cover .topbar .identidad,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .identidad {
+      body:has(.seccion:target) .home-cover .topbar .identidad {
         display: block !important;
         flex: 0 0 246px !important;
         width: 246px !important;
@@ -2315,7 +2315,7 @@
         margin: 0 18px 0 0 !important;
       }
       .home-cover .topbar .logo-martha,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .logo-martha {
+      body:has(.seccion:target) .home-cover .topbar .logo-martha {
         display: block !important;
         width: 246px !important;
         min-width: 0 !important;
@@ -2326,11 +2326,11 @@
         object-fit: contain !important;
       }
       .home-cover .topbar .identidad-pie,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .identidad-pie {
+      body:has(.seccion:target) .home-cover .topbar .identidad-pie {
         display: none !important;
       }
       .home-cover .topbar .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion {
+      body:has(.seccion:target) .home-cover .topbar .navegacion {
         display: flex !important;
         flex: 1 1 auto !important;
         width: auto !important;
@@ -2347,12 +2347,12 @@
         white-space: nowrap !important;
       }
       .home-cover .topbar .navegacion a,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion a {
+      body:has(.seccion:target) .home-cover .topbar .navegacion a {
         flex: 0 1 auto !important;
         white-space: nowrap !important;
       }
       .home-cover .topbar .navegacion .social,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion .social {
+      body:has(.seccion:target) .home-cover .topbar .navegacion .social {
         flex: 0 0 18px !important;
         width: 18px !important;
         min-width: 18px !important;
@@ -2361,7 +2361,7 @@
     }
     @media (min-width: 601px) and (max-width: 1100px) {
       .home-cover .topbar .identidad,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .identidad {
+      body:has(.seccion:target) .home-cover .topbar .identidad {
         flex: 0 0 210px !important;
         width: 210px !important;
         min-width: 210px !important;
@@ -2369,7 +2369,7 @@
         margin: 0 12px 10px 0 !important;
       }
       .home-cover .topbar .logo-martha,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .logo-martha {
+      body:has(.seccion:target) .home-cover .topbar .logo-martha {
         width: 210px !important;
         max-width: 210px !important;
         height: auto !important;
@@ -2377,22 +2377,22 @@
     }
     @media (max-width: 600px) {
       .home-cover .topbar .identidad,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .identidad {
+      body:has(.seccion:target) .home-cover .topbar .identidad {
         flex: 0 0 174px !important;
         width: 174px !important;
         min-width: 174px !important;
         max-width: 174px !important;
       }
       .home-cover .topbar .logo-martha,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .logo-martha {
+      body:has(.seccion:target) .home-cover .topbar .logo-martha {
         width: 174px !important;
         max-width: 174px !important;
         height: auto !important;
       }
     }
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion,
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion a,
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .social {
+    body:has(.seccion:target) .home-cover .topbar .navegacion,
+    body:has(.seccion:target) .home-cover .topbar .navegacion a,
+    body:has(.seccion:target) .home-cover .topbar .social {
       color: #111 !important;
       text-shadow: none !important;
     }
@@ -2401,14 +2401,14 @@
     /* Corrección precisa solicitada: logo -15% y menú en una sola línea. */
     @media (min-width: 1321px) {
       .home-cover .topbar,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar {
+      body:has(.seccion:target) .home-cover .topbar {
         display: flex !important;
         flex-wrap: nowrap !important;
         align-items: center !important;
         gap: 0 !important;
       }
       .home-cover .topbar .identidad,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .identidad {
+      body:has(.seccion:target) .home-cover .topbar .identidad {
         flex: 0 0 209px !important;
         width: 209px !important;
         min-width: 209px !important;
@@ -2416,7 +2416,7 @@
         margin: 0 8px 0 0 !important;
       }
       .home-cover .topbar .logo-martha,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .logo-martha {
+      body:has(.seccion:target) .home-cover .topbar .logo-martha {
         display: block !important;
         width: 209px !important;
         min-width: 209px !important;
@@ -2426,7 +2426,7 @@
         object-fit: contain !important;
       }
       .home-cover .topbar .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion {
+      body:has(.seccion:target) .home-cover .topbar .navegacion {
         flex: 1 1 auto !important;
         width: auto !important;
         min-width: 0 !important;
@@ -2443,13 +2443,13 @@
         white-space: nowrap !important;
       }
       .home-cover .topbar .navegacion a,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion a {
+      body:has(.seccion:target) .home-cover .topbar .navegacion a {
         flex: 0 1 auto !important;
         min-width: 0 !important;
         white-space: nowrap !important;
       }
       .home-cover .topbar .social,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .social {
+      body:has(.seccion:target) .home-cover .topbar .social {
         flex: 0 0 18px !important;
         width: 18px !important;
         min-width: 18px !important;
@@ -2458,7 +2458,7 @@
     }
     @media (min-width: 901px) and (max-width: 1320px) {
       .home-cover .topbar .identidad,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .identidad {
+      body:has(.seccion:target) .home-cover .topbar .identidad {
         flex: 0 0 177px !important;
         width: 177px !important;
         min-width: 177px !important;
@@ -2466,7 +2466,7 @@
         margin-right: 7px !important;
       }
       .home-cover .topbar .logo-martha,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .logo-martha {
+      body:has(.seccion:target) .home-cover .topbar .logo-martha {
         width: 177px !important;
         min-width: 177px !important;
         max-width: 177px !important;
@@ -2474,7 +2474,7 @@
         max-height: none !important;
       }
       .home-cover .topbar .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion {
+      body:has(.seccion:target) .home-cover .topbar .navegacion {
         gap: 4px !important;
         margin: 0 3px 0 0 !important;
         font-size: .59rem !important;
@@ -2487,7 +2487,7 @@
     /* AJUSTE FINAL BASADO EN LAS CAPTURAS: misma medida de logo en home e interiores. */
     @media (min-width: 901px) {
       .home-cover .topbar,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar {
+      body:has(.seccion:target) .home-cover .topbar {
         display: flex !important;
         flex-flow: row nowrap !important;
         align-items: center !important;
@@ -2495,7 +2495,7 @@
         gap: 0 !important;
       }
       .home-cover .topbar .identidad,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .identidad {
+      body:has(.seccion:target) .home-cover .topbar .identidad {
         display: block !important;
         flex: 0 0 209px !important;
         width: 209px !important;
@@ -2504,7 +2504,7 @@
         margin: 0 8px 0 0 !important;
       }
       .home-cover .topbar .logo-martha,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .logo-martha {
+      body:has(.seccion:target) .home-cover .topbar .logo-martha {
         display: block !important;
         width: 209px !important;
         min-width: 209px !important;
@@ -2515,11 +2515,11 @@
         object-fit: contain !important;
       }
       .home-cover .topbar .identidad-pie,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .identidad-pie {
+      body:has(.seccion:target) .home-cover .topbar .identidad-pie {
         display: none !important;
       }
       .home-cover .topbar .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion {
+      body:has(.seccion:target) .home-cover .topbar .navegacion {
         display: flex !important;
         flex: 1 1 0 !important;
         width: 0 !important;
@@ -2536,22 +2536,22 @@
         white-space: nowrap !important;
       }
       .home-cover .topbar .navegacion a,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion a {
+      body:has(.seccion:target) .home-cover .topbar .navegacion a {
         flex: 0 1 auto !important;
         min-width: 0 !important;
         white-space: nowrap !important;
       }
       .home-cover .topbar .navegacion .social,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion .social {
+      body:has(.seccion:target) .home-cover .topbar .navegacion .social {
         flex: 0 0 18px !important;
         width: 18px !important;
         min-width: 18px !important;
         margin: 0 0 0 3px !important;
       }
     }
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion,
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion a,
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .social {
+    body:has(.seccion:target) .home-cover .topbar .navegacion,
+    body:has(.seccion:target) .home-cover .topbar .navegacion a,
+    body:has(.seccion:target) .home-cover .topbar .social {
       color: #111 !important;
       text-shadow: none !important;
     }
@@ -2562,14 +2562,14 @@
        a los valores usados por la portada. Se elimina el ancho interior de 134px
        que provocaba la diferencia entre ambas cabeceras. */
     @media (min-width: 901px) {
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .identidad {
+      body:has(.seccion:target) .home-cover .topbar .identidad {
         flex: 0 0 209px !important;
         width: 209px !important;
         min-width: 209px !important;
         max-width: 209px !important;
         margin: 0 8px 0 0 !important;
       }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .logo-martha {
+      body:has(.seccion:target) .home-cover .topbar .logo-martha {
         display: block !important;
         width: 209px !important;
         min-width: 209px !important;
@@ -2581,7 +2581,7 @@
         transform: scale(0.78125) !important;
         transform-origin: top left !important;
       }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion {
+      body:has(.seccion:target) .home-cover .topbar .navegacion {
         flex: 1 1 auto !important;
         width: auto !important;
         min-width: 0 !important;
@@ -2594,7 +2594,7 @@
     /* Ajuste solicitado: aumentar 5% la tipografía de los botones de navegación. */
     @media (min-width: 1101px) {
       .home-cover .topbar .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion {
+      body:has(.seccion:target) .home-cover .topbar .navegacion {
         font-size: clamp(.5985rem, .672vw, .756rem) !important;
       }
     }
@@ -2603,7 +2603,7 @@
     /* Ajuste solicitado: reducir el logo de 3,2 cm a 2,5 cm sin mover su borde superior.
        La escala 2.5/3.2 = 0.78125 conserva la proporción del logo. */
     .home-cover .topbar .logo-martha,
-    :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .logo-martha {
+    body:has(.seccion:target) .home-cover .topbar .logo-martha {
       transform: scale(0.78125) !important;
       transform-origin: top left !important;
     }
@@ -2613,18 +2613,18 @@
     @media (min-width: 901px) {
       /* Conserva el borde superior del logo y mantiene la escala solicitada de 2,5 cm. */
       .home-cover .topbar .logo-martha,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .logo-martha {
+      body:has(.seccion:target) .home-cover .topbar .logo-martha {
         transform: scale(0.78125) !important;
         transform-origin: top left !important;
       }
 
       /* Da más espacio horizontal a la navegación reduciendo el margen derecho. */
       .home-cover .topbar,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar {
+      body:has(.seccion:target) .home-cover .topbar {
         padding-right: 1.2vw !important;
       }
       .home-cover .topbar .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion {
+      body:has(.seccion:target) .home-cover .topbar .navegacion {
         flex: 1 1 auto !important;
         min-width: 0 !important;
         max-width: none !important;
@@ -2637,7 +2637,7 @@
     /* Ajuste solicitado: reducir 1 cm el espacio entre el logo y el inicio de los botones. */
     @media (min-width: 901px) {
       .home-cover .topbar .navegacion,
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion {
+      body:has(.seccion:target) .home-cover .topbar .navegacion {
         margin-left: -1cm !important;
       }
     }
@@ -2699,27 +2699,27 @@
       }
       .home-cover .boton-mis-escritos:hover, .home-cover .boton-mis-escritos:focus-visible { background:rgba(255,255,255,.15); }
       /* En las páginas interiores también usamos menú hamburguesa a la derecha. */
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar {
+      body:has(.seccion:target) .home-cover .topbar {
         display:grid !important; position:relative !important;
         grid-template-columns:1fr auto 1fr !important;
         grid-template-areas:"espacio logo menu" "nav nav nav" !important;
         align-items:center !important; gap:0 !important; padding:14px 16px 0 !important;
       }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .menu-hamburguesa {
+      body:has(.seccion:target) .home-cover .topbar .menu-hamburguesa {
         grid-area:menu !important; display:flex !important; justify-self:end !important;
         width:36px !important; height:36px !important; padding:8px 6px !important;
         flex-direction:column !important; justify-content:center !important; gap:5px !important;
         border:1px solid rgba(70,70,70,.65) !important; border-radius:3px !important;
         background:rgba(255,255,255,.72) !important; cursor:pointer; z-index:5;
       }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .menu-hamburguesa span { background:#333 !important; }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .portada-movil-contenido { display:none !important; }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .identidad {
+      body:has(.seccion:target) .home-cover .topbar .menu-hamburguesa span { background:#333 !important; }
+      body:has(.seccion:target) .home-cover .portada-movil-contenido { display:none !important; }
+      body:has(.seccion:target) .home-cover .topbar .identidad {
         grid-area:logo !important; display:flex !important; width:190px !important;
         min-width:0 !important; max-width:100% !important; margin:0 auto !important; justify-self:center !important;
       }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .logo-martha { width:190px !important; max-width:100% !important; margin:0 auto !important; }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion {
+      body:has(.seccion:target) .home-cover .topbar .logo-martha { width:190px !important; max-width:100% !important; margin:0 auto !important; }
+      body:has(.seccion:target) .home-cover .topbar .navegacion {
         grid-area:nav !important; display:none !important; position:absolute !important;
         top:58px !important; right:16px !important; z-index:10 !important;
         width:min( calc(100vw - 32px), 340px) !important; max-width:calc(100vw - 32px) !important;
@@ -2729,11 +2729,11 @@
         border:1px solid rgba(255,255,255,.3) !important; border-radius:4px !important;
         white-space:normal !important; font-size:.78rem !important; text-align:center !important;
       }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar.menu-abierto .navegacion { display:flex !important; }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion a { color:#fff !important; white-space:normal !important; text-align:center !important; }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion .separador { display:none !important; }
+      body:has(.seccion:target) .home-cover .topbar.menu-abierto .navegacion { display:flex !important; }
+      body:has(.seccion:target) .home-cover .topbar .navegacion a { color:#fff !important; white-space:normal !important; text-align:center !important; }
+      body:has(.seccion:target) .home-cover .topbar .navegacion .separador { display:none !important; }
       /* Logo interior centrado en su propia fila, sin superponerse al contenido. */
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar {
+      body:has(.seccion:target) .home-cover .topbar {
         position:relative !important;
         display:grid !important;
         grid-template-columns:1fr auto 1fr !important;
@@ -2742,13 +2742,13 @@
         padding:14px 16px 0 !important;
         min-height:220px !important;
       }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .identidad {
+      body:has(.seccion:target) .home-cover .topbar .identidad {
         position:relative !important; left:auto !important; top:auto !important;
         grid-area:logo !important; justify-self:center !important; align-self:start !important;
         transform:none !important; margin:0 !important;
         width:190px !important; max-width:calc(100vw - 100px) !important;
       }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .logo-martha {
+      body:has(.seccion:target) .home-cover .topbar .logo-martha {
         display:block !important; width:100% !important; max-width:100% !important;
         height:auto !important; margin:0 auto !important; transform:none !important;
       }
@@ -2772,18 +2772,18 @@
         background:rgba(18,28,21,.66) !important;
         backdrop-filter:blur(3px);
       }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .identidad {
+      body:has(.seccion:target) .home-cover .topbar .identidad {
         width:220px !important; max-width:calc(100vw - 100px) !important;
         justify-self:center !important; align-self:center !important;
         margin:0 !important;
       }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .logo-martha {
+      body:has(.seccion:target) .home-cover .topbar .logo-martha {
         width:220px !important; max-width:100% !important;
       }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .menu-hamburguesa {
+      body:has(.seccion:target) .home-cover .topbar .menu-hamburguesa {
         align-self:center !important; justify-self:end !important;
       }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion {
+      body:has(.seccion:target) .home-cover .topbar .navegacion {
         left:50% !important; right:auto !important; transform:translateX(-50%) !important;
         width:min(calc(100vw - 32px),340px) !important;
         background:rgba(18,28,21,.78) !important;
@@ -2793,7 +2793,7 @@
     }
     @media (max-width:380px) {
       .home-cover .topbar .identidad, .home-cover .topbar .logo-martha { width:170px !important; }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .identidad, :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .logo-martha { width:170px !important; }
+      body:has(.seccion:target) .home-cover .topbar .identidad, body:has(.seccion:target) .home-cover .topbar .logo-martha { width:170px !important; }
       .home-cover .portada-movil-contenido { left:18px; right:18px; }
       .home-cover .portada-movil-contenido h2 { font-size:1.3rem; }
     }
@@ -2816,7 +2816,7 @@
       .home-cover .portada-movil-contenido h2 { max-width: 760px; margin: 0; color: #fff; font-family: "DM Sans", sans-serif; font-size: clamp(1.45rem, 2.2vw, 2rem); line-height: 1.3; font-weight: 500; text-shadow: 0 1px 10px rgba(0,0,0,.4); }
       .home-cover .boton-mis-escritos { display: inline-flex !important; min-width: 164px; min-height: 48px; padding: 12px 24px; justify-content: center; align-items: center; border: 1px solid rgba(255,255,255,.9); border-radius: 3px; color: #fff !important; background: rgba(0,0,0,.18); text-decoration: none !important; text-transform: uppercase; font-size: 1.02rem; font-weight: 500; letter-spacing: .01em; box-shadow: 0 2px 12px rgba(0,0,0,.12); }
     }
-      :is(body:has(.seccion:target), body.relatos-web) .home-cover .portada-movil-contenido { display: none !important; }
+      body:has(.seccion:target) .home-cover .portada-movil-contenido { display: none !important; }
   
 /* Enlaces de instituciones: verde al pasar el cursor */
 .enlace-institucion:hover { color: #2f6b3b !important; }
@@ -2834,27 +2834,27 @@
 /* PÁGINAS INTERNAS: misma geometría del encabezado que la portada; solo cambian los colores. */
 @media (min-width: 901px) {
   /* Copia la escala y la fila del home según la captura de referencia. */
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar { display:grid !important; grid-template-columns:118px minmax(0,1fr) !important; align-items:end !important; column-gap:24px !important; flex-wrap:nowrap !important; }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .identidad { grid-column:1 !important; align-self:end !important; width:118px !important; min-width:118px !important; max-width:118px !important; margin:0 !important; flex:0 0 118px !important; }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .logo-martha { width:118px !important; min-width:0 !important; max-width:118px !important; height:auto !important; max-height:none !important; object-fit:contain !important; object-position:left bottom !important; }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .menu-hamburguesa { display:none !important; }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion { grid-column:2 !important; align-self:end !important; justify-content:flex-start !important; margin:0 0 4px !important; transform:translateY(-0.5cm) !important; }
+  body:has(.seccion:target) .home-cover .topbar { display:grid !important; grid-template-columns:118px minmax(0,1fr) !important; align-items:end !important; column-gap:24px !important; flex-wrap:nowrap !important; }
+  body:has(.seccion:target) .home-cover .topbar .identidad { grid-column:1 !important; align-self:end !important; width:118px !important; min-width:118px !important; max-width:118px !important; margin:0 !important; flex:0 0 118px !important; }
+  body:has(.seccion:target) .home-cover .topbar .logo-martha { width:118px !important; min-width:0 !important; max-width:118px !important; height:auto !important; max-height:none !important; object-fit:contain !important; object-position:left bottom !important; }
+  body:has(.seccion:target) .home-cover .topbar .menu-hamburguesa { display:none !important; }
+  body:has(.seccion:target) .home-cover .topbar .navegacion { grid-column:2 !important; align-self:end !important; justify-content:flex-start !important; margin:0 0 4px !important; transform:translateY(-0.5cm) !important; }
 }
 @media (min-width: 701px) {
-  :is(body:has(.seccion:target), body.relatos-web) .titulo-seccion,
-  :is(body:has(.seccion:target), body.relatos-web) .contenido { margin-left:36px !important; }
-  :is(body:has(.seccion:target), body.relatos-web) .contenido p { text-align:left !important; }
+  body:has(.seccion:target) .titulo-seccion,
+  body:has(.seccion:target) .contenido { margin-left:36px !important; }
+  body:has(.seccion:target) .contenido p { text-align:left !important; }
 }
-:is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .logo-martha { content:url("/imagenes/LogoMartha.png") !important; }
-:is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion,
-:is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion a,
-:is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .social { color:#000 !important; }
-:is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .separador { color:#777 !important; }
-:is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion a:hover,
-:is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion a:focus-visible,
-:is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .social:hover { color:#267a2d !important; }
+body:has(.seccion:target) .home-cover .topbar .logo-martha { content:url("/imagenes/LogoMartha.png") !important; }
+body:has(.seccion:target) .home-cover .topbar .navegacion,
+body:has(.seccion:target) .home-cover .topbar .navegacion a,
+body:has(.seccion:target) .home-cover .topbar .social { color:#000 !important; }
+body:has(.seccion:target) .home-cover .topbar .separador { color:#777 !important; }
+body:has(.seccion:target) .home-cover .topbar .navegacion a:hover,
+body:has(.seccion:target) .home-cover .topbar .navegacion a:focus-visible,
+body:has(.seccion:target) .home-cover .topbar .social:hover { color:#267a2d !important; }
 /* El carrusel ocupa todo .home-cover, que crece al mostrar una sección. */
-:is(body:has(.seccion:target), body.relatos-web) .home-cover .home-carousel { display:none !important; }
+body:has(.seccion:target) .home-cover .home-carousel { display:none !important; }
 
 @media (min-width: 901px) {
   .home-cover .topbar { display:grid !important; grid-template-columns:158px minmax(0,1fr) !important; align-items:end !important; column-gap:24px !important; flex-wrap:nowrap !important; }
@@ -2870,34 +2870,34 @@
 
 /* AJUSTE v2 — 2026-10-28: solo encabezados de páginas interiores. La portada queda intacta. */
 @media (min-width: 901px) {
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar {
+  body:has(.seccion:target) .home-cover .topbar {
     column-gap: 28px !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .identidad {
+  body:has(.seccion:target) .home-cover .topbar .identidad {
     width: 132px !important;
     min-width: 132px !important;
     max-width: 132px !important;
     flex: 0 0 132px !important;
     margin-left: 10px !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .logo-martha {
+  body:has(.seccion:target) .home-cover .topbar .logo-martha {
     width: 132px !important;
     max-width: 132px !important;
     height: auto !important;
     max-height: none !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion {
+  body:has(.seccion:target) .home-cover .topbar .navegacion {
     gap: clamp(8px, .55vw, 12px) !important;
   }
 }
 @media (max-width: 700px) {
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar {
+  body:has(.seccion:target) .home-cover .topbar {
     grid-template-columns: minmax(0,1fr) auto minmax(0,1fr) !important;
     grid-template-areas: "espacio logo menu" "nav nav nav" !important;
     position: relative !important;
     align-items: start !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .identidad {
+  body:has(.seccion:target) .home-cover .topbar .identidad {
     grid-area: logo !important;
     justify-self: center !important;
     align-self: start !important;
@@ -2907,7 +2907,7 @@
     margin: 0 auto !important;
     transform: none !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .logo-martha {
+  body:has(.seccion:target) .home-cover .topbar .logo-martha {
     width: 100% !important;
     max-width: 100% !important;
     height: auto !important;
@@ -2915,7 +2915,7 @@
     margin: 0 auto !important;
     object-position: center !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .menu-hamburguesa {
+  body:has(.seccion:target) .home-cover .topbar .menu-hamburguesa {
     grid-area: menu !important;
     justify-self: end !important;
     align-self: start !important;
@@ -2929,14 +2929,14 @@
 /* AJUSTE V4 — MENÚ MÓVIL TRANSPARENTE Y BOTÓN ALINEADO EN PÁGINAS INTERIORES.
    La portada (home) queda fuera de estas reglas. */
 @media (max-width: 700px) {
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar {
+  body:has(.seccion:target) .home-cover .topbar {
     min-height: 142px !important;
     padding: 12px 14px 0 !important;
     grid-template-columns: minmax(0,1fr) auto minmax(0,1fr) !important;
     grid-template-areas: "espacio logo menu" "nav nav nav" !important;
     align-items: start !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .identidad {
+  body:has(.seccion:target) .home-cover .topbar .identidad {
     grid-area: logo !important;
     justify-self: center !important;
     align-self: start !important;
@@ -2946,7 +2946,7 @@
     margin: 0 auto !important;
     transform: none !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .logo-martha {
+  body:has(.seccion:target) .home-cover .topbar .logo-martha {
     width: 116px !important;
     min-width: 0 !important;
     max-width: 116px !important;
@@ -2956,7 +2956,7 @@
     object-fit: contain !important;
     object-position: center !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .menu-hamburguesa {
+  body:has(.seccion:target) .home-cover .topbar .menu-hamburguesa {
     grid-area: menu !important;
     justify-self: end !important;
     align-self: start !important;
@@ -2964,8 +2964,8 @@
     z-index: 30 !important;
   }
   /* Menú interior: misma transparencia visual que el menú móvil de la portada. */
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion,
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar.menu-abierto .navegacion {
+  body:has(.seccion:target) .home-cover .topbar .navegacion,
+  body:has(.seccion:target) .home-cover .topbar.menu-abierto .navegacion {
     background: rgba(10,18,13,.68) !important;
     -webkit-backdrop-filter: blur(3px) !important;
     backdrop-filter: blur(3px) !important;
@@ -2974,7 +2974,7 @@
     border-radius: 4px !important;
   }
   /* Botón hamburguesa en interiores: alineado arriba a la derecha del logo. */
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .menu-hamburguesa {
+  body:has(.seccion:target) .home-cover .topbar .menu-hamburguesa {
     grid-area: menu !important;
     justify-self: end !important;
     align-self: start !important;
@@ -2984,17 +2984,17 @@
     backdrop-filter: blur(3px) !important;
     border: 1px solid rgba(255,255,255,.78) !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .menu-hamburguesa span {
+  body:has(.seccion:target) .home-cover .topbar .menu-hamburguesa span {
     background: #fff !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion a,
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion a:visited,
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion .social {
+  body:has(.seccion:target) .home-cover .topbar .navegacion a,
+  body:has(.seccion:target) .home-cover .topbar .navegacion a:visited,
+  body:has(.seccion:target) .home-cover .topbar .navegacion .social {
     color: #fff !important;
     opacity: 1 !important;
     text-shadow: none !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion .social svg {
+  body:has(.seccion:target) .home-cover .topbar .navegacion .social svg {
     color: #fff !important;
     fill: currentColor !important;
     stroke: currentColor !important;
@@ -3006,11 +3006,11 @@
    bajar el botón hamburguesa para centrarlo verticalmente con el logo
    y dar un poco más de aire antes del título. La portada no se modifica. */
 @media (max-width: 700px) {
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .menu-hamburguesa {
+  body:has(.seccion:target) .home-cover .topbar .menu-hamburguesa {
     align-self: center !important;
     margin-top: 0 !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .seccion:target > .titulo-seccion {
+  body:has(.seccion:target) .seccion:target > .titulo-seccion {
     margin-top: 28px !important;
   }
 }
@@ -3021,7 +3021,7 @@
 .navegacion-enlaces,
 .navegacion-sociales { display: contents; }
 .navegacion-sociales .social-world-pulse { grid-area: world-pulse; }
-:is(body:has(.seccion:target), body.relatos-web) .home-cover .navegacion-sociales .social-world-pulse { display: none !important; }
+body:has(.seccion:target) .home-cover .navegacion-sociales .social-world-pulse { display: none !important; }
 .isotipo-world-pulse {
   position: relative;
   display: block;
@@ -3041,11 +3041,11 @@
 .isotipo-reserva-movil { display: none; }
 @media (min-width: 901px) {
   .home-cover .topbar .identidad,
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .identidad {
+  body:has(.seccion:target) .home-cover .topbar .identidad {
     transform: translateY(-14px) !important;
   }
   .home-cover .topbar .navegacion,
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion {
+  body:has(.seccion:target) .home-cover .topbar .navegacion {
     justify-content: space-between !important;
     position: relative !important;
     left: clamp(-68px, -5vw, -24px) !important;
@@ -3054,7 +3054,7 @@
     flex: 1 1 auto !important;
   }
   .home-cover .topbar .navegacion-enlaces,
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion-enlaces {
+  body:has(.seccion:target) .home-cover .topbar .navegacion-enlaces {
     display: flex !important;
     flex: 1 1 auto !important;
     min-width: 0 !important;
@@ -3066,11 +3066,11 @@
     transform: translateX(clamp(8px, .8vw, 12px)) !important;
   }
   .home-cover .topbar .navegacion-enlaces > a,
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion-enlaces > a {
+  body:has(.seccion:target) .home-cover .topbar .navegacion-enlaces > a {
     flex: 0 0 auto !important;
   }
   .home-cover .topbar .navegacion-sociales,
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion-sociales {
+  body:has(.seccion:target) .home-cover .topbar .navegacion-sociales {
     display: grid !important;
     grid-template-columns: auto auto 46px auto;
     grid-template-areas: "reserva reserva reserva reserva" "instagram linkedin world-pulse bolsa";
@@ -3085,11 +3085,11 @@
   .navegacion-sociales [aria-label="LinkedIn"] { grid-area: linkedin; }
   .navegacion-sociales .bolsa-compras { grid-area: bolsa; }
   .home-cover .topbar .navegacion-sociales .social,
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion-sociales .social {
+  body:has(.seccion:target) .home-cover .topbar .navegacion-sociales .social {
     margin: 0 !important;
   }
   .home-cover .topbar .isotipo-reserva,
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .isotipo-reserva {
+  body:has(.seccion:target) .home-cover .topbar .isotipo-reserva {
     display: inline-flex !important;
     width: 46px !important;
     height: 46px !important;
@@ -3100,7 +3100,7 @@
     padding: 0 !important;
   }
   .home-cover .topbar .isotipo-reserva img,
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .isotipo-reserva img {
+  body:has(.seccion:target) .home-cover .topbar .isotipo-reserva img {
     display: block !important;
     width: 100% !important;
     height: 100% !important;
@@ -3140,14 +3140,14 @@
 <style>
 /* En páginas internas, replica la fila de escritorio del home y cambia solo el contraste. */
 @media (min-width: 901px) {
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar {
+  body:has(.seccion:target) .home-cover .topbar {
     display:grid !important;
     grid-template-columns:158px minmax(0,1fr) !important;
     align-items:end !important;
     column-gap:24px !important;
     flex-wrap:nowrap !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .identidad {
+  body:has(.seccion:target) .home-cover .topbar .identidad {
     grid-column:1 !important;
     align-self:end !important;
     width:158px !important;
@@ -3155,7 +3155,7 @@
     max-width:158px !important;
     margin:0 !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .logo-martha {
+  body:has(.seccion:target) .home-cover .topbar .logo-martha {
     width:150px !important;
     max-width:150px !important;
     height:122px !important;
@@ -3165,7 +3165,7 @@
     object-position:left bottom !important;
     content:url("/imagenes/LogoMartha.png") !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion {
+  body:has(.seccion:target) .home-cover .topbar .navegacion {
     grid-column:2 !important;
     align-self:end !important;
     justify-content:space-between !important;
@@ -3178,7 +3178,7 @@
     min-width:0 !important;
     flex:1 1 auto !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion-enlaces {
+  body:has(.seccion:target) .home-cover .topbar .navegacion-enlaces {
     display:flex !important;
     flex:1 1 auto !important;
     min-width:0 !important;
@@ -3189,15 +3189,15 @@
     margin-right:clamp(20px, 2.1vw, 28px) !important;
     transform:translateX(clamp(8px, .8vw, 12px)) !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion-enlaces > a { flex:0 0 auto !important; }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion-sociales {
+  body:has(.seccion:target) .home-cover .topbar .navegacion-enlaces > a { flex:0 0 auto !important; }
+  body:has(.seccion:target) .home-cover .topbar .navegacion-sociales {
     flex:0 0 auto !important;
     align-items:center !important;
     gap:clamp(4px, .3vw, 7px) !important;
     margin-left:clamp(10px, .9vw, 16px) !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion-sociales .social { margin:0 !important; }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .isotipo-reserva {
+  body:has(.seccion:target) .home-cover .topbar .navegacion-sociales .social { margin:0 !important; }
+  body:has(.seccion:target) .home-cover .topbar .isotipo-reserva {
     display:inline-flex !important;
     width:46px !important;
     height:46px !important;
@@ -3207,7 +3207,7 @@
     margin:0 !important;
     padding:0 !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .isotipo-reserva img {
+  body:has(.seccion:target) .home-cover .topbar .isotipo-reserva img {
     display:block !important;
     width:100% !important;
     height:100% !important;
@@ -3215,16 +3215,16 @@
     filter:brightness(0) saturate(100%) !important;
     mix-blend-mode:normal !important;
   }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion,
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .navegacion a,
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .social { color:#000 !important; }
-  :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .separador { color:#777 !important; }
+  body:has(.seccion:target) .home-cover .topbar .navegacion,
+  body:has(.seccion:target) .home-cover .topbar .navegacion a,
+  body:has(.seccion:target) .home-cover .topbar .social { color:#000 !important; }
+  body:has(.seccion:target) .home-cover .topbar .separador { color:#777 !important; }
 }
-@media (max-width:900px) { :is(body:has(.seccion:target), body.relatos-web) .home-cover .topbar .isotipo-reserva { display:none !important; } }
+@media (max-width:900px) { body:has(.seccion:target) .home-cover .topbar .isotipo-reserva { display:none !important; } }
 </style>
 <style>
 /* Márgenes y tipografía comunes, exclusivamente páginas interiores */
-:is(body:has(.seccion:target), body.relatos-web) .seccion:target > :is(.contenido,.titulo-seccion) {
+body:has(.seccion:target) .seccion:target > :is(.contenido,.titulo-seccion) {
   box-sizing:border-box !important;
   width:auto !important;
   max-width:none !important;
@@ -3232,16 +3232,16 @@
   margin-right:var(--interior-der, 0px) !important;
   min-width:0;
 }
-:is(body:has(.seccion:target), body.relatos-web) .seccion:target .contenido p:not(.cita),
-:is(body:has(.seccion:target), body.relatos-web) .seccion:target .bloque p:not(.cita) {
+body:has(.seccion:target) .seccion:target .contenido p:not(.cita),
+body:has(.seccion:target) .seccion:target .bloque p:not(.cita) {
   font-size:clamp(.75rem,1.05vw,.86rem) !important;
   line-height:1.45 !important;
   overflow-wrap:break-word !important;
 }
 @media(max-width:900px) {
- :is(body:has(.seccion:target), body.relatos-web) .seccion:target > :is(.contenido,.titulo-seccion) { margin-left:0 !important; margin-right:0 !important; }
- :is(body:has(.seccion:target), body.relatos-web) .seccion:target .contenido p:not(.cita),
- :is(body:has(.seccion:target), body.relatos-web) .seccion:target .bloque p:not(.cita) { font-size:.98rem !important; line-height:1.65 !important; }
+ body:has(.seccion:target) .seccion:target > :is(.contenido,.titulo-seccion) { margin-left:0 !important; margin-right:0 !important; }
+ body:has(.seccion:target) .seccion:target .contenido p:not(.cita),
+ body:has(.seccion:target) .seccion:target .bloque p:not(.cita) { font-size:.98rem !important; line-height:1.65 !important; }
 }
 /* Conserva la altura del menú de portada y centra los iconos en su misma línea. */
 @media (min-width: 901px) {
