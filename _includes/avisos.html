@@ -1,5 +1,5 @@
 <div id="avisos-ml" hidden style="margin:24px auto;text-align:center;color:#555e53;max-width:900px">
-  <span>¿Querés que te avise cuando publique un relato o un libro?</span>
+  <span>Si activas las notificaciones de esta página en tu navegador, recibirás un aviso cuando publique algo nuevo. Si ya no deseas recibirlas, puedes desactivarlas aquí.</span>
   <button type="button" style="color:#2f5d3a;background:transparent;border:0;font:inherit;font-weight:600;cursor:pointer;padding:10px">Activar avisos</button>
   <div role="status"></div>
 </div>
@@ -22,7 +22,6 @@
   }
   function show(){
    btn.textContent=sub?'Desactivar avisos':'Activar avisos';
-   box.querySelector('span').textContent=sub?'Recibís mis avisos en este dispositivo.':'¿Querés que te avise cuando publique un relato o un libro?';
    box.hidden=false;
   }
   if(sub && Notification.permission!=='granted')return;
