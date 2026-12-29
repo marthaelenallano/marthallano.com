@@ -9,6 +9,12 @@ body.relatos-web {
   overflow-y: auto !important;
   height: auto !important;
 }
+body.relatos-web > .contenedor {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 clamp(18px, 2.3vw, 34px) !important;
+}
 body.relatos-web #inicio.home-cover {
   width: calc(100% + 2 * var(--relatos-franja-margen, clamp(18px, 2.3vw, 34px))) !important;
   margin-inline: calc(-1 * var(--relatos-franja-margen, clamp(18px, 2.3vw, 34px))) !important;
@@ -101,6 +107,7 @@ body.relatos-web .navegacion-sociales .social-pijiba {
 }
 @media (max-width: 900px) {
   body.relatos-web { --relatos-franja-margen: 14px; }
+  body.relatos-web > .contenedor { padding: 0 14px !important; }
   body.relatos-web #inicio.home-cover .topbar { min-height: 125px !important; }
   body.relatos-web #inicio.home-cover .topbar .logo-martha { margin: 0 auto !important; }
 }
