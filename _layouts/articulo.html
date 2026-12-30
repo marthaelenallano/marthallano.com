@@ -102,14 +102,14 @@ layout: null
   <main id="contenido">
     <header class="cabecera">
       <h1>{{ page.title | escape }}</h1>
+      {% if page.title == "Ir más allá" %}
+      <div class="audio-relato" style="max-width:680px;margin:14px auto 20px;">
+        <audio controls preload="metadata" style="display:block;width:100%;">
+          <source src="/audios/Ir%20ma%CC%81s%20alla%CC%81.m4a" type="audio/mp4">
+        </audio>
+      </div>
+      {% endif %}
     </header>
-    {% if page.title == "Ir más allá" %}
-    <div class="audio-relato" style="max-width:680px;margin:0 auto 20px;">
-      <audio controls preload="metadata" style="display:block;width:100%;">
-        <source src="/audios/Ir%20ma%CC%81s%20alla%CC%81.m4a" type="audio/mp4">
-      </audio>
-    </div>
-    {% endif %}
     <nav class="navegacion-superior" aria-label="Navegación y búsqueda de relatos">
       <div>{% if page.previous %}<a class="anterior" href="{{ page.previous.url | relative_url }}">← {{ page.previous.title | escape }}</a>{% endif %}</div>
       <div class="buscador-relatos">
